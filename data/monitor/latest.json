@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-01 04:59",
+ "run_utc": "2026-12-01 11:09",
  "session": "2026-11-30",
  "rules": {
   "breadth_universe": "US common stocks + ADRs (no ETFs/funds/preferreds/warrants/units), close >= $5, volume >= 300,000 shares that day",
@@ -717,14 +717,14 @@
    },
    {
     "industry": "Cable & Other Pay Television Services",
-    "base": 6,
+    "base": 7,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7606,
-    "median63": -1.7946,
-    "median21": 27.7158,
-    "pace": 28.314,
+    "z": -0.8215,
+    "median63": -2.1395,
+    "median21": 18.9843,
+    "pace": 19.6975,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1298,16 +1298,16 @@
    },
    {
     "industry": "Electronic Components",
-    "base": 16,
+    "base": 15,
     "mom": 1,
-    "share": 6.25,
-    "lift": 0.7107,
-    "z": -0.3593,
-    "median63": -12.5796,
-    "median21": -17.341,
-    "pace": -13.1478,
-    "lift_then": 1.4293,
-    "dlift": -0.7186,
+    "share": 6.6667,
+    "lift": 0.7581,
+    "z": -0.2909,
+    "median63": -12.4933,
+    "median21": -16.0229,
+    "pace": -11.8585,
+    "lift_then": 1.5246,
+    "dlift": -0.7665,
     "mom_list": [
      [
       "TGLS",
@@ -3230,7 +3230,7 @@
     ]
    }
   ],
-  "dlift_pace_corr": 0.4385,
+  "dlift_pace_corr": 0.436,
   "unmapped": [],
   "rows": [
    {
@@ -4437,16 +4437,16 @@
    },
    {
     "industry": "Media",
-    "base": 32,
+    "base": 33,
     "mom": 4,
-    "share": 12.5,
-    "lift": 1.4214,
-    "z": 0.7403,
-    "median63": 1.8836,
-    "median21": 12.6717,
-    "pace": 12.0438,
-    "lift_then": 0.2382,
-    "dlift": 1.1832,
+    "share": 12.1212,
+    "lift": 1.3784,
+    "z": 0.6749,
+    "median63": 0.4286,
+    "median21": 11.9844,
+    "pace": 11.8416,
+    "lift_then": 0.231,
+    "dlift": 1.1474,
     "mom_list": [
      [
       "GTN",
@@ -4472,7 +4472,7 @@
      ],
      [
       "Cable & Other Pay Television Services",
-      6
+      7
      ],
      [
       "Publishing",
@@ -4928,16 +4928,16 @@
    },
    {
     "industry": "Semiconductors",
-    "base": 85,
+    "base": 84,
     "mom": 4,
-    "share": 4.7059,
-    "lift": 0.5351,
-    "z": -1.3308,
-    "median63": -16.8927,
-    "median21": -16.8157,
-    "pace": -11.1848,
-    "lift_then": 0.4484,
-    "dlift": 0.0867,
+    "share": 4.7619,
+    "lift": 0.5415,
+    "z": -1.3049,
+    "median63": -16.8476,
+    "median21": -16.7295,
+    "pace": -11.1137,
+    "lift_then": 0.4538,
+    "dlift": 0.0877,
     "mom_list": [
      [
       "TGLS",
@@ -4963,7 +4963,7 @@
      ],
      [
       "Electronic Components",
-      16
+      15
      ],
      [
       "Electronics Distribution",
@@ -8138,10 +8138,10 @@
       -5.6062
      ]
     ],
-    "score": 39.3939,
+    "score": 37.8788,
     "rank": 22,
     "status": "落後",
-    "rank_then": 25,
+    "rank_then": 24,
     "status_then": "落後"
    },
    {
@@ -8170,6 +8170,31 @@
     "status_then": "落後"
    },
    {
+    "theme": "MEMORY STORAGE",
+    "n": 4,
+    "n_list": 5,
+    "ex5": 16.0102,
+    "ex21": -18.0823,
+    "ex63": -26.0384,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "WDC",
+      -13.9227
+     ],
+     [
+      "STX",
+      -14.8048
+     ]
+    ],
+    "score": 25.7576,
+    "rank": 24,
+    "status": "落後",
+    "rank_then": 26,
+    "status_then": "落後"
+   },
+   {
     "theme": "SEMI CAP EQUIP",
     "n": 8,
     "n_list": 8,
@@ -8189,9 +8214,9 @@
      ]
     ],
     "score": 24.2424,
-    "rank": 24,
+    "rank": 25,
     "status": "落後",
-    "rank_then": 23,
+    "rank_then": 24,
     "status_then": "落後"
    },
    {
@@ -8214,59 +8239,9 @@
      ]
     ],
     "score": 24.2424,
-    "rank": 24,
+    "rank": 25,
     "status": "落後",
     "rank_then": 29,
-    "status_then": "落後"
-   },
-   {
-    "theme": "COPPER BASE",
-    "n": 3,
-    "n_list": 3,
-    "ex5": 4.0135,
-    "ex21": -18.4931,
-    "ex63": -28.6905,
-    "pct50": 0.0,
-    "mom": 0,
-    "best": [
-     [
-      "HBM",
-      -14.2704
-     ],
-     [
-      "SCCO",
-      -18.4931
-     ]
-    ],
-    "score": 22.7273,
-    "rank": 26,
-    "status": "落後",
-    "rank_then": 23,
-    "status_then": "落後"
-   },
-   {
-    "theme": "MEMORY STORAGE",
-    "n": 5,
-    "n_list": 5,
-    "ex5": 15.0919,
-    "ex21": -21.3599,
-    "ex63": -27.698,
-    "pct50": 0.0,
-    "mom": 0,
-    "best": [
-     [
-      "WDC",
-      -13.9227
-     ],
-     [
-      "STX",
-      -14.8048
-     ]
-    ],
-    "score": 22.7273,
-    "rank": 27,
-    "status": "落後",
-    "rank_then": 26,
     "status_then": "落後"
    },
    {
@@ -8295,6 +8270,31 @@
     "status_then": "落後"
    },
    {
+    "theme": "COPPER BASE",
+    "n": 3,
+    "n_list": 3,
+    "ex5": 4.0135,
+    "ex21": -18.4931,
+    "ex63": -28.6905,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "HBM",
+      -14.2704
+     ],
+     [
+      "SCCO",
+      -18.4931
+     ]
+    ],
+    "score": 21.2121,
+    "rank": 28,
+    "status": "落後",
+    "rank_then": 23,
+    "status_then": "落後"
+   },
+   {
     "theme": "QUANTUM",
     "n": 7,
     "n_list": 7,
@@ -8314,7 +8314,7 @@
      ]
     ],
     "score": 21.2121,
-    "rank": 29,
+    "rank": 28,
     "status": "落後",
     "rank_then": 31,
     "status_then": "落後"
@@ -8420,49 +8420,51 @@
     "status_then": "落後"
    }
   ],
-  "missing": [],
+  "missing": [
+   "SNDK"
+  ],
   "n_etf": 79,
   "n_theme": 33
  },
  "log": [
-  "[04:59:42Z] NASDAQ screener rows: 7372",
-  "[04:59:43Z] NASDAQ Trader symbol directory rows: 13304",
-  "[04:59:43Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
-  "[04:59:43Z] Candidate tickers after filters: 4508",
-  "[04:59:53Z] downloaded 200/4508",
-  "[05:00:56Z] downloaded 1200/4508",
-  "[05:01:57Z] downloaded 2200/4508",
-  "[05:02:58Z] downloaded 3200/4508",
-  "[05:03:59Z] downloaded 4200/4508",
-  "[05:04:22Z] Bars: 4508 tickers x 520 days; no data for 0",
-  "[05:04:22Z] Missing latest bar (2026-11-30): 6 tickers, e.g. ['ADEA', 'CCZ', 'OBMT', 'RDIB', 'VABK', 'WLYB']",
-  "[05:04:22Z] downloaded 6/6",
-  "[05:04:24Z] Retry recovered 1; still missing 5, e.g. ['ADEA', 'CCZ', 'OBMT', 'RDIB', 'WLYB']",
-  "[05:04:24Z] 4A members S&P 500: 503",
-  "[05:04:24Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
-  "[05:04:27Z] 4A Nasdaq-100 from api.nasdaq.com: 101",
-  "[05:04:27Z] 4A members Nasdaq-100: 101",
-  "[05:04:27Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
-  "[05:04:27Z] 4A Dow 30 from SSGA DIA holdings: 30",
-  "[05:04:27Z] 4A members Dow 30: 30",
-  "[05:04:27Z] 4A S&P 500: 503/503 members priced",
-  "[05:04:27Z] 4A Nasdaq-100: 101/101 members priced",
-  "[05:04:27Z] 4A Dow 30: 30/30 members priced",
-  "[05:04:27Z] Stocks priced on 2026-11-25: 4503",
-  "[05:04:27Z] Stocks priced on 2026-11-27: 4503",
-  "[05:04:27Z] Stocks priced on 2026-11-30: 4503",
-  "[05:04:28Z] SPY/QQQ/^GSPC last session: 2026-11-30",
-  "[05:04:33Z] Context macro: ok",
-  "[05:04:33Z] Context fear_greed: ok",
-  "[05:04:34Z] Context cboe: ok",
-  "[05:04:35Z] Context indices: ok",
-  "[05:04:37Z] Context stockbee: ok",
-  "[05:04:38Z] Universe export 2026-11-30 00:00:00: breadth 2499, momentum universe 2388, momentum 210",
-  "[05:04:38Z] Diag 2026-11-30 CWT: close 50.18 volume 553,200",
-  "[05:04:38Z] Diag 2026-11-30 NTGR: close 19.88 volume 539,000",
-  "[05:04:38Z] Diag 2026-11-30 INDB: close 80.75 volume 332,800",
-  "[05:04:38Z] Diag: pass $5 and $5M but volume < 300k: 298",
-  "[05:04:38Z] Groups: 35 ranked; unmapped industries []",
-  "[05:04:57Z] Themes: 79 ETFs, 33 stock themes; missing []"
+  "[11:09:10Z] NASDAQ screener rows: 7372",
+  "[11:09:11Z] NASDAQ Trader symbol directory rows: 13303",
+  "[11:09:11Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
+  "[11:09:11Z] Candidate tickers after filters: 4508",
+  "[11:09:19Z] downloaded 200/4508",
+  "[11:10:06Z] downloaded 1200/4508",
+  "[11:10:55Z] downloaded 2200/4508",
+  "[11:11:42Z] downloaded 3200/4508",
+  "[11:12:30Z] downloaded 4200/4508",
+  "[11:12:48Z] Bars: 4508 tickers x 520 days; no data for 0",
+  "[11:12:48Z] Missing latest bar (2026-11-30): 4 tickers, e.g. ['CCZ', 'SNDK', 'SOS', 'VABK']",
+  "[11:12:48Z] downloaded 4/4",
+  "[11:12:50Z] Retry recovered 3; still missing 1, e.g. ['CCZ']",
+  "[11:12:50Z] 4A members S&P 500: 503",
+  "[11:12:50Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
+  "[11:12:53Z] 4A Nasdaq-100 from api.nasdaq.com: 101",
+  "[11:12:53Z] 4A members Nasdaq-100: 101",
+  "[11:12:53Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
+  "[11:12:53Z] 4A Dow 30 from SSGA DIA holdings: 30",
+  "[11:12:53Z] 4A members Dow 30: 30",
+  "[11:12:54Z] 4A S&P 500: 503/503 members priced",
+  "[11:12:54Z] 4A Nasdaq-100: 101/101 members priced",
+  "[11:12:54Z] 4A Dow 30: 30/30 members priced",
+  "[11:12:54Z] Stocks priced on 2026-11-25: 4502",
+  "[11:12:54Z] Stocks priced on 2026-11-27: 4502",
+  "[11:12:54Z] Stocks priced on 2026-11-30: 4507",
+  "[11:12:54Z] SPY/QQQ/^GSPC last session: 2026-11-30",
+  "[11:12:59Z] Context macro: ok",
+  "[11:12:59Z] Context fear_greed: ok",
+  "[11:13:03Z] Context cboe: ok",
+  "[11:13:03Z] Context indices: ok",
+  "[11:13:04Z] Context stockbee: ok",
+  "[11:13:04Z] Universe export 2026-11-30 00:00:00: breadth 2499, momentum universe 2388, momentum 210",
+  "[11:13:04Z] Diag 2026-11-30 CWT: close 50.18 volume 553,200",
+  "[11:13:04Z] Diag 2026-11-30 NTGR: close 19.88 volume 539,000",
+  "[11:13:04Z] Diag 2026-11-30 INDB: close 80.75 volume 332,800",
+  "[11:13:04Z] Diag: pass $5 and $5M but volume < 300k: 298",
+  "[11:13:04Z] Groups: 35 ranked; unmapped industries []",
+  "[11:13:15Z] Themes: 79 ETFs, 33 stock themes; missing ['SNDK']"
  ]
 }
