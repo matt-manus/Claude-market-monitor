@@ -2866,7 +2866,7 @@ NSSC,30.79,284100.0,8747439.2601,36.24,-15.0386,True,False,False,False,Telecommu
 NSYS,11.95,16700.0,199564.9968,11.59,3.1061,True,False,False,False,Industrial Machinery/Components
 NTAP,169.2,3861100.0,653298108.2169,185.29,-8.6837,True,True,True,False,Electronic Components
 NTB,54.76,142700.0,7814251.7605,58.88,-6.9973,True,False,False,False,Commercial Banks
-NTCL,2.02,175000.0,353499.9967,22.7,-91.1013,True,False,False,False,Computer Software: Prepackaged Software
+NTCL,,,,22.7,,False,False,False,False,Computer Software: Prepackaged Software
 NTCT,33.71,707600.0,23853195.3522,38.83,-13.1857,True,True,True,False,EDP Services
 NTES,105.61,985100.0,104036411.6013,121.78,-13.278,True,True,True,False,Computer Software: Prepackaged Software
 NTGR,19.88,539000.0,10715319.5477,21.16,-6.0492,True,True,True,False,Telecommunications Equipment
@@ -3734,7 +3734,7 @@ SNAL,2.03,22700.0,46080.9994,2.9,-30.0,True,False,False,False,Computer Software:
 SNAP,5.35,35147000.0,188036446.6481,5.55,-3.6036,True,True,True,False,Computer Software: Programming Data Processing
 SND,4.54,296000.0,1343839.9887,5.27,-13.852,True,False,False,False,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 SNDA,34.9,657400.0,22943261.0031,37.5,-6.9333,True,True,True,False,Hospital/Nursing Management
-SNDK,89.83,144638500.0,12992876719.841,195.8375,-54.1303,True,True,True,False,Electronic Components
+SNDK,,,,195.8375,,False,False,False,False,Electronic Components
 SNDR,28.84,753700.0,21736708.115,34.51,-16.43,True,True,True,False,Trucking Freight/Courier Services
 SNDX,10.0,4704700.0,47047000.0,19.29,-48.1597,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 SNEX,37.98,1746100.0,66316877.2007,68.48,-44.5386,True,True,True,False,Investment Bankers/Brokers/Service
@@ -3761,7 +3761,7 @@ SOPH,6.66,241500.0,1608389.9632,8.4,-20.7143,True,False,False,False,EDP Services
 SOR,46.82,9200.0,430743.9972,47.01,-0.4042,True,False,False,False,Investment Managers
 SORA,2.2,700.0,1540.0,1.91,15.1833,True,False,False,False,Other Specialty Stores
 SORN,10.1,3549900.0,35853991.3542,9.96,1.4056,True,True,True,False,Blank Checks
-SOS,3.72,6900.0,25668.0002,16.96,-78.066,True,False,False,False,Investment Bankers/Brokers/Service
+SOS,,,,16.958,,False,False,False,False,Investment Bankers/Brokers/Service
 SOTK,4.46,70100.0,312646.0027,5.31,-16.0075,True,False,False,False,Industrial Machinery/Components
 SOUL,10.57,93300.0,986180.9715,10.48,0.8588,True,False,False,False,Publishing
 SOUN,2.83,18037500.0,51046123.6238,7.16,-60.4749,True,False,False,False,Computer Software: Prepackaged Software
