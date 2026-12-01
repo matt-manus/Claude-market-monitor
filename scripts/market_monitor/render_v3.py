@@ -568,8 +568,13 @@ def main():
     asof = str(h.index[-1].date())
     from datetime import datetime, timezone, timedelta
     now_hk = datetime.now(timezone.utc) + timedelta(hours=8)
+    cov = latest.get("coverage") or {}
+    cov_s = ""
+    if cov.get("liquid_total"):
+        pct = 100 * cov["liquid_priced"] / cov["liquid_total"]
+        cov_s = f' &middot; 流動股有價 {cov["liquid_priced"]:,}/{cov["liquid_total"]:,}（{pct:.1f}%）'
     header = (f'<!-- HEADER -->\n<div class="report-header">\n  <div>\n    <h1>Market Monitor</h1>\n'
-              f'    <div class="subtitle">Claude pipeline &middot; US session {asof}</div>\n  </div>\n'
+              f'    <div class="subtitle">Claude pipeline &middot; US session {asof}{cov_s}</div>\n  </div>\n'
               f'  <div class="ts-badges">\n    <div class="ts-badge">Built HKT <span>{now_hk:%Y-%m-%d %H:%M}</span></div>\n'
               f'    <div class="ts-badge">Session <span>{asof}</span></div>\n  </div>\n</div>\n\n')
     k = head.find("<!-- HEADER -->")
