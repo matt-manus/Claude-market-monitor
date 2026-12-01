@@ -366,10 +366,16 @@ def main():
         log(f"Retry recovered {len(miss) - len(still)}; still missing {len(still)}, e.g. {still[:15]}")
     # coverage guard: if the latest session has < 98% of the previous session's priced
     # stocks (Yahoo not complete yet), drop it; the next scheduled run picks it up.
+    # Measured on *liquid* names only (prior session close >= $5 and volume >= 300k):
+    # thin SPAC/blank-check names often have no bar on a given day, which is normal (02/12/26).
     if len(close.index) >= 2:
-        n_last, n_prev = int(close.iloc[-1].notna().sum()), int(close.iloc[-2].notna().sum())
-        if n_prev and n_last < 0.98 * n_prev:
-            log(f"Coverage guard: {pd.Timestamp(close.index[-1]).date()} has {n_last} priced vs {n_prev} the session before; dropping it")
+        pc, pv = close.iloc[-2], vol.reindex_like(close).iloc[-2]
+        liquid = pc.index[(pc >= MIN_PRICE) & (pv >= MIN_VOL)]
+        n_liq = len(liquid)
+        n_have = int(close.iloc[-1][liquid].notna().sum()) if n_liq else 0
+        log(f"Coverage guard: {pd.Timestamp(close.index[-1]).date()} liquid names priced {n_have}/{n_liq}")
+        if n_liq and n_have < 0.98 * n_liq:
+            log("Coverage guard: under 98% of liquid names priced; dropping the latest session")
             close, vol = close.iloc[:-1], vol.iloc[:-1]
     # 4A: index constituents above 20/50/200-day SMA (history for line chart)
     ib_mem = {}
