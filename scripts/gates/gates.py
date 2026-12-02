@@ -156,11 +156,23 @@ def main():
     close.index = pd.to_datetime(close.index)
     vol.index = pd.to_datetime(vol.index)
 
-    # drop an incomplete latest session (same 98% guard as the monitor)
+    # Coverage guard (03/12/26): judge completeness on LIQUID names only — the ones the
+    # gates actually count (prior session close >= $5 and volume >= 300k), the same set
+    # the monitor reports. Thin names often have no bar early in the HK morning; that
+    # no longer drops the session. Drop only if < 98% of liquid names are priced.
+    coverage = None
     if len(close.index) >= 2:
-        n_last, n_prev = int(close.iloc[-1].notna().sum()), int(close.iloc[-2].notna().sum())
-        if n_prev and n_last < 0.98 * n_prev:
-            log(f"Coverage guard: {close.index[-1].date()} has {n_last} priced vs {n_prev}; dropping it")
+        pc, pv = close.iloc[-2], vol.iloc[-2]
+        liquid = pc.index[(pc >= MIN_PRICE) & (pv >= MIN_VOL)]
+        n_have = int(close.iloc[-1][liquid].notna().sum()) if len(liquid) else 0
+        coverage = {"session": str(close.index[-1].date()), "liquid_priced": n_have,
+                    "liquid_total": int(len(liquid)), "all_priced": int(close.iloc[-1].notna().sum()),
+                    "all_total": int(close.shape[1]), "dropped": False}
+        log(f"Coverage: {coverage['session']} liquid names priced {n_have}/{len(liquid)}; "
+            f"all names {coverage['all_priced']}/{coverage['all_total']}")
+        if len(liquid) and n_have < 0.98 * len(liquid):
+            log(f"Coverage guard: liquid coverage below 98%; dropping {coverage['session']}")
+            coverage["dropped"] = True
             close, vol = close.iloc[:-1], vol.iloc[:-1]
     # drop today's bar if the US session has not closed yet
     now_et = pd.Timestamp.now(tz="America/New_York")
@@ -220,6 +232,7 @@ def main():
                      f"the worst {G2_CUT:.0f}% of the last {PCT_WINDOW} sessions. Survivorship bias: today's stock list only.",
             "gate3": "from the Trade Journal, not this script",
         },
+        "coverage": coverage,
         "universe_info": info,
         "no_data_tickers": len(failed),
         "log": log_lines + engine.log_lines,
