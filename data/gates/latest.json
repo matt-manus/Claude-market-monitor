@@ -1,28 +1,28 @@
 {
- "run_utc": "2026-12-02 23:40",
- "session": "2026-12-02",
+ "run_utc": "2026-12-03 21:52",
+ "session": "2026-12-03",
  "gate1": {
   "closed": false,
-  "ratio_pct": 2.7349,
-  "new_high": 94,
-  "new_low": 32,
-  "universe": 2267,
+  "ratio_pct": 2.0435,
+  "new_high": 93,
+  "new_low": 46,
+  "universe": 2300,
   "closed_since": null
  },
  "gate2": {
   "closed": false,
-  "excess_pct": 6.5216,
-  "pctile": 72.3545,
-  "port_ret_pct": 4.7612,
-  "spy_ret_pct": -1.7604,
-  "n_stocks": 47.0
+  "excess_pct": 3.1604,
+  "pctile": 60.9788,
+  "port_ret_pct": 1.1494,
+  "spy_ret_pct": -2.011,
+  "n_stocks": 46.0
  },
  "gate4": {
   "closed": true,
-  "spy": 738.86,
-  "spy_sma200": 734.1673,
-  "iwm": 276.97,
-  "iwm_sma200": 279.8364
+  "spy": 739.18,
+  "spy_sma200": 734.4317,
+  "iwm": 276.71,
+  "iwm_sma200": 279.9
  },
  "rules": {
   "gate1": "(new highs - new lows) / universe < -2.0% -> closed. New high/low = close is the highest/lowest close of the last 252 sessions (closing prices). Universe = close >= $5, volume >= 300,000 that day, with 252 sessions of history.",
@@ -31,30 +31,29 @@
   "gate3": "from the Trade Journal, not this script"
  },
  "coverage": {
-  "session": "2026-12-02",
-  "liquid_priced": 2458,
-  "liquid_total": 2465,
-  "all_priced": 4401,
-  "all_total": 4540,
+  "session": "2026-12-03",
+  "liquid_priced": 2377,
+  "liquid_total": 2377,
+  "all_priced": 4431,
+  "all_total": 4561,
   "dropped": false
  },
  "universe_info": {
   "screener_ok": true,
-  "symdir_ok": true,
-  "candidates": 4540
+  "symdir_ok": false,
+  "candidates": 4561
  },
  "no_data_tickers": 0,
  "log": [
-  "[23:43:48Z] Bars: 4540 tickers x 1133 days; no data for 0",
-  "[23:43:49Z] Coverage: 2026-12-02 liquid names priced 2458/2465; all names 4401/4540",
-  "[23:40:50Z] NASDAQ screener rows: 7341",
-  "[23:40:51Z] NASDAQ Trader symbol directory rows: 13307",
-  "[23:40:51Z] Kept by screener name but flagged by symbol-directory name: 26 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; MMLP=Martin Midstream Partners L.P. Limited Partnership; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
-  "[23:40:51Z] Candidate tickers after filters: 4540",
-  "[23:40:57Z] downloaded 200/4540",
-  "[23:41:36Z] downloaded 1200/4540",
-  "[23:42:15Z] downloaded 2200/4540",
-  "[23:42:55Z] downloaded 3200/4540",
-  "[23:43:33Z] downloaded 4200/4540"
+  "[21:55:15Z] Bars: 4561 tickers x 1133 days; no data for 0",
+  "[21:55:15Z] Coverage: 2026-12-03 liquid names priced 2377/2377; all names 4431/4561",
+  "[21:52:04Z] NASDAQ screener rows: 7339",
+  "[21:52:04Z] NASDAQ Trader symbol directory FAILED: KeyError(\"None of [Index(['symbol', 'Security Name', 'ETF', 'Test Issue'], dtype='str')] are in the [columns]\")",
+  "[21:52:04Z] Candidate tickers after filters: 4561",
+  "[21:52:12Z] downloaded 200/4561",
+  "[21:52:54Z] downloaded 1200/4561",
+  "[21:53:35Z] downloaded 2200/4561",
+  "[21:54:16Z] downloaded 3200/4561",
+  "[21:54:57Z] downloaded 4200/4561"
  ]
 }
