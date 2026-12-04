@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-04 02:42",
+ "run_utc": "2026-12-04 11:18",
  "session": "2026-12-03",
  "gate1": {
   "closed": false,
@@ -11,11 +11,11 @@
  },
  "gate2": {
   "closed": false,
-  "excess_pct": 3.1604,
-  "pctile": 61.5079,
-  "port_ret_pct": 1.1494,
+  "excess_pct": 3.8124,
+  "pctile": 64.1534,
+  "port_ret_pct": 1.8014,
   "spy_ret_pct": -2.011,
-  "n_stocks": 46.0
+  "n_stocks": 45.0
  },
  "gate4": {
   "closed": true,
@@ -32,9 +32,9 @@
  },
  "coverage": {
   "session": "2026-12-03",
-  "liquid_priced": 2375,
-  "liquid_total": 2376,
-  "all_priced": 4556,
+  "liquid_priced": 2374,
+  "liquid_total": 2375,
+  "all_priced": 4555,
   "all_total": 4560,
   "dropped": false
  },
@@ -45,16 +45,16 @@
  },
  "no_data_tickers": 0,
  "log": [
-  "[02:46:12Z] Bars: 4560 tickers x 1133 days; no data for 0",
-  "[02:46:12Z] Coverage: 2026-12-03 liquid names priced 2375/2376; all names 4556/4560",
-  "[02:42:03Z] NASDAQ screener rows: 7342",
-  "[02:42:04Z] NASDAQ Trader symbol directory rows: 13319",
-  "[02:42:04Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
-  "[02:42:04Z] Candidate tickers after filters: 4560",
-  "[02:42:13Z] downloaded 200/4560",
-  "[02:43:07Z] downloaded 1200/4560",
-  "[02:44:01Z] downloaded 2200/4560",
-  "[02:44:55Z] downloaded 3200/4560",
-  "[02:45:49Z] downloaded 4200/4560"
+  "[11:22:35Z] Bars: 4560 tickers x 1133 days; no data for 0",
+  "[11:22:35Z] Coverage: 2026-12-03 liquid names priced 2374/2375; all names 4555/4560",
+  "[11:18:41Z] NASDAQ screener rows: 7342",
+  "[11:18:42Z] NASDAQ Trader symbol directory rows: 13314",
+  "[11:18:42Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
+  "[11:18:42Z] Candidate tickers after filters: 4560",
+  "[11:18:51Z] downloaded 200/4560",
+  "[11:19:42Z] downloaded 1200/4560",
+  "[11:20:33Z] downloaded 2200/4560",
+  "[11:21:23Z] downloaded 3200/4560",
+  "[11:22:14Z] downloaded 4200/4560"
  ]
 }
