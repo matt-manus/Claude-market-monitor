@@ -1,10 +1,10 @@
 ticker,close,volume,dollar_vol,close_63d_ago,ret_63d_pct,has_bar,breadth_universe,momentum_universe,momentum_stock,industry
 A,184.37,1368000.0,252218153.3203,150.86,22.2126,True,True,True,True,Biotechnology: Laboratory Analytical Instruments
 AA,37.18,4031500.0,149891171.2303,49.97,-25.5954,True,True,True,False,Aluminum
-AAC,9.99,1252.0,12507.4797,10.06,-0.6958,True,False,False,False,Metal Fabrications
+AAC,9.99,1300.0,12986.9997,10.06,-0.6958,True,False,False,False,Metal Fabrications
 AACI,10.15,0.0,0.0,10.04,1.0956,True,False,False,False,Blank Checks
 AACO,10.07,0.0,0.0,9.97,1.003,True,False,False,False,Unclassified
-AACP,10.16,2736.0,27797.7596,10.06,0.994,True,False,False,False,Blank Checks
+AACP,10.16,2700.0,27431.9996,10.06,0.994,True,False,False,False,Blank Checks
 AADX,8.18,1483400.0,12134212.4527,12.93,-36.7363,True,True,True,False,Military/Government/Technical
 AAL,12.26,57890200.0,709733865.25,13.13,-6.626,True,True,True,False,Air Freight/Delivery Services
 AAMI,90.67,419200.0,38008863.2324,93.58,-3.1096,True,True,True,False,Investment Managers
@@ -30,7 +30,7 @@ ABTC,4.73,1934200.0,9148766.0369,7.99,-40.801,True,False,False,False,Finance: Co
 ABUS,4.36,1191500.0,5194940.1591,5.15,-15.3398,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 ABVX,79.26,841300.0,66681439.7972,114.79,-30.9522,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 ABX,5.96,617100.0,3677916.0235,9.61,-37.9813,True,True,False,False,Investment Managers
-ACAA,10.16,513697.0,5219161.4416,9.97,1.9057,True,True,True,False,Blank Checks
+ACAA,10.16,513700.0,5219191.9216,9.97,1.9057,True,True,True,False,Blank Checks
 ACAD,17.87,1342400.0,23988689.1266,28.02,-36.2241,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 ACB,4.16,392800.0,1634047.9401,3.95,5.3165,True,False,False,False, Medicinal Chemicals and Botanical Products 
 ACCL,2.3,10500.0,24149.9995,2.74,-16.0584,True,False,False,False,Professional Services
@@ -41,7 +41,7 @@ ACDC,3.65,1873200.0,6837180.1786,5.15,-29.1262,True,False,False,False,Oilfield S
 ACEL,13.53,386200.0,5225285.8969,11.88,13.8889,True,True,True,False,Services-Misc. Amusement & Recreation
 ACET,2.06,220500.0,454229.9874,9.59,-78.5193,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 ACFN,15.19,5000.0,75949.9979,19.03,-20.1787,True,False,False,False,Military/Government/Technical
-ACGC,10.165,5029.0,51119.7848,10.02,1.4471,True,False,False,False,Blank Checks
+ACGC,10.17,5000.0,50850.0004,10.02,1.497,True,False,False,False,Blank Checks
 ACGL,105.36,1320700.0,139148952.8061,98.1,7.4006,True,True,True,False,Property-Casualty Insurers
 ACHC,38.26,1443200.0,55216829.5776,28.13,36.0114,True,True,True,True,Medical Specialities
 ACHR,3.38,17202700.0,58145127.9687,5.71,-40.8056,True,False,False,False,Aerospace
@@ -63,7 +63,7 @@ ACT,44.53,269800.0,12014193.6707,49.27,-9.6205,True,False,False,False,Specialty 
 ACTG,4.26,81900.0,348894.0187,4.54,-6.1674,True,False,False,False,Multi-Sector Companies
 ACU,67.14,63600.0,4270103.9612,63.14,6.3351,True,False,False,False,Industrial Machinery/Components
 AD,31.95,451400.0,14422230.3444,38.5,-17.013,True,True,True,False,Telecommunications Equipment
-ADAC,10.16,74747.0,759429.5086,10.09,0.6938,True,False,False,False,Blank Checks
+ADAC,10.16,74800.0,759967.9886,10.09,0.6938,True,False,False,False,Blank Checks
 ADAM,4.87,941400.0,4584617.8923,9.75,-50.0513,True,False,False,False,Real Estate Investment Trusts
 ADBE,218.6,4568900.0,998761567.8864,266.51,-17.9768,True,True,True,False,Computer Software: Prepackaged Software
 ADC,72.79,1087700.0,79173683.9958,72.62,0.2341,True,True,True,False,Real Estate Investment Trusts
@@ -84,7 +84,7 @@ ADUR,8.59,149300.0,1282487.0228,13.58,-36.7452,True,False,False,False,Major Chem
 ADUS,122.7,90100.0,11055269.725,118.76,3.3176,True,False,False,False,Medical/Nursing Services
 ADV,29.3,67600.0,1980679.9484,31.45,-6.8363,True,False,False,False,Business Services
 ADXN,3.41,6700.0,22847.0006,3.65,-6.5753,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-AEAQ,10.17,28098.0,285756.6621,10.1,0.6931,True,False,False,False,Unclassified
+AEAQ,10.17,28100.0,285777.0021,10.1,0.6931,True,False,False,False,Unclassified
 AEBI,9.47,242400.0,2295528.0647,12.95,-26.8726,True,False,False,False,Auto Manufacturing
 AEC,2.28,34800.0,79343.999,4.22,-45.9716,True,False,False,False,Metal Mining
 AEE,113.76,2443100.0,277927061.219,106.47,6.847,True,True,True,False,Power Generation
@@ -130,7 +130,7 @@ AGO,70.9,255500.0,18114950.3899,75.69,-6.3284,True,False,False,False,Property-Ca
 AGPU,6.15,192300.0,1182645.0183,10.67,-42.3618,True,False,False,False,Industrial Specialties
 AGRO,8.19,237600.0,1945943.9003,11.77,-30.4163,True,False,False,False,Farming/Seeds/Milling
 AGX,314.64,425700.0,133942254.2358,417.99,-24.7255,True,True,True,False,Engineering & Construction
-AGXI,21.2,7437.0,157664.4057,9.5,123.1579,True,False,False,False,Environmental Services
+AGXI,21.2,7500.0,159000.0057,9.5,123.1579,True,False,False,False,Environmental Services
 AGYS,117.96,188800.0,22270847.8271,111.36,5.9267,True,False,False,False,EDP Services
 AHCO,7.89,1032100.0,8143268.8622,6.49,21.5717,True,True,True,True,Medical/Nursing Services
 AHR,61.99,5403200.0,334944377.0691,54.72,13.2858,True,True,True,False,Real Estate Investment Trusts
@@ -193,7 +193,7 @@ ALMS,4.29,1484800.0,6369791.9434,11.1,-61.3514,True,False,False,False,Biotechnol
 ALMU,5.56,367800.0,2044967.979,12.94,-57.0325,True,True,False,False,Semiconductors
 ALNT,81.51,80600.0,6569706.1722,94.62,-13.8554,True,False,False,False,Electrical Products
 ALNY,176.68,2789900.0,492919511.5662,266.11,-33.6064,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-ALOV,10.09,2818.0,28433.6204,9.98,1.1022,True,False,False,False,Unclassified
+ALOV,10.09,3000.0,30270.0005,9.98,1.1022,True,False,False,False,Unclassified
 ALOY,4.29,1426200.0,6118397.9456,10.1,-57.5248,True,False,False,False,Metal Mining
 ALP,2.89,9700.0,28033.001,4.95,-41.6162,True,False,False,False,Finance: Consumer Services
 ALPX,10.04,0.0,0.0,9.95,0.9045,True,False,False,False,Blank Checks
@@ -330,7 +330,7 @@ ARQQ,23.92,3533300.0,84516536.2696,21.37,11.9326,True,True,True,False,Computer S
 ARQT,29.86,1115000.0,33293900.6805,23.9,24.9372,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 ARR,11.73,3469700.0,40699579.4117,16.35,-28.2569,True,True,True,False,Real Estate Investment Trusts
 ARRY,4.15,5515200.0,22888080.526,4.6,-9.7826,True,False,False,False,Semiconductors
-ARTC,10.07,1107.0,11147.4897,9.97,1.003,True,False,False,False,Blank Checks
+ARTC,10.07,1100.0,11076.9997,9.97,1.003,True,False,False,False,Blank Checks
 ARTNA,32.12,29200.0,937903.9688,36.19,-11.2462,True,False,False,False,Water Supply
 ARTV,4.11,448400.0,1842924.0599,11.19,-63.2708,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 ARTW,2.58,6300.0,16253.9995,3.32,-22.2892,True,False,False,False,Industrial Machinery/Components
@@ -340,7 +340,7 @@ ARWR,52.0,1346600.0,70023200.0,86.34,-39.773,True,True,True,False,Biotechnology:
 ARX,20.01,905400.0,18117054.2072,19.88,0.6539,True,True,True,False,Specialty Insurers
 ARXS,55.66,738000.0,41077079.8874,53.62,3.8046,True,True,True,False,Military/Government/Technical
 AS,30.41,2995100.0,91080990.543,29.53,2.98,True,True,True,False,Apparel
-ASA,47.71,31375.0,1496901.2213,63.09,-24.3779,True,False,False,False,Precious Metals
+ASA,47.71,31400.0,1498093.9713,63.09,-24.3779,True,False,False,False,Precious Metals
 ASAN,9.14,6631500.0,60611912.2767,8.81,3.7457,True,True,True,False,Computer Software: Prepackaged Software
 ASB,27.98,1180200.0,33021995.4597,31.07,-9.9453,True,True,True,False,Major Banks
 ASBH,19.42,105100.0,2041042.008,,,True,False,False,False,Unclassified
@@ -410,7 +410,7 @@ AVA,39.68,400900.0,15907712.1223,37.55,5.6724,True,True,True,False,Power Generat
 AVAH,12.87,2927700.0,37679498.665,13.58,-5.2283,True,True,True,False,Medical/Nursing Services
 AVAV,104.06,780300.0,81198016.095,144.65,-28.0608,True,True,True,False,Aerospace
 AVBC,21.22,361900.0,7679517.7515,22.09,-3.9384,True,True,True,False,Banks
-AVBH,34.04,39190.0,1334027.6359,31.92,6.6416,True,False,False,False,Commercial Banks
+AVBH,34.04,39200.0,1334368.0359,31.92,6.6416,True,False,False,False,Commercial Banks
 AVBP,12.72,623600.0,7932192.1665,30.95,-58.9015,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 AVEX,16.11,719600.0,11592756.4392,16.47,-2.1858,True,True,True,False,Aerospace
 AVGO,317.18,28200900.0,8944761255.4504,357.9,-11.3775,True,True,True,False,Semiconductors
@@ -426,7 +426,7 @@ AVTR,14.8,8003100.0,118445881.5265,14.97,-1.1356,True,True,True,False,Biotechnol
 AVTX,8.06,1986100.0,16007966.8334,19.23,-58.0863,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 AVX,3.05,51000.0,155549.9976,3.65,-16.4384,True,False,False,False,Finance: Consumer Services
 AVY,186.44,461300.0,86004773.1262,175.06,6.5006,True,True,True,False,Containers/Packaging
-AVZO,6.9,307691.0,2123067.9293,16.925,-59.2319,True,True,False,False,Biotechnology: Pharmaceutical Preparations
+AVZO,6.9,307800.0,2123820.0294,16.925,-59.2319,True,True,False,False,Biotechnology: Pharmaceutical Preparations
 AWI,184.48,257200.0,47448254.9011,173.33,6.4328,True,False,False,False,Plastic Products
 AWK,157.04,1605800.0,252174821.2189,140.7,11.6134,True,True,True,False,Water Supply
 AWR,89.91,149600.0,13450536.5479,88.53,1.5588,True,False,False,False,Water Supply
@@ -467,7 +467,7 @@ BAND,38.19,499700.0,19083542.3138,43.77,-12.7485,True,True,True,False,Computer S
 BANF,117.82,132300.0,15587585.9596,112.89,4.3671,True,False,False,False,Major Banks
 BANL,5.84,6500.0,37960.001,9.01,-35.1831,True,False,False,False,Oil Refining/Marketing
 BANR,67.37,274200.0,18472854.7531,71.15,-5.3127,True,False,False,False,Major Banks
-BANX,18.31,48661.0,890982.884,20.8,-11.9712,True,False,False,False,Trusts Except Educational Religious and Charitable
+BANX,18.31,48800.0,893527.9739,20.8,-11.9712,True,False,False,False,Trusts Except Educational Religious and Charitable
 BAP,352.44,177800.0,62663832.4341,382.53,-7.866,True,False,False,False,Commercial Banks
 BARK,9.2,46000.0,423199.9912,10.74,-14.3389,True,False,False,False,Other Specialty Stores
 BATRA,57.14,38300.0,2188461.9766,55.86,2.2914,True,False,False,False,Services-Misc. Amusement & Recreation
@@ -494,7 +494,7 @@ BBWI,18.08,6715500.0,121416239.4876,19.51,-7.3296,True,True,True,False,Other Spe
 BBY,105.61,2770700.0,292613628.6911,90.27,16.9935,True,True,True,False,Consumer Electronics/Video Chains
 BC,74.5,914200.0,68107900.0,74.43,0.094,True,True,True,False,Industrial Machinery/Components
 BCAL,21.12,205900.0,4348608.1728,21.9,-3.5616,True,False,False,False,Major Banks
-BCAT,12.46,389889.0,4858016.9549,16.0,-22.125,True,True,False,False,Finance/Investors Services
+BCAT,12.46,390000.0,4859400.0149,16.0,-22.125,True,True,False,False,Finance/Investors Services
 BCAX,10.65,998700.0,10636154.619,23.17,-54.0354,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 BCBP,8.98,236900.0,2127361.8916,8.67,3.5755,True,False,False,False,Savings Institutions
 BCC,64.23,279900.0,17977977.9396,79.21,-18.9117,True,False,False,False,RETAIL: Building Materials
@@ -510,18 +510,18 @@ BCS,21.46,5379800.0,115450503.0746,27.0,-20.5185,True,True,True,False,Commercial
 BCSF,10.36,467500.0,4843299.8395,11.82,-12.3519,True,True,False,False,Finance/Investors Services
 BCSS,10.27,38600.0,396422.0177,10.315,-0.4362,True,False,False,False,Unclassified
 BCTX,2.29,3453600.0,7908743.8683,3.57,-35.8543,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-BCX,11.19,119738.0,1339868.1698,13.06,-14.3185,True,False,False,False,Finance/Investors Services
+BCX,11.19,119700.0,1339442.9498,13.06,-14.3185,True,False,False,False,Finance/Investors Services
 BCYC,3.33,296500.0,987344.9774,4.3,-22.5581,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 BDC,112.17,364100.0,40841096.3333,122.28,-8.2679,True,True,True,False,Telecommunications Equipment
 BDCI,10.215,0.0,0.0,10.145,0.69,True,False,False,False,Blank Checks
-BDJ,8.58,1194150.0,10245806.9089,9.89,-13.2457,True,True,True,False,Finance Companies
+BDJ,8.58,1194200.0,10246235.9089,9.89,-13.2457,True,True,True,False,Finance Companies
 BDL,45.53,5400.0,245861.9934,46.99,-3.1071,True,False,False,False,Restaurants
 BDN,2.84,1820800.0,5171071.8437,3.12,-8.9744,True,False,False,False,Real Estate Investment Trusts
 BDRX,2.82,696100.0,1963001.9535,6.784,-58.4316,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 BDSX,9.46,151500.0,1433190.0058,26.18,-63.8655,True,False,False,False,Medical Specialities
 BDX,217.58,1243400.0,270538974.2767,184.74,17.7763,True,True,True,False,Medical/Dental Instruments
 BE,215.51,15269400.0,3290708310.1227,252.87,-14.7744,True,True,True,False,Industrial Machinery/Components
-BEAG,10.66,5681.0,60559.4591,10.78,-1.1132,True,False,False,False,Blank Checks
+BEAG,10.66,5700.0,60761.9991,10.78,-1.1132,True,False,False,False,Blank Checks
 BEAM,27.77,1739100.0,48294807.7961,29.66,-6.3722,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 BEBE,10.11,0.0,0.0,9.98,1.3026,True,False,False,False,Diversified Commercial Services
 BEEP,1.96,42900.0,84084.0016,3.02,-35.0993,True,False,False,False,Real Estate
@@ -547,28 +547,28 @@ BGC,11.17,3311100.0,36984987.2526,12.17,-8.2169,True,True,True,False,Investment 
 BGDE,2.0,153300.0,306600.0,6.87,-70.8879,True,False,False,False,Finance: Consumer Services
 BGIN,5.48,156600.0,858168.003,2.015,171.9603,True,False,False,False,Finance: Consumer Services
 BGM,7.72,0.0,0.0,8.55,-9.7076,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-BGR,16.91,18070.0,305563.6972,17.2,-1.6861,True,False,False,False,Trusts Except Educational Religious and Charitable
+BGR,16.91,18100.0,306070.9972,17.2,-1.6861,True,False,False,False,Trusts Except Educational Religious and Charitable
 BGS,4.1,2618900.0,10737489.7502,3.29,24.6201,True,False,False,False,Packaged Foods
 BGSF,3.43,9300.0,31899.0006,5.44,-36.9485,True,False,False,False,Professional Services
 BGSI,76.25,58700.0,4475875.0,90.47,-15.7179,True,False,False,False,Unclassified
-BGT,9.68,493048.0,4772704.7905,11.03,-12.2393,True,True,False,False,Trusts Except Educational Religious and Charitable
-BGY,5.27,187710.0,989231.6964,5.91,-10.8291,True,False,False,False,Trusts Except Educational Religious and Charitable
+BGT,9.68,493000.0,4772240.1505,11.03,-12.2393,True,True,False,False,Trusts Except Educational Religious and Charitable
+BGY,5.27,187700.0,989178.9964,5.91,-10.8291,True,False,False,False,Trusts Except Educational Religious and Charitable
 BH,408.34,60100.0,24541233.7799,383.75,6.4078,True,False,False,False,Restaurants
-BHAV,10.13,5165.0,52321.4506,10.03,0.997,True,False,False,False,Blank Checks
+BHAV,10.13,5200.0,52676.0006,10.03,0.997,True,False,False,False,Blank Checks
 BHB,37.97,70200.0,2665494.0857,40.39,-5.9916,True,False,False,False,Major Banks
 BHC,9.26,4696700.0,43491443.075,6.56,41.1585,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 BHE,59.88,183100.0,10964028.1956,72.64,-17.5661,True,False,False,False,Electrical Products
 BHF,43.78,1896300.0,83020011.6852,53.58,-18.2904,True,True,True,False,Life Insurance
-BHK,8.15,760691.0,6199631.3598,8.94,-8.8367,True,True,True,False,Finance Companies
+BHK,8.15,760700.0,6199704.7098,8.94,-8.8367,True,True,True,False,Finance Companies
 BHM,7.94,9300.0,73842.0005,8.85,-10.2825,True,False,False,False,Real Estate Investment Trusts
 BHP,76.16,2644900.0,201435593.6859,90.42,-15.7708,True,True,True,False,Coal Mining
 BHRB,68.74,207300.0,14249801.5572,72.35,-4.9896,True,False,False,False,Major Banks
 BHVN,14.42,1563700.0,22548554.1193,15.69,-8.0943,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 BIAF,2.02,548500.0,1107969.9895,15.27,-86.7714,True,False,False,False,Biotechnology: Commercial Physical & Biological Resarch
-BID,9.97,8414.0,83887.5822,10.01,-0.3996,True,False,False,False,Blank Checks
+BID,9.97,8400.0,83748.0022,10.01,-0.3996,True,False,False,False,Blank Checks
 BIDU,62.47,2465500.0,154019788.0096,99.47,-37.1971,True,True,True,False,Computer Software: Programming Data Processing
 BIIB,301.54,1982700.0,597863374.942,220.83,36.5485,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-BIII,10.31,142510.0,1469278.1598,10.06,2.4851,True,False,False,False,Blank Checks
+BIII,10.31,142500.0,1469175.0598,10.06,2.4851,True,False,False,False,Blank Checks
 BILI,11.59,2338700.0,27105533.3569,15.23,-23.9002,True,True,True,False,EDP Services
 BILL,61.99,2361300.0,146376990.9634,49.16,26.0985,True,True,True,True,Computer Software: Prepackaged Software
 BIO,370.09,98900.0,36601900.6378,386.11,-4.1491,True,False,False,False,Biotechnology: Laboratory Analytical Instruments
@@ -576,7 +576,7 @@ BIO-B,389.98,0.0,0.0,365.08,6.8204,True,False,False,False,Unclassified
 BIOA,5.48,566500.0,3104420.0108,9.59,-42.8571,True,True,False,False,Biotechnology: Pharmaceutical Preparations
 BIP,46.51,2466100.0,114698306.8607,37.13,25.2626,True,True,True,True,Oil & Gas Production
 BIRK,33.28,1320300.0,43939582.3883,34.0,-2.1177,True,True,True,False,Shoe Manufacturing
-BIT,10.96,322019.0,3529328.2523,11.88,-7.7441,True,True,False,False,Trusts Except Educational Religious and Charitable
+BIT,10.96,322000.0,3529120.0123,11.88,-7.7441,True,True,False,False,Trusts Except Educational Religious and Charitable
 BIXI,10.165,300.0,3049.5,10.1,0.6436,True,False,False,False,Unclassified
 BJ,102.41,1563000.0,160066835.7239,93.19,9.8938,True,True,True,False,Department/Specialty Retail Stores
 BJRI,66.7,519200.0,34630638.4155,59.89,11.3708,True,True,True,False,Restaurants
@@ -586,7 +586,7 @@ BKKT,1.95,1466500.0,2859675.0699,8.33,-76.5906,True,False,False,False,Finance: C
 BKNG,150.5,6729200.0,1012744600.0,193.29,-22.1377,True,True,True,False,Transportation Services
 BKR,48.91,4568700.0,223455116.3029,63.5,-22.9764,True,True,True,False,Oil and Gas Field Machinery
 BKSY,16.08,881000.0,14166479.9328,20.5,-21.561,True,True,True,False,Radio And Television Broadcasting And Communications Equipment
-BKT,9.69,283536.0,2747463.721,10.23,-5.2786,True,False,False,False,Investment Bankers/Brokers/Service
+BKT,9.69,283600.0,2748083.881,10.23,-5.2786,True,False,False,False,Investment Bankers/Brokers/Service
 BKTI,59.55,44700.0,2661884.9659,73.16,-18.6031,True,False,False,False,Radio And Television Broadcasting And Communications Equipment
 BKU,40.2,546600.0,21973320.417,46.38,-13.3247,True,True,True,False,Savings Institutions
 BKV,17.81,821200.0,14625571.5614,26.06,-31.6577,True,True,True,False,Oil & Gas Production
@@ -605,14 +605,14 @@ BLSH,17.5,3098000.0,54215000.0,36.0,-51.3889,True,True,True,False,Finance: Consu
 BLSM,14.38,115700.0,1663766.0132,22.01,-34.6661,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 BLTE,143.41,157400.0,22572734.5764,193.61,-25.9284,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 BLUW,10.47,2900.0,30363.0008,10.37,0.9643,True,False,False,False,Unclassified
-BLW,11.16,230060.0,2567469.5649,12.55,-11.0757,True,False,False,False,Other Consumer Services
+BLW,11.16,230100.0,2567915.9649,12.55,-11.0757,True,False,False,False,Other Consumer Services
 BLX,47.98,119400.0,5728811.9453,55.64,-13.7671,True,False,False,False,Commercial Banks
 BLZE,9.53,1734300.0,16527878.5369,13.455,-29.1713,True,True,True,False,Computer Software: Prepackaged Software
 BLZR,10.32,4400.0,45407.9987,10.22,0.9785,True,False,False,False,Blank Checks
 BMA,51.85,313200.0,16239419.5221,78.57,-34.0079,True,True,True,False,Commercial Banks
 BMBL,6.0,2326600.0,13959600.0,2.9,106.8965,True,True,True,True,Computer Software: Programming Data Processing
-BME,46.79,35077.0,1641252.8621,45.81,2.1393,True,False,False,False,Trusts Except Educational Religious and Charitable
-BMEZ,17.59,112189.0,1973404.5271,16.97,3.6535,True,False,False,False,Trusts Except Educational Religious and Charitable
+BME,46.79,35100.0,1642329.0321,45.81,2.1393,True,False,False,False,Trusts Except Educational Religious and Charitable
+BMEZ,17.59,112200.0,1973598.0171,16.97,3.6535,True,False,False,False,Trusts Except Educational Religious and Charitable
 BMHL,3.45,0.0,0.0,5.97,-42.2111,True,False,False,False,Finance: Consumer Services
 BMI,165.0,247100.0,40771500.0,132.49,24.5377,True,False,False,False,Industrial Machinery/Components
 BMM,2.68,324500.0,869660.0217,6.19,-56.7044,True,False,False,False,Unclassified
@@ -634,7 +634,7 @@ BNY,146.14,2118300.0,309568360.7071,164.84,-11.3443,True,True,True,False,Major B
 BOBS,20.85,768600.0,16025310.2932,17.64,18.1973,True,True,True,False,Other Specialty Stores
 BOC,13.64,93300.0,1272612.032,13.76,-0.8721,True,False,False,False,Real Estate
 BODI,2.19,37300.0,81687.0021,5.745,-61.8799,True,False,False,False,Other Consumer Services
-BOE,10.7,138730.0,1484410.9735,12.46,-14.1252,True,False,False,False,Trusts Except Educational Religious and Charitable
+BOE,10.7,138700.0,1484089.9735,12.46,-14.1252,True,False,False,False,Trusts Except Educational Religious and Charitable
 BOH,63.47,357600.0,22696872.4365,77.19,-17.7743,True,True,True,False,Major Banks
 BOKF,117.31,163500.0,19180184.6008,136.7,-14.1843,True,False,False,False,Major Banks
 BOLD,2.67,74800.0,199716.0057,2.87,-6.9686,True,False,False,False,Biotechnology: Pharmaceutical Preparations
@@ -665,11 +665,11 @@ BRKH,10.06,0.0,0.0,10.05,0.0995,True,False,False,False,Blank Checks
 BRKR,60.87,2066100.0,125763504.7932,58.5,4.0513,True,True,True,False,Biotechnology: Laboratory Analytical Instruments
 BRO,75.26,1794100.0,135023969.8326,71.42,5.3767,True,True,True,False,Specialty Insurers
 BROS,35.36,2606600.0,92169377.5909,46.58,-24.0876,True,True,True,False,Restaurants
-BRRK,9.85,109.0,1073.65,,,True,False,False,False,Unclassified
+BRRK,9.85,100.0,985.0,,,True,False,False,False,Unclassified
 BRSL,8.81,1429600.0,12594776.5999,11.3,-22.0354,True,True,True,False,Services-Misc. Amusement & Recreation
 BRSP,3.27,1908700.0,6241448.9636,4.68,-30.1282,True,False,False,False,Real Estate Investment Trusts
 BRT,12.8,416800.0,5335040.0795,14.35,-10.8014,True,True,True,False,Real Estate Investment Trusts
-BRTM,9.8,126.0,1234.8,,,True,False,False,False,Blank Checks
+BRTM,9.8,100.0,980.0,,,True,False,False,False,Blank Checks
 BRUN,4.38,2529400.0,11078772.2895,17.64,-75.1701,True,False,False,False,EDP Services
 BRVE,27.1,337100.0,9135410.1286,26.74,1.3463,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 BRX,30.75,4749500.0,146047125.0,29.15,5.4889,True,True,True,False,Real Estate Investment Trusts
@@ -680,7 +680,7 @@ BSBK,9.14,500.0,4570.0002,9.175,-0.3815,True,False,False,False,Banks
 BSET,19.45,49100.0,954995.0375,19.16,1.5136,True,False,False,False,Home Furnishings
 BSP,41.54,2871000.0,119261342.6285,39.58,4.952,True,True,True,False,Computer Software: Programming Data Processing
 BSRR,40.44,53300.0,2155451.9268,41.08,-1.5579,True,False,False,False,Major Banks
-BST,43.61,180228.0,7859743.19,50.76,-14.0859,True,False,False,False,Finance Companies
+BST,43.61,180200.0,7858522.11,50.76,-14.0859,True,False,False,False,Finance Companies
 BSTZ,24.98,141500.0,3534669.9352,31.17,-19.8588,True,False,False,False,Trusts Except Educational Religious and Charitable
 BSVN,54.74,18000.0,985320.0302,57.43,-4.684,True,False,False,False,Major Banks
 BSX,44.97,14681900.0,660245060.9222,47.8,-5.9205,True,True,True,False,Medical/Dental Instruments
@@ -695,10 +695,10 @@ BTQ,2.49,9519800.0,23704302.0908,3.025,-17.686,True,False,False,False,Unclassifi
 BTSG,69.88,2467900.0,172456845.2217,60.73,15.0667,True,True,True,False,Medical/Nursing Services
 BTU,15.91,2941800.0,46804037.5511,28.85,-44.8527,True,True,True,False,Coal Mining
 BTX,7.53,423000.0,3185190.0887,8.94,-15.7718,True,True,False,False,Unclassified
-BTZ,9.36,634633.0,5940164.6621,9.95,-5.9296,True,True,True,False,Finance/Investors Services
+BTZ,9.36,634600.0,5939855.7821,9.95,-5.9296,True,True,True,False,Finance/Investors Services
 BUD,78.1,1769400.0,138190137.3001,80.35,-2.8002,True,True,True,False,Beverages (Production/Distribution)
 BUDA,6.62,8800.0,58255.999,7.9,-16.2025,True,False,False,False,Beverages (Production/Distribution)
-BUI,24.44,143299.0,3502227.6365,26.63,-8.2238,True,False,False,False,Trusts Except Educational Religious and Charitable
+BUI,24.44,143300.0,3502252.0765,26.63,-8.2238,True,False,False,False,Trusts Except Educational Religious and Charitable
 BULL,3.88,14456400.0,56090833.6544,9.74,-60.1643,True,False,False,False,Investment Bankers/Brokers/Service
 BUR,3.68,1234200.0,4541856.0824,4.35,-15.4023,True,False,False,False,Finance: Consumer Services
 BURL,226.51,1018000.0,230587174.408,265.33,-14.6308,True,True,True,False,Department/Specialty Retail Stores
@@ -755,7 +755,7 @@ CAMP,4.82,309200.0,1490344.0531,4.41,9.2971,True,False,False,False,Biotechnology
 CAMT,99.21,460600.0,45696125.5783,145.72,-31.9174,True,True,True,False,Electronic Components
 CAPN,11.4,0.0,0.0,11.18,1.9678,True,False,False,False,Unclassified
 CAPR,2.07,3522000.0,7290539.7649,9.4,-77.9787,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-CAQ,10.06,1662019.0,16719911.8374,10.03,0.2991,True,True,True,False,Unclassified
+CAQ,10.06,1662000.0,16719720.6974,10.03,0.2991,True,True,True,False,Unclassified
 CAR,144.94,308100.0,44656014.7522,138.73,4.4763,True,True,True,False,Rental/Leasing Companies
 CARE,27.88,235900.0,6576891.802,31.98,-12.8205,True,False,False,False,Major Banks
 CARG,32.64,596200.0,19459967.6361,33.74,-3.2602,True,True,True,False,EDP Services
@@ -764,7 +764,7 @@ CARR,56.04,6103100.0,342017729.5876,59.71,-6.1464,True,True,True,False,Industria
 CARS,13.02,647800.0,8434356.2965,11.73,10.9975,True,True,True,False,EDP Services
 CART,56.23,3762900.0,211587865.2775,51.07,10.1038,True,True,True,False,Business Services
 CASH,70.56,234500.0,16546319.4275,83.19,-15.1821,True,False,False,False,Major Banks
-CASK,16.63,124077.0,2063400.4059,16.4,1.4024,True,False,False,False,Beverages (Production/Distribution)
+CASK,16.63,124100.0,2063782.8959,16.4,1.4024,True,False,False,False,Beverages (Production/Distribution)
 CASS,51.17,55200.0,2824583.8989,55.81,-8.3139,True,False,False,False,Business Services
 CASY,722.52,427100.0,308588300.3418,756.09,-4.4399,True,True,True,False,Retail-Auto Dealers and Gas Stations
 CAT,586.44,2989400.0,1753103743.2983,813.94,-27.9505,True,True,True,False,Construction/Ag Equipment/Trucks
@@ -776,7 +776,7 @@ CBAN,18.53,245200.0,4543556.1684,21.75,-14.8046,True,False,False,False,Major Ban
 CBC,36.73,746600.0,27422617.6582,32.64,12.5306,True,True,True,False,Major Banks
 CBFV,39.04,6100.0,238144.0056,37.6,3.8298,True,False,False,False,Major Banks
 CBIO,23.88,1427100.0,34079146.8023,20.88,14.3678,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-CBK,31.89,35569.0,1134295.3883,34.8,-8.3621,True,False,False,False,Major Banks
+CBK,31.89,35600.0,1135283.9783,34.8,-8.3621,True,False,False,False,Major Banks
 CBL,51.23,115700.0,5927310.947,54.98,-6.8207,True,False,False,False,Real Estate Investment Trusts
 CBLL,29.53,1053800.0,31118714.7236,24.72,19.4579,True,True,True,False,Biotechnology: Electromedical & Electrotherapeutic Apparatus
 CBNA,51.6,10500.0,541799.984,47.57,8.4717,True,False,False,False,Major Banks
@@ -813,7 +813,7 @@ CCS,50.29,251800.0,12663022.2305,64.51,-22.0431,True,False,False,False,Homebuild
 CCSI,42.71,122400.0,5227703.8879,35.36,20.7862,True,False,False,False,Computer Software: Prepackaged Software
 CCTG,12.15,763300.0,9274094.7088,12.44,-2.3312,True,True,True,False,Building Products
 CCU,9.8,59200.0,580160.0113,11.88,-17.5084,True,False,False,False,Beverages (Production/Distribution)
-CCZ,64.0,413.0,26432.0,66.45,-3.687,False,False,False,False,Cable & Other Pay Television Services
+CCZ,64.0,400.0,25600.0,66.45,-3.687,False,False,False,False,Cable & Other Pay Television Services
 CD,3.84,393800.0,1512191.9662,4.07,-5.6511,True,False,False,False,Finance: Consumer Services
 CDE,13.38,48575800.0,649944209.5591,21.24,-37.0056,True,True,True,False,Precious Metals
 CDLR,5.62,123000.0,691259.9859,24.93,-77.4569,True,False,False,False,Marine Transportation
@@ -841,31 +841,31 @@ CEPU,10.51,298600.0,3138286.0683,14.04,-25.1424,True,False,False,False,Electric 
 CEPV,10.24,0.0,0.0,10.38,-1.3488,True,False,False,False,Unclassified
 CERS,2.33,1963100.0,4574022.8502,2.59,-10.0386,True,False,False,False,Medical/Dental Instruments
 CERT,11.15,2422800.0,27014219.0758,7.94,40.4282,True,True,True,True,Computer Software: Prepackaged Software
-CET,53.07,11339.0,601760.7265,54.78,-3.1216,True,False,False,False,Finance/Investors Services
+CET,53.07,11300.0,599690.9966,54.78,-3.1216,True,False,False,False,Finance/Investors Services
 CEVA,25.19,261400.0,6584666.1396,26.95,-6.5306,True,False,False,False,Computer Software: Programming Data Processing
 CF,120.31,1504900.0,181054515.3259,133.35,-9.7788,True,True,True,False,Agricultural Chemicals
-CFBK,33.3,36607.0,1219013.0721,35.7,-6.7227,True,False,False,False,Major Banks
+CFBK,33.3,36600.0,1218779.9721,35.7,-6.7227,True,False,False,False,Major Banks
 CFFI,104.69,32100.0,3360549.0784,94.89,10.3278,True,False,False,False,Major Banks
 CFFN,7.72,705800.0,5448775.8519,8.87,-12.9651,True,True,True,False,Savings Institutions
 CFG,59.25,3851900.0,228225075.0,70.78,-16.2899,True,True,True,False,Major Banks
 CG,40.32,2928200.0,118065023.1064,46.97,-14.158,True,True,True,False,Investment Managers
 CGAU,20.53,862600.0,17709178.5923,22.92,-10.4276,True,True,True,False,Precious Metals
 CGBD,10.82,380100.0,4112681.884,11.69,-7.4423,True,True,False,False,Finance: Consumer Services
-CGCF,9.815,503.0,4936.9448,9.84,-0.2541,True,False,False,False,Blank Checks
+CGCF,9.82,500.0,4909.9998,9.84,-0.2033,True,False,False,False,Blank Checks
 CGEM,11.03,906900.0,10003106.7578,22.09,-50.0679,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 CGEN,2.4,325300.0,780720.031,2.59,-7.3359,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 CGNT,8.09,249500.0,2018455.0381,8.47,-4.4864,True,False,False,False,Computer Software: Prepackaged Software
 CGNX,49.99,1541700.0,77069585.5877,62.25,-19.6948,True,True,True,False,Industrial Machinery/Components
 CGON,84.82,1620200.0,137425363.5056,74.67,13.5931,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 CHA,13.25,1511500.0,20027375.0,11.66,13.6364,True,True,True,False,Restaurants
-CHAR,11.03,4574.0,50451.2188,10.95,0.7306,True,False,False,False,Unclassified
+CHAR,11.03,4600.0,50737.9988,10.95,0.7306,True,False,False,False,Unclassified
 CHCI,15.19,67500.0,1025324.9717,21.15,-28.1797,True,False,False,False,Real Estate
 CHCO,134.75,108000.0,14553000.0,145.57,-7.4329,True,False,False,False,Major Banks
 CHCT,15.2,264200.0,4015839.9496,15.0,1.3333,True,False,False,False,Real Estate Investment Trusts
 CHD,114.27,1885400.0,215444651.6708,98.55,15.9513,True,True,True,False,Package Goods/Cosmetics
 CHDN,95.42,684800.0,65343614.7461,87.07,9.59,True,True,True,False,Services-Misc. Amusement & Recreation
 CHE,556.22,93300.0,51895323.2666,519.84,6.9983,True,False,False,False,Medical/Nursing Services
-CHEC,10.35,50006.0,517562.1191,10.23,1.173,True,False,False,False,Unclassified
+CHEC,10.35,50000.0,517500.0191,10.23,1.173,True,False,False,False,Unclassified
 CHEF,108.25,300200.0,32496650.0,114.36,-5.3428,True,True,True,False,Food Distributors
 CHH,124.28,462800.0,57516783.4351,100.62,23.5142,True,True,True,True,Hotels/Resorts
 CHKP,181.75,2387200.0,433873600.0,137.05,32.6158,True,True,True,True,Computer Software: Prepackaged Software
@@ -902,7 +902,7 @@ CL,99.08,4786500.0,474246428.7643,88.77,11.6143,True,True,True,False,Package Goo
 CLAR,4.72,525600.0,2480831.8897,3.75,25.8667,True,False,False,False,Recreational Games/Products/Toys
 CLB,8.36,522600.0,4368935.8206,12.54,-33.3333,True,True,False,False,Oilfield Services/Equipment
 CLBK,10.68,3084600.0,32943528.9413,11.7,-8.7179,True,True,True,False,Savings Institutions
-CLBR,10.03,720.0,7221.5998,10.25,-2.1463,True,False,False,False,Unclassified
+CLBR,10.03,700.0,7020.9998,10.25,-2.1463,True,False,False,False,Unclassified
 CLBT,11.84,784600.0,9289664.1197,11.45,3.4061,True,True,True,False,Computer Software: Prepackaged Software
 CLDT,16.25,730800.0,11875500.0,13.04,24.6166,True,True,True,True,Real Estate Investment Trusts
 CLDX,30.03,913200.0,27423396.627,39.68,-24.3196,True,True,True,False,Biotechnology: In Vitro & In Vivo Diagnostic Substances
@@ -922,7 +922,7 @@ CLST,17.471,8400.0,146756.4056,17.81,-1.9034,True,False,False,False,Savings Inst
 CLVT,2.3,4110900.0,9455069.804,2.07,11.1111,True,False,False,False,EDP Services
 CLW,18.52,213100.0,3946612.0975,20.92,-11.4723,True,False,False,False,Paper
 CLX,112.71,2368300.0,266931090.8318,93.06,21.1154,True,True,True,True,Specialty Chemicals
-CLYD,5.61,4005.0,22468.0505,,,True,False,False,False,Unclassified
+CLYD,5.61,4000.0,22440.0005,,,True,False,False,False,Unclassified
 CLYM,12.34,706300.0,8715742.1078,15.52,-20.4897,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 CM,109.48,924100.0,101170471.1021,117.5,-6.8255,True,True,True,False,Commercial Banks
 CMBT,18.89,1007300.0,19027896.3852,19.49,-3.0785,True,True,True,False,Marine Transportation
@@ -1014,7 +1014,7 @@ CPS,17.41,254000.0,4422139.9612,27.18,-35.9455,True,False,False,False,Auto Parts
 CPSH,3.74,79800.0,298452.0008,3.83,-2.3499,True,False,False,False,Building Materials
 CPSS,7.98,33400.0,266532.0006,9.4,-15.1064,True,False,False,False,Finance: Consumer Services
 CPT,99.46,1478900.0,147091392.646,105.69,-5.8946,True,True,True,False,Real Estate Investment Trusts
-CPZ,12.61,71724.0,904439.6154,13.11,-3.8139,True,False,False,False,Trusts Except Educational Religious and Charitable
+CPZ,12.61,71700.0,904136.9754,13.11,-3.8139,True,False,False,False,Trusts Except Educational Religious and Charitable
 CR,228.42,266500.0,60873929.512,204.69,11.5931,True,False,False,False,Metal Fabrications
 CRAC,10.36,4400.0,45583.9985,10.2,1.5686,True,False,False,False,Unclassified
 CRAI,235.21,103300.0,24297193.6935,170.91,37.6221,True,False,False,False,Other Consumer Services
@@ -1063,7 +1063,7 @@ CSHR,3.09,1123900.0,3472850.9035,5.8,-46.7241,True,False,False,False,Investment 
 CSIQ,3.94,8076700.0,31822198.4622,13.22,-70.1967,True,False,False,False,Semiconductors
 CSL,420.86,266300.0,112075014.0991,352.14,19.515,True,False,False,False,Specialty Chemicals
 CSPI,8.67,14100.0,122247.0011,8.09,7.1693,True,False,False,False,EDP Services
-CSQ,18.56,150404.0,2791498.1597,21.09,-11.9962,True,False,False,False,Finance Companies
+CSQ,18.56,150400.0,2791423.9197,21.09,-11.9962,True,False,False,False,Finance Companies
 CSQR,16.74,935400.0,15658595.7859,18.02,-7.1032,True,True,True,False,Computer Software: Programming Data Processing
 CSR,57.32,87300.0,5004035.9734,52.9,8.3554,True,False,False,False,Real Estate Investment Trusts
 CSTL,36.74,361000.0,13263140.6059,32.91,11.6378,True,True,True,False,Medical Specialities
@@ -1089,7 +1089,7 @@ CTS,60.97,118800.0,7243236.145,57.18,6.6282,True,False,False,False,Electrical Pr
 CTSH,66.02,6127400.0,404530927.4307,62.31,5.9541,True,True,True,False,EDP Services
 CTSO,4.66,42200.0,196651.9936,7.0,-33.4286,True,False,False,False,Medical/Dental Instruments
 CTVA,8.17,19080100.0,155884418.4557,13.1823,-38.0229,True,True,True,False,Farming/Seeds/Milling
-CTY,29.91,318939.0,9539465.4413,,,True,True,False,False,Biotechnology: Pharmaceutical Preparations
+CTY,29.91,318900.0,9538298.9513,,,True,True,False,False,Biotechnology: Pharmaceutical Preparations
 CUB,11.0,1300.0,14300.0,10.88,1.1029,True,False,False,False,Industrial Machinery/Components
 CUBE,45.03,3805600.0,171366163.3545,39.5,14.0,True,True,True,False,Real Estate Investment Trusts
 CUBI,71.83,1145700.0,82295633.0978,81.07,-11.3976,True,True,True,False,Major Banks
@@ -1141,7 +1141,7 @@ CZFS,79.99,12000.0,959879.9744,82.92,-3.5335,True,False,False,False,Major Banks
 CZNC,26.48,42400.0,1122751.9806,26.11,1.4171,True,False,False,False,Major Banks
 CZR,29.37,2203000.0,64702111.8488,29.68,-1.0445,True,True,True,False,Hotels/Resorts
 CZWI,22.15,41200.0,912579.9843,22.07,0.3625,True,False,False,False,Savings Institutions
-CZZL,2.82,8157.0,23002.7395,,,True,False,False,False,Unclassified
+CZZL,2.82,8200.0,23123.9995,,,True,False,False,False,Unclassified
 D,69.17,4932200.0,341160264.9689,65.84,5.0577,True,True,True,False,Electric Utilities: Central
 DAAQ,10.55,0.0,0.0,10.43,1.1505,True,False,False,False,Blank Checks
 DAC,150.97,202500.0,30571425.2472,155.26,-2.7631,True,False,False,False,Marine Transportation
@@ -1201,7 +1201,7 @@ DIN,38.27,289300.0,11071511.1324,31.68,20.8018,True,False,False,False,Restaurant
 DINO,91.3,1603800.0,146426944.8944,105.41,-13.3858,True,True,True,False,Natural Gas Distribution
 DIOD,84.18,391300.0,32939634.1194,91.79,-8.2907,True,True,True,False,Semiconductors
 DIS,130.03,9799200.0,1274189964.0381,105.31,23.4736,True,True,True,True,Services-Misc. Amusement & Recreation
-DIT,56.84,893.0,50758.1201,67.64,-15.9669,True,False,False,False,Food Distributors
+DIT,56.84,900.0,51156.0001,67.64,-15.9669,True,False,False,False,Food Distributors
 DJCO,513.56,38500.0,19772059.906,627.87,-18.206,True,False,False,False,Newspapers/Magazines
 DJT,3.94,6875300.0,27088682.3934,9.02,-56.3193,True,False,False,False,Computer Software: Programming Data Processing
 DK,56.38,813200.0,45848216.8686,71.86,-21.5419,True,True,True,False,Integrated oil Companies
@@ -1217,7 +1217,7 @@ DLX,21.05,685700.0,14433984.4769,24.29,-13.3388,True,True,True,False,Publishing
 DMAA,10.91,50700.0,553136.9923,10.76,1.394,True,False,False,False,Unclassified
 DMAC,9.72,383400.0,3726648.1024,6.75,44.0,True,True,False,False,Biotechnology: Pharmaceutical Preparations
 DMC,25.04,272800.0,6830912.2498,32.12,-22.0423,True,False,False,False,Farming/Seeds/Milling
-DMII,10.28,1649.0,16951.7196,10.17,1.0816,True,False,False,False,Blank Checks
+DMII,10.28,1700.0,17475.9995,10.17,1.0816,True,False,False,False,Blank Checks
 DMRA,26.36,702000.0,18504720.4285,30.06,-12.3087,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 DMRC,6.15,144700.0,889905.0138,5.31,15.8192,True,False,False,False,EDP Services
 DNA,7.27,1215800.0,8838865.9768,6.95,4.6043,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
@@ -1243,14 +1243,14 @@ DPRO,2.83,796200.0,2253245.9393,6.12,-53.7582,True,False,False,False,Aerospace
 DPZ,357.7,404100.0,144546574.9329,341.08,4.8728,True,True,True,False,Food Distributors
 DQ,9.2,549300.0,5053559.8952,12.31,-25.264,True,True,True,False,Semiconductors
 DRD,22.5,180400.0,4059000.0,28.58,-21.2736,True,False,False,False,Precious Metals
-DRDB,10.82,3280.0,35489.599,10.68,1.3109,True,False,False,False,Unclassified
+DRDB,10.82,3300.0,35705.999,10.68,1.3109,True,False,False,False,Unclassified
 DRH,15.04,4689800.0,70534591.8211,12.08,24.5033,True,True,True,True,Real Estate Investment Trusts
 DRI,243.13,1039100.0,252636388.0737,216.88,12.1035,True,True,True,False,Restaurants
 DRS,35.46,761600.0,27006335.3027,36.6,-3.1148,True,True,True,False,Industrial Machinery/Components
 DRTS,12.26,327700.0,4017602.075,15.03,-18.4298,True,True,False,False,Medical/Dental Instruments
 DRUG,34.5,326200.0,11253900.0,65.16,-47.0534,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 DRVN,11.01,943400.0,10386834.2159,13.56,-18.8053,True,True,True,False,Automotive Aftermarket
-DSAC,10.11,18302.0,185033.2137,10.15,-0.3941,True,False,False,False,Blank Checks
+DSAC,10.11,18500.0,187034.9936,10.15,-0.3941,True,False,False,False,Blank Checks
 DSGN,9.84,684300.0,6733512.1044,15.14,-35.0066,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 DSGX,88.12,737000.0,64944442.0242,78.94,11.6291,True,True,True,False,Computer Software: Prepackaged Software
 DSP,11.55,220900.0,2551395.0421,13.66,-15.4466,True,False,False,False,Computer Software: Programming Data Processing
@@ -1280,7 +1280,7 @@ DYN,18.57,1633400.0,30332237.5015,24.28,-23.5173,True,True,True,False,Biotechnol
 DYOR,10.22,1600.0,16352.0004,10.12,0.9881,True,False,False,False,Blank Checks
 E,53.9,114100.0,6149990.1741,53.58,0.5972,True,False,False,False,Oil & Gas Production
 EAF,7.64,286500.0,2188859.9617,6.2,23.2258,True,False,False,False,Industrial Machinery/Components
-EAI,18.065,28842.0,521030.7454,19.65,-8.0662,True,False,False,False,Electric Utilities: Central
+EAI,18.07,28800.0,520415.9912,19.65,-8.0407,True,False,False,False,Electric Utilities: Central
 EARN,2.47,634700.0,1567709.0182,4.36,-43.3486,True,False,False,False,Real Estate Investment Trusts
 EAT,222.21,840100.0,186678626.6403,230.22,-3.4793,True,True,True,False,Restaurants
 EBAY,108.01,3938200.0,425364990.4129,103.41,4.4483,True,True,True,False,Business Services
@@ -1288,9 +1288,9 @@ EBC,20.9,4461700.0,93249528.298,22.24,-6.0252,True,True,True,False,Savings Insti
 EBF,19.12,197200.0,3770464.1655,21.46,-10.904,True,False,False,False,Office Equipment/Supplies/Services
 EBS,5.3,521100.0,2761830.0994,6.21,-14.6538,True,True,False,False,Biotechnology: Pharmaceutical Preparations
 EC,12.8,1228100.0,15719680.2342,17.25,-25.7971,True,True,True,False,Oil & Gas Production
-ECAT,12.28,484865.0,5954142.0705,15.26,-19.5282,True,True,True,False,Finance/Investors Services
+ECAT,12.28,484900.0,5954571.8705,15.26,-19.5282,True,True,True,False,Finance/Investors Services
 ECBK,20.79,8000.0,166320.0073,20.755,0.1686,True,False,False,False,Banks
-ECC,2.72,672169.0,1828299.6992,3.92,-30.6122,True,False,False,False,Trusts Except Educational Religious and Charitable
+ECC,2.72,672200.0,1828384.0192,3.92,-30.6122,True,False,False,False,Trusts Except Educational Religious and Charitable
 ECG,88.4,550100.0,48628840.8394,117.24,-24.5991,True,True,True,False,Homebuilding
 ECHO,90.59,2682300.0,242989547.1771,89.8,0.8797,True,True,True,False,Telecommunications Equipment
 ECL,313.33,1057000.0,331189795.8069,279.28,12.1921,True,True,True,False,Package Goods/Cosmetics
@@ -1312,8 +1312,8 @@ EFC,11.18,1129300.0,12625574.3446,13.47,-17.0007,True,True,True,False,Real Estat
 EFOI,2.71,5400.0,14634.0002,2.85,-4.9123,True,False,False,False,Building Products
 EFOR,38.77,515700.0,19993689.2361,32.55,19.1091,True,True,True,False,Professional Services
 EFSC,56.69,220900.0,12522820.6966,64.66,-12.326,True,False,False,False,Major Banks
-EFSI,43.7,17132.0,748668.4131,41.9,4.2959,True,False,False,False,Major Banks
-EFT,10.28,149344.0,1535256.2801,10.65,-3.4742,True,False,False,False,Finance Companies
+EFSI,43.7,17100.0,747270.013,41.9,4.2959,True,False,False,False,Major Banks
+EFT,10.28,149300.0,1534803.9601,10.65,-3.4742,True,False,False,False,Finance Companies
 EFX,178.77,1104000.0,197362084.7168,177.05,0.9715,True,True,True,False,Finance: Consumer Services
 EFXT,20.64,362600.0,7484063.7787,22.26,-7.2776,True,True,True,False,Industrial Machinery/Components
 EG,416.28,345000.0,143616599.5789,380.87,9.2971,True,True,True,False,Property-Casualty Insurers
@@ -1328,14 +1328,14 @@ EGY,4.41,1390200.0,6130781.7879,6.0,-26.5,True,False,False,False,Oil & Gas Produ
 EH,2.27,835400.0,1896357.9841,4.69,-51.5991,True,False,False,False,Aerospace
 EHC,137.28,541200.0,74295935.3394,121.79,12.7186,True,True,True,False,Hospital/Nursing Management
 EHLD,11.6,12100.0,140360.0046,11.515,0.7382,True,False,False,False,Marine Transportation
-EIC,9.06,37776.0,342250.5759,10.0,-9.4,True,False,False,False,Finance/Investors Services
+EIC,9.06,37800.0,342468.0159,10.0,-9.4,True,False,False,False,Finance/Investors Services
 EIG,44.53,157800.0,7026833.8074,49.65,-10.3122,True,False,False,False,Property-Casualty Insurers
 EIKN,5.83,300800.0,1753663.9771,10.86,-46.3168,True,True,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 EIX,64.37,2318200.0,149222540.3671,56.77,13.3874,True,True,True,False,Electric Utilities: Central
 EL,114.03,3248300.0,370403645.0348,103.86,9.792,True,True,True,False,Package Goods/Cosmetics
 ELA,10.89,211700.0,2305413.0727,14.07,-22.6013,True,False,False,False,Consumer Specialties
 ELAN,27.61,6590000.0,181949904.0222,24.5,12.6939,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-ELC,18.1,25667.0,464572.7098,19.42,-6.7971,True,False,False,False,Electric Utilities: Central
+ELC,18.1,25700.0,465170.0098,19.42,-6.7971,True,False,False,False,Electric Utilities: Central
 ELE,14.34,331700.0,4756578.0506,21.19,-32.3266,True,True,False,False,Precious Metals
 ELF,123.65,1221400.0,151026111.8637,109.67,12.7473,True,True,True,False,Package Goods/Cosmetics
 ELLO,18.75,500.0,9375.0,23.2,-19.181,True,False,False,False,Electric Utilities: Central
@@ -1344,7 +1344,7 @@ ELMT,18.87,309600.0,5842152.2598,16.78,12.4553,True,True,True,False,Metal Fabric
 ELOG,2.48,2908000.0,7211840.0555,0.67,270.1492,True,False,False,False,Integrated Freight & Logistics
 ELOX,12.97,13800.0,178986.0037,15.0,-13.5333,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 ELPC,10.76,231500.0,2490940.053,12.26,-12.2349,True,False,False,False,Electric Utilities: Central
-ELRY,3.9,219743.0,856997.721,10.04,-61.1554,True,False,False,False,Aerospace
+ELRY,3.9,224700.0,876330.0214,10.04,-61.1554,True,False,False,False,Aerospace
 ELS,63.68,1503500.0,95742880.4588,62.42,2.0186,True,True,True,False,Real Estate Investment Trusts
 ELTK,5.8,1000.0,5800.0002,8.24,-29.6116,True,False,False,False,Electrical Products
 ELV,388.96,1029900.0,400589895.1996,407.5,-4.5497,True,True,True,False,Medical Specialities
@@ -1359,7 +1359,7 @@ EME,669.82,242400.0,162364369.7754,754.16,-11.1833,True,False,False,False,Engine
 EMIS,10.365,0.0,0.0,10.25,1.1219,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 EML,33.02,29300.0,967486.0134,27.94,18.1818,True,False,False,False,Industrial Machinery/Components
 EMN,61.17,1145400.0,70064115.9027,71.19,-14.075,True,True,True,False,Major Chemicals
-EMP,17.99,22246.0,400205.5349,19.91,-9.6434,True,False,False,False,Electric Utilities: Central
+EMP,17.99,22200.0,399377.9949,19.91,-9.6434,True,False,False,False,Electric Utilities: Central
 EMPD,2.07,278000.0,575459.9814,3.29,-37.0821,True,False,False,False,Auto Manufacturing
 EMR,166.98,3250700.0,542801872.1115,152.82,9.2658,True,True,True,False,Consumer Electronics/Appliances
 ENB,48.71,5696200.0,277461896.785,50.09,-2.755,True,True,True,False,Natural Gas Distribution
@@ -1368,7 +1368,7 @@ ENHA,7.07,76200.0,538734.0131,15.8,-55.2532,True,False,False,False,Services-Misc
 ENIC,4.19,321000.0,1344990.0184,4.45,-5.8427,True,False,False,False,Electric Utilities: Central
 ENJ,18.31,0.0,0.0,19.5,-6.1026,True,False,False,False,Power Generation
 ENLT,77.48,121000.0,9375080.4062,78.92,-1.8246,True,False,False,False,Electric Utilities: Central
-ENO,19.34,8059.0,155861.0612,20.8,-7.0192,True,False,False,False,Power Generation
+ENO,19.34,8100.0,156654.0012,20.8,-7.0192,True,False,False,False,Power Generation
 ENOV,28.19,592700.0,16708213.3165,18.56,51.8858,True,True,True,True,Industrial Specialties
 ENPH,21.88,3159200.0,69123293.3487,36.37,-39.8405,True,True,True,False,Semiconductors
 ENR,27.4,959700.0,26295779.6339,21.23,29.0626,True,True,True,True,Industrial Machinery/Components
@@ -1423,7 +1423,7 @@ ESTA,70.45,231100.0,16280994.2947,74.29,-5.1689,True,False,False,False,Industria
 ESTC,80.06,2042500.0,163522545.0134,91.81,-12.7982,True,True,True,False,Computer Software: Prepackaged Software
 ETD,14.37,1038700.0,14926118.8811,22.49,-36.1049,True,True,True,False,Home Furnishings
 ETN,342.78,2318800.0,794838261.1694,410.85,-16.5681,True,True,True,False,Industrial Machinery/Components
-ETO,29.05,31182.0,905837.0762,31.55,-7.9239,True,False,False,False,Investment Managers
+ETO,29.05,31200.0,906359.9762,31.55,-7.9239,True,False,False,False,Investment Managers
 ETON,72.16,1469300.0,106024693.3807,58.45,23.4559,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 ETOR,18.36,1779500.0,32671621.0861,32.47,-43.4555,True,True,True,False,Investment Bankers/Brokers/Service
 ETR,109.97,3386300.0,372391415.1337,107.27,2.517,True,True,True,False,Electric Utilities: Central
@@ -1437,12 +1437,12 @@ EVAX,2.565,19900.0,51043.5011,3.12,-17.7885,True,False,False,False,Biotechnology
 EVC,9.22,1242200.0,11453084.3317,8.42,9.5012,True,True,True,False,Broadcasting
 EVCM,5.94,124800.0,741312.0071,7.92,-25.0,True,False,False,False,Computer Software: Prepackaged Software
 EVER,28.81,690800.0,19901947.6311,24.91,15.6564,True,True,True,False,Computer Software: Programming Data Processing
-EVF,4.76,84826.0,403771.7794,4.94,-3.6437,True,False,False,False,Investment Bankers/Brokers/Service
+EVF,4.76,84800.0,403648.0194,4.94,-3.6437,True,False,False,False,Investment Bankers/Brokers/Service
 EVH,4.04,1892400.0,7645295.9278,4.32,-6.4815,True,False,False,False,Other Consumer Services
 EVI,21.39,67200.0,1437407.959,13.66,56.5886,True,False,False,False,Other Consumer Services
 EVLV,4.92,3208100.0,15783852.2448,5.0,-1.6,True,False,False,False,Computer peripheral equipment
 EVMN,8.48,262100.0,2222607.88,12.27,-30.8884,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-EVOX,10.19,1653.0,16844.0693,10.13,0.5923,True,False,False,False,Blank Checks
+EVOX,10.19,1800.0,18341.9992,10.13,0.5923,True,False,False,False,Blank Checks
 EVR,297.68,344300.0,102491221.4783,297.92,-0.0806,True,True,True,False,Investment Managers
 EVRG,88.15,2132600.0,187988693.2541,81.54,8.1065,True,True,True,False,Power Generation
 EVTC,31.19,244400.0,7622836.1305,30.35,2.7677,True,False,False,False,EDP Services
@@ -1500,7 +1500,7 @@ FCRS,10.285,8200.0,84336.9987,10.225,0.5868,True,False,False,False,Blank Checks
 FCUV,3.88,118900.0,461332.0136,17.0,-77.1765,True,False,False,False,Industrial Machinery/Components
 FCX,54.06,17645700.0,953926566.2327,72.73,-25.6703,True,True,True,False,Metal Mining
 FDBC,63.2,11700.0,739440.0089,55.07,14.763,True,False,False,False,Major Banks
-FDGX,10.34,12419.0,128412.4619,10.24,0.9766,True,False,False,False,Unclassified
+FDGX,10.34,12900.0,133386.002,10.24,0.9766,True,False,False,False,Unclassified
 FDMM,9.87,0.0,0.0,9.85,0.203,True,False,False,False,Blank Checks
 FDMT,11.52,1065600.0,12275712.4878,14.97,-23.0461,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 FDS,332.06,324300.0,107687057.2083,301.96,9.9682,True,True,True,False,Computer Software: Programming Data Processing
@@ -1527,7 +1527,7 @@ FG,21.66,463400.0,10037243.9293,25.04,-13.4984,True,True,True,False,Life Insuran
 FGBI,9.85,21400.0,210790.0082,8.54,15.3396,True,False,False,False,Savings Institutions
 FGC,5.1,138200.0,704819.9868,8.38,-39.1408,True,False,False,False,Property-Casualty Insurers
 FGI,4.76,7600.0,36176.0017,7.41,-35.7625,True,False,False,False,Industrial Specialties
-FGII,10.11,81560.0,824571.572,10.01,0.999,True,False,False,False,Blank Checks
+FGII,10.11,81600.0,824975.972,10.01,0.999,True,False,False,False,Blank Checks
 FHB,22.59,4949500.0,111809205.7552,26.07,-13.3487,True,True,True,False,Major Banks
 FHI,63.07,701000.0,44212069.7861,62.4,1.0737,True,True,True,False,Investment Managers
 FHN,21.51,8396000.0,180597961.9217,24.94,-13.753,True,True,True,False,Major Banks
@@ -1539,7 +1539,7 @@ FIG,17.7,10391800.0,183934867.9283,24.12,-26.6169,True,True,True,False,Computer 
 FIGR,26.34,3566900.0,93952146.5443,35.96,-26.7519,True,True,True,False,Finance: Consumer Services
 FIGS,22.25,2234600.0,49719850.0,14.42,54.2996,True,True,True,True,Apparel
 FIGX,10.41,0.0,0.0,10.32,0.8721,True,False,False,False,Blank Checks
-FINS,11.35,65542.0,743901.725,12.6,-9.9206,True,False,False,False,Finance/Investors Services
+FINS,11.35,65500.0,743425.025,12.6,-9.9206,True,False,False,False,Finance/Investors Services
 FINV,2.92,1343800.0,3923896.1025,3.39,-13.8643,True,False,False,False,Finance: Consumer Services
 FINW,14.35,19900.0,285565.0076,13.985,2.6099,True,False,False,False,Major Banks
 FIP,3.55,1198900.0,4256094.9428,3.41,4.1056,True,False,False,False,Railroads
@@ -1564,7 +1564,7 @@ FLO,4.53,9748100.0,44158895.0452,6.27,-27.7512,True,False,False,False,Packaged F
 FLOC,22.06,466000.0,10279959.7511,21.1,4.5498,True,True,True,False,Oil and Gas Field Machinery
 FLR,52.3,1580100.0,82639228.7945,56.16,-6.8732,True,True,True,False,Military/Government/Technical
 FLS,85.89,874100.0,75076448.4665,76.64,12.0694,True,True,True,False,Fluid Controls
-FLSC,10.19,22534.0,229621.4505,,,True,False,False,False,Unclassified
+FLSC,10.19,22500.0,229274.9906,,,True,False,False,False,Unclassified
 FLUT,69.95,2081700.0,145614908.6472,100.11,-30.1269,True,True,True,False,Computer Software: Programming Data Processing
 FLXS,66.86,35200.0,2353472.0215,82.16,-18.6222,True,False,False,False,Home Furnishings
 FLY,21.45,2688200.0,57661892.0509,21.67,-1.0152,True,True,True,False,Military/Government/Technical
@@ -1572,7 +1572,7 @@ FLYW,24.24,4296800.0,104154431.0165,18.55,30.6739,True,True,True,True,Business S
 FMAC,10.19,0.0,0.0,10.09,0.9911,True,False,False,False,Blank Checks
 FMAO,34.28,32300.0,1107243.9606,35.27,-2.8069,True,False,False,False,Savings Institutions
 FMBH,47.03,123900.0,5827016.8488,51.33,-8.3772,True,False,False,False,Major Banks
-FMBM,48.24,1541.0,74337.8426,40.0,20.6,True,False,False,False,Major Banks
+FMBM,48.24,1500.0,72360.0025,40.0,20.6,True,False,False,False,Major Banks
 FMC,4.1,3798200.0,15572619.6378,12.97,-68.3886,True,False,False,False,Major Chemicals
 FMNB,14.21,351000.0,4987710.0134,16.07,-11.5744,True,True,False,False,Major Banks
 FMS,20.72,1819400.0,37697966.7507,22.66,-8.5613,True,True,True,False,Misc Health and Biotechnology Services
@@ -1582,12 +1582,12 @@ FNB,16.23,5727400.0,92955699.3782,18.67,-13.0691,True,True,True,False,Major Bank
 FND,47.83,2073100.0,99156376.796,50.23,-4.778,True,True,True,False,RETAIL: Building Materials
 FNF,43.62,3014500.0,131492486.7802,45.78,-4.7182,True,True,True,False,Specialty Insurers
 FNKO,5.93,583800.0,3461933.8998,5.68,4.4014,True,True,False,False,Recreational Games/Products/Toys
-FNLC,34.7,16440.0,570468.0125,35.14,-1.2521,True,False,False,False,Major Banks
+FNLC,34.7,16400.0,569080.0125,35.14,-1.2521,True,False,False,False,Major Banks
 FNRN,16.87,82700.0,1395149.0694,17.35,-2.7666,True,False,False,False,Savings Institutions
 FNUC,9.03,25700.0,232070.9931,22.65,-60.1325,True,False,False,False,Other Metals and Minerals
 FNV,269.09,422800.0,113771250.4517,266.18,1.0932,True,True,True,False,Precious Metals
 FNWB,8.51,20700.0,176157.0047,11.0,-22.6364,True,False,False,False,Banks
-FNWD,39.84,4608.0,183582.7207,43.9,-9.2483,True,False,False,False,Savings Institutions
+FNWD,39.84,4600.0,183264.0007,43.9,-9.2483,True,False,False,False,Savings Institutions
 FOA,9.41,97100.0,913710.9852,17.16,-45.1632,True,False,False,False,Finance: Consumer Services
 FOCL,2.65,99300.0,263145.0095,4.15,-36.1446,True,False,False,False,Biotechnology: Electromedical & Electrotherapeutic Apparatus
 FOFO,2.95,1346400.0,3971880.0642,2.18,35.3211,True,False,False,False,Professional Services
@@ -1611,7 +1611,7 @@ FRBT,18.05,127700.0,2304984.9026,19.14,-5.6949,True,False,False,False,Major Bank
 FRD,38.34,20000.0,766800.0031,45.6,-15.921,True,False,False,False,Steel/Iron Ore
 FRHC,131.01,1428100.0,187095373.1552,164.54,-20.378,True,True,True,False,Investment Bankers/Brokers/Service
 FRME,36.55,431100.0,15756704.6711,42.06,-13.1003,True,True,True,False,Major Banks
-FRMEP,24.98,989.0,24705.2195,25.0,-0.08,True,False,False,False,Major Banks
+FRMEP,24.98,1200.0,29975.9995,25.0,-0.08,True,False,False,False,Major Banks
 FRMI,2.355,15181600.0,35752668.2896,5.12,-54.0039,True,False,False,False,Real Estate Investment Trusts
 FRMM,2.16,147100.0,317736.0126,5.31,-59.322,True,False,False,False,Finance: Consumer Services
 FRNM,9.63,828700.0,7980381.0948,16.31,-40.9565,True,True,True,False,Medical Specialities
@@ -1625,7 +1625,7 @@ FRT,113.18,718800.0,81353784.2194,117.09,-3.3393,True,True,True,False,Real Estat
 FRVO,12.43,5821100.0,72356274.7765,18.16,-31.5529,True,True,True,False,Electric Utilities: Central
 FSBC,40.42,168700.0,6818853.6911,46.96,-13.9267,True,False,False,False,Major Banks
 FSBW,41.3,42300.0,1746989.9677,43.88,-5.8797,True,False,False,False,Banks
-FSCO,5.07,1036968.0,5257427.938,5.3,-4.3396,True,True,True,False,Trusts Except Educational Religious and Charitable
+FSCO,5.07,1037200.0,5258604.178,5.3,-4.3396,True,True,True,False,Trusts Except Educational Religious and Charitable
 FSHP,11.43,0.0,0.0,11.38,0.4394,True,False,False,False,Unclassified
 FSI,5.91,4300.0,25412.9993,5.76,2.6042,True,False,False,False,Major Chemicals
 FSK,11.49,1644500.0,18895304.6236,12.44,-7.6367,True,True,True,False,Investment Managers
@@ -1636,10 +1636,10 @@ FSS,116.62,195500.0,22799210.537,119.28,-2.23,True,False,False,False,Auto Manufa
 FSTR,39.54,44300.0,1751622.0406,38.02,3.9979,True,False,False,False,Metal Fabrications
 FSUN,35.63,343000.0,12221090.3664,40.92,-12.9277,True,True,True,False,Major Banks
 FSV,160.79,92600.0,14889153.3783,144.11,11.5745,True,False,False,False,Real Estate
-FT,7.38,86050.0,635049.0098,7.69,-4.0312,True,False,False,False,Trusts Except Educational Religious and Charitable
+FT,7.38,86100.0,635418.0099,7.69,-4.0312,True,False,False,False,Trusts Except Educational Religious and Charitable
 FTAI,179.14,1341300.0,240280481.1813,196.28,-8.7324,True,True,True,False,Misc Corporate Leasing Services
 FTDR,95.56,398900.0,38118883.0261,82.6,15.6901,True,True,True,False,Diversified Commercial Services
-FTF,5.29,116038.0,613841.0156,5.72,-7.5175,True,False,False,False,Finance/Investors Services
+FTF,5.29,116000.0,613639.9956,5.72,-7.5175,True,False,False,False,Finance/Investors Services
 FTFT,3.4,32600.0,110840.0031,1.63,108.589,True,False,False,False,Business Services
 FTH,9.32,353800.0,3297415.892,40.05,-76.7291,True,True,False,False,Biotechnology: Pharmaceutical Preparations
 FTHA,10.06,0.0,0.0,9.97,0.9027,True,False,False,False,Blank Checks
@@ -1647,7 +1647,7 @@ FTI,62.41,1807000.0,112774869.7243,79.84,-21.8312,True,True,True,False,Oil and G
 FTK,27.15,307300.0,8343194.8828,23.54,15.3356,True,True,True,False,Major Chemicals
 FTLF,6.36,4900.0,31164.0007,9.82,-35.2342,True,False,False,False, Medicinal Chemicals and Botanical Products 
 FTNT,178.25,9773600.0,1742144200.0,156.29,14.0508,True,True,True,False,Computer peripheral equipment
-FTRA,9.88,1266.0,12508.0801,9.89,-0.1011,True,False,False,False,Unclassified
+FTRA,9.88,1300.0,12844.0001,9.89,-0.1011,True,False,False,False,Unclassified
 FTRE,22.07,941300.0,20774490.7127,17.7,24.6893,True,True,True,True,Medical Specialities
 FTS,60.3,688500.0,41516549.4747,55.26,9.1205,True,True,True,False,Electric Utilities: Central
 FTV,68.43,2771000.0,189619530.8456,56.94,20.1791,True,True,True,True,Industrial Machinery/Components
@@ -1658,11 +1658,11 @@ FULC,3.89,1987200.0,7730208.2085,3.85,1.039,True,False,False,False,Biotechnology
 FULT,21.67,1638800.0,35512796.125,24.1,-10.083,True,True,True,False,Major Banks
 FUN,12.1,2430300.0,29406630.9271,15.51,-21.9858,True,True,True,False,Services-Misc. Amusement & Recreation
 FUNC,43.62,7800.0,340235.9917,44.36,-1.6682,True,False,False,False,Major Banks
-FUND,9.8,17308.0,169618.4033,10.75,-8.8372,True,False,False,False,Investment Managers
-FUSB,16.74,2703.0,45248.2194,16.48,1.5777,True,False,False,False,Major Banks
+FUND,9.8,17300.0,169540.0033,10.75,-8.8372,True,False,False,False,Investment Managers
+FUSB,16.74,2800.0,46871.9994,16.48,1.5777,True,False,False,False,Major Banks
 FUTU,89.17,670900.0,59824151.7715,121.75,-26.7598,True,True,True,False,Investment Bankers/Brokers/Service
-FVAV,10.15,7929.0,80479.347,10.35,-1.9324,True,False,False,False,Unclassified
-FVCB,15.38,72079.0,1108575.0282,18.72,-17.8419,True,False,False,False,Major Banks
+FVAV,10.15,7900.0,80184.997,10.35,-1.9324,True,False,False,False,Unclassified
+FVCB,15.38,72100.0,1108898.0083,18.72,-17.8419,True,False,False,False,Major Banks
 FVN,17.29,3300.0,57057.003,10.29,68.0272,True,False,False,False,Unclassified
 FVR,18.56,357400.0,6633343.8091,19.08,-2.7254,True,True,True,False,Real Estate Investment Trusts
 FVRR,7.14,718900.0,5132945.904,9.25,-22.8108,True,True,True,False,Business Services
@@ -1674,26 +1674,26 @@ FWRD,23.41,341300.0,7989832.9479,17.89,30.8552,True,True,True,True,Integrated Fr
 FWRG,13.79,1003800.0,13842401.9617,12.05,14.4398,True,True,True,False,Restaurants
 FXAC,10.19,12600.0,128393.9947,10.05,1.393,True,False,False,False,Blank Checks
 FXHO,4.32,1900.0,8208.0003,11.78,-63.3277,True,False,False,False,Consumer Electronics/Appliances
-FXNC,28.59,48168.0,1377123.1273,31.6,-9.5253,True,False,False,False,Major Banks
+FXNC,28.59,48200.0,1378038.0074,31.6,-9.5253,True,False,False,False,Major Banks
 G,45.71,1859600.0,85002314.2975,37.32,22.4812,True,True,True,True,Professional Services
-GAB,5.37,744550.0,3998233.4148,5.67,-5.291,True,True,False,False,Investment Managers
+GAB,5.37,744600.0,3998501.9148,5.67,-5.291,True,True,False,False,Investment Managers
 GABC,46.34,110800.0,5134472.0169,50.01,-7.3385,True,False,False,False,Major Banks
 GAIN,13.82,116300.0,1607265.9645,16.4,-15.7317,True,False,False,False,Finance: Consumer Services
 GALT,2.58,181300.0,467753.9862,4.61,-44.0347,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-GAM,55.66,18201.0,1013067.6572,66.48,-16.2756,True,False,False,False,Investment Managers
+GAM,55.66,18200.0,1013011.9972,66.48,-16.2756,True,False,False,False,Investment Managers
 GAP,21.49,4640800.0,99730790.9378,22.43,-4.1908,True,True,True,False,Clothing/Shoe/Accessory Stores
 GASS,6.9,156600.0,1080540.0149,9.29,-25.7266,True,False,False,False,Marine Transportation
 GATX,196.86,184700.0,36360042.1127,178.11,10.5272,True,False,False,False,Transportation Services
 GAU,2.2,1457100.0,3205620.0695,2.27,-3.0837,True,False,False,False,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 GAUZ,3.28,43900.0,143991.9987,7.74,-57.6227,True,False,False,False,Industrial Machinery/Components
-GBC,33.97,178394.0,6060044.3978,,,True,False,False,False,Major Banks
+GBC,33.97,178400.0,6060248.2178,,,True,False,False,False,Major Banks
 GBCI,43.7,835100.0,36493870.6371,46.83,-6.6838,True,True,True,False,Major Banks
 GBDC,12.39,957300.0,11860947.3287,13.0,-4.6923,True,True,True,False,Finance: Consumer Services
 GBFH,14.39,91600.0,1318124.0314,20.31,-29.1482,True,False,False,False,Major Banks
 GBLI,22.0,15800.0,347600.0,30.36,-27.5362,True,False,False,False,Property-Casualty Insurers
 GBX,37.07,316500.0,11732654.9034,43.26,-14.3088,True,True,True,False,Railroads
 GCBC,33.88,17200.0,582736.0184,35.65,-4.9649,True,False,False,False,Banks
-GCGR,10.03,110.0,1103.3,10.17,-1.3766,True,False,False,False,Unclassified
+GCGR,10.03,300.0,3008.9999,10.17,-1.3766,True,False,False,False,Unclassified
 GCMG,13.38,254200.0,3401196.0291,13.27,0.8289,True,False,False,False,Investment Managers
 GCO,28.88,586300.0,16932343.508,35.81,-19.3521,True,True,True,False,Clothing/Shoe/Accessory Stores
 GCT,71.71,574100.0,41168710.4744,51.75,38.57,True,True,True,True,Catalog/Specialty Distribution
@@ -1704,7 +1704,7 @@ GDHG,3.56,160700.0,572091.9908,99.2,-96.4113,True,False,False,False,Services-Mis
 GDOT,10.78,436400.0,4704391.8835,13.33,-19.1298,True,True,False,False,Finance: Consumer Services
 GDRX,2.18,3610900.0,7871762.2411,3.48,-37.3563,True,False,False,False,EDP Services
 GDS,12.63,3705900.0,46805517.4241,31.365,-59.7322,True,True,True,False,Computer Software: Programming Data Processing
-GDV,28.59,54718.0,1564387.6283,29.98,-4.6364,True,False,False,False,Investment Managers
+GDV,28.59,54700.0,1563873.0083,29.98,-4.6364,True,False,False,False,Investment Managers
 GDYN,14.8,1295500.0,19173400.2471,8.06,83.6228,True,True,True,True,Computer Software: Prepackaged Software
 GE,336.82,3517600.0,1184798057.7637,337.12,-0.089,True,True,True,False,Consumer Electronics/Appliances
 GECC,5.06,37600.0,190255.9978,6.0,-15.6667,True,False,False,False,Finance: Consumer Services
@@ -1728,14 +1728,14 @@ GFUZ,3.92,90000.0,352800.0069,8.24,-52.4272,True,False,False,False,Electric Util
 GGAL,27.37,1500400.0,41065949.2592,44.36,-38.3003,True,True,True,False,Commercial Banks
 GGB,4.51,12613700.0,56887789.887,4.97,-9.2555,True,False,False,False,Steel/Iron Ore
 GGG,72.85,1430800.0,104233777.8168,77.88,-6.4587,True,True,True,False,Fluid Controls
-GGN,4.99,277318.0,1383816.7565,5.63,-11.3677,True,False,False,False,Finance/Investors Services
-GGT,3.7,141125.0,522162.5067,4.06,-8.867,True,False,False,False,Trusts Except Educational Religious and Charitable
-GGZ,15.1101,3691.0,55771.3783,16.25,-7.0148,True,False,False,False,Investment Managers
+GGN,4.99,277300.0,1383726.9365,5.63,-11.3677,True,False,False,False,Finance/Investors Services
+GGT,3.7,141100.0,522070.0067,4.06,-8.867,True,False,False,False,Trusts Except Educational Religious and Charitable
+GGZ,15.11,3700.0,55906.9987,16.25,-7.0154,True,False,False,False,Investment Managers
 GH,164.36,1663100.0,273347117.0151,161.41,1.8276,True,True,True,False,Medical Specialities
 GHC,1277.53,22200.0,28361166.6504,1135.89,12.4695,True,False,False,False,Other Consumer Services
 GHM,81.54,91800.0,7485372.084,87.78,-7.1087,True,False,False,False,Industrial Machinery/Components
 GHRS,20.08,251900.0,5058151.9808,28.23,-28.87,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-GHXI,9.92,10.0,99.2,10.1,-1.7822,True,False,False,False,Unclassified
+GHXI,9.92,200.0,1984.0,10.1,-1.7822,True,False,False,False,Unclassified
 GIB,85.73,439100.0,37644044.474,73.65,16.4019,True,True,True,False,Professional Services
 GIBO,73.0,5400.0,394200.0,33.7,116.6172,True,False,False,False,Computer Software: Prepackaged Software
 GIC,46.42,135600.0,6294551.7517,39.81,16.6039,True,False,False,False,Industrial Machinery/Components
@@ -1745,12 +1745,12 @@ GILD,174.92,7820000.0,1367874385.6812,151.0,15.8411,True,True,True,False,Biotech
 GILT,5.27,760800.0,4009415.9855,10.12,-47.9249,True,True,False,False,Radio And Television Broadcasting And Communications Equipment
 GIS,33.51,9039500.0,302913629.8275,38.29,-12.4837,True,True,True,False,Packaged Foods
 GIW,10.28,133700.0,1374435.9643,10.17,1.0816,True,False,False,False,Blank Checks
-GIX,10.07,1025.0,10321.7497,9.99,0.8008,True,False,False,False,Blank Checks
+GIX,10.07,1000.0,10069.9997,9.99,0.8008,True,False,False,False,Blank Checks
 GIXI,3.55,480500.0,1705774.9771,5.85,-39.3162,True,False,False,False,Computer Software: Prepackaged Software
 GJH,9.6,2600.0,24960.001,9.44,1.6949,True,False,False,False,Finance: Consumer Services
 GJO,24.41,0.0,0.0,24.65,-0.9736,True,False,False,False,Finance: Consumer Services
 GJP,24.22,0.0,0.0,24.5,-1.1429,True,False,False,False,Finance: Consumer Services
-GJR,24.5,104.0,2548.0,24.72,-0.89,True,False,False,False,Finance: Consumer Services
+GJR,24.5,100.0,2450.0,24.72,-0.89,True,False,False,False,Finance: Consumer Services
 GJS,23.26,100.0,2326.0,23.32,-0.2573,True,False,False,False,Finance: Consumer Services
 GJT,22.99,800.0,18391.9998,23.22,-0.9905,True,False,False,False,Finance: Consumer Services
 GKOS,266.37,774700.0,206356835.2173,177.47,50.093,True,True,True,True,Medical/Dental Instruments
@@ -1769,7 +1769,7 @@ GLOO,2.75,262200.0,721050.0,3.095,-11.147,True,False,False,False,EDP Services
 GLPI,37.04,2402100.0,88973786.1992,41.92,-11.6412,True,True,True,False,Real Estate Investment Trusts
 GLRE,16.01,105700.0,1692257.0242,15.42,3.8262,True,False,False,False,Property-Casualty Insurers
 GLSI,20.59,185700.0,3823563.0283,15.95,29.0909,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-GLU,17.84,1398.0,24940.3202,19.29,-7.5169,True,False,False,False,Finance/Investors Services
+GLU,17.84,1400.0,24976.0002,19.29,-7.5169,True,False,False,False,Finance/Investors Services
 GLUE,10.61,819800.0,8698077.7185,13.84,-23.3382,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 GLW,112.93,5565400.0,628500623.6984,154.3,-26.8114,True,True,True,False,Telecommunications Equipment
 GLXY,10.36,12188300.0,126270783.8155,26.33,-60.6532,True,True,True,False,Investment Bankers/Brokers/Service
@@ -1785,7 +1785,7 @@ GNL,6.32,1793800.0,11336816.3079,9.12,-30.7018,True,True,True,False,Real Estate 
 GNLX,2.51,207600.0,521075.998,2.44,2.8688,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 GNPX,2.11,18300.0,38612.9981,3.5,-39.7143,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 GNRC,227.56,902700.0,205418409.7961,187.35,21.4625,True,True,True,True,Metal Fabrications
-GNT,8.17,40519.0,331040.2331,9.19,-11.099,True,False,False,False,Finance/Investors Services
+GNT,8.17,40500.0,330885.0031,9.19,-11.099,True,False,False,False,Finance/Investors Services
 GNTX,20.49,2821600.0,57814583.3542,23.14,-11.452,True,True,True,False,Auto Parts:O.E.M.
 GNW,7.63,2953100.0,22532153.338,10.35,-26.2802,True,True,True,False,Life Insurance
 GO,10.95,1972100.0,21594494.6239,12.38,-11.5509,True,True,True,False,Food Chains
@@ -1800,7 +1800,7 @@ GORO,3.08,438700.0,1351195.9665,4.15,-25.7831,True,False,False,False,Precious Me
 GOSS,10.53,189800.0,1998593.9493,14.0,-24.7857,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 GOVX,8.31,21653700.0,179942256.0863,11.592,-28.3126,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 GOW,2.397,8100.0,19415.7006,7.75,-69.071,True,False,False,False,Oil and Gas Field Machinery
-GPAC,10.14,1663.0,16862.8206,10.06,0.7952,True,False,False,False,Unclassified
+GPAC,10.14,1700.0,17238.0006,10.06,0.7952,True,False,False,False,Unclassified
 GPAT,10.97,0.0,0.0,10.97,0.0,True,False,False,False,Unclassified
 GPC,125.25,1269800.0,159042450.0,138.08,-9.2917,True,True,True,False,Automotive Aftermarket
 GPCR,20.02,856200.0,17141124.3919,47.34,-57.7102,True,True,True,False,Biotechnology: Pharmaceutical Preparations
@@ -1828,7 +1828,7 @@ GROY,2.91,1759700.0,5120727.151,3.35,-13.1343,True,False,False,False,Precious Me
 GRPN,10.63,947900.0,10076177.1085,18.87,-43.6672,True,True,True,False,Advertising
 GRRR,6.85,892200.0,6111569.9149,13.79,-50.3263,True,True,True,False,Computer Software: Prepackaged Software
 GRVY,69.38,27000.0,1873259.9258,72.99,-4.9459,True,False,False,False,EDP Services
-GRX,10.39,8932.0,92803.4831,10.03,3.5892,True,False,False,False,Finance/Investors Services
+GRX,10.39,8900.0,92471.0031,10.03,3.5892,True,False,False,False,Finance/Investors Services
 GS,819.5,2123800.0,1740454100.0,1038.61,-21.0965,True,True,True,False,Investment Bankers/Brokers/Service
 GSAT,86.18,489400.0,42176492.1494,82.34,4.6636,True,True,True,False,Telecommunications Equipment
 GSBC,75.27,66900.0,5035562.7754,80.24,-6.1939,True,False,False,False,Major Banks
@@ -1854,10 +1854,10 @@ GTN,6.75,1196300.0,8075025.0,4.95,36.3636,True,True,True,True,Broadcasting
 GTX,21.73,1800000.0,39113999.176,27.97,-22.3096,True,True,True,False,Auto Parts:O.E.M.
 GTY,28.54,346800.0,9897672.3175,32.53,-12.2656,True,True,True,False,Real Estate
 GUAC,9.9,0.0,0.0,9.93,-0.3021,True,False,False,False,Blank Checks
-GUER,8.41,506790.0,4262103.8227,3.933,113.8317,True,True,False,False,Semiconductors
+GUER,8.41,506800.0,4262187.9227,3.933,113.8317,True,True,False,False,Semiconductors
 GUNN,6.59,16800.0,110712.0026,,,True,False,False,False,Unclassified
 GURE,3.14,2700.0,8478.0003,3.66,-14.2076,True,False,False,False,Major Chemicals
-GUT,5.22,198253.0,1034880.6184,6.53,-20.0613,True,False,False,False,Trusts Except Educational Religious and Charitable
+GUT,5.22,198300.0,1035125.9584,6.53,-20.0613,True,False,False,False,Trusts Except Educational Religious and Charitable
 GVA,129.55,459300.0,59502316.4017,119.3,8.5918,True,True,True,False,Military/Government/Technical
 GWRE,139.09,3024600.0,420691602.9236,162.42,-14.364,True,True,True,False,Computer Software: Prepackaged Software
 GWRS,6.76,152200.0,1028872.0348,8.9,-24.0449,True,False,False,False,Water Supply
@@ -1866,7 +1866,7 @@ GXO,59.7,1002200.0,59831340.7646,48.32,23.5513,True,True,True,True,Transportatio
 GYRE,4.46,225800.0,1007068.0086,6.86,-34.9854,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 GYRO,4.73,1300.0,6149.0,5.0,-5.4,True,False,False,False,Building operators
 H,191.88,440000.0,84427202.1484,165.85,15.6949,True,True,True,False,Hotels/Resorts
-HACQ,10.13,63850.0,646800.5073,10.06,0.6958,True,False,False,False,Blank Checks
+HACQ,10.13,63900.0,647307.0073,10.06,0.6958,True,False,False,False,Blank Checks
 HAE,127.74,594600.0,75954202.7298,102.92,24.1158,True,True,True,True,Medical/Dental Instruments
 HAFC,29.5,150100.0,4427950.0,32.06,-7.985,True,False,False,False,Major Banks
 HAFN,9.13,1327100.0,12116423.1519,9.22,-0.9761,True,True,True,False,Transportation Services
@@ -1887,11 +1887,11 @@ HBNB,4.574,1700.0,7775.7998,5.22,-12.3755,True,False,False,False,Hotels/Resorts
 HBNC,19.37,512800.0,9932936.4304,19.91,-2.7122,True,True,True,False,Major Banks
 HBT,34.69,109600.0,3802023.8495,36.59,-5.1927,True,False,False,False,Major Banks
 HCA,470.63,915700.0,430955895.4712,405.0,16.2049,True,True,True,False,Hospital/Nursing Management
-HCAC,10.31,691755.0,7131994.3403,10.1,2.0792,True,True,True,False,Blank Checks
+HCAC,10.31,692300.0,7137613.2905,10.1,2.0792,True,True,True,False,Blank Checks
 HCAI,3.01,75500.0,227254.9993,85.2,-96.4671,True,False,False,False,Miscellaneous manufacturing industries
 HCC,83.09,321600.0,26721742.8223,104.45,-20.45,True,True,True,False,Coal Mining
 HCI,184.67,105300.0,19445750.8072,187.64,-1.5828,True,False,False,False,Property-Casualty Insurers
-HCIC,10.03,1913.0,19187.3895,9.99,0.4004,True,False,False,False,Unclassified
+HCIC,10.03,1900.0,19056.9995,9.99,0.4004,True,False,False,False,Unclassified
 HCKT,12.97,156700.0,2032399.0418,11.21,15.7003,True,False,False,False,Professional Services
 HCM,14.85,15900.0,236115.0061,14.09,5.3939,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 HCMA,10.39,1000.0,10390.0003,10.28,1.07,True,False,False,False,Hotels/Resorts
@@ -1959,9 +1959,9 @@ HPK,7.8,392900.0,3064620.0749,8.05,-3.1056,True,True,False,False,Oil & Gas Produ
 HPP,7.36,565700.0,4163552.0755,12.61,-41.6336,True,True,False,False,Real Estate
 HPQ,31.5,11403700.0,359216550.0,32.64,-3.4926,True,True,True,False,Computer Manufacturing
 HQ,10.32,127700.0,1317863.961,15.56,-33.6761,True,False,False,False,EDP Services
-HQH,22.03,147994.0,3260307.9216,22.56,-2.3493,True,False,False,False,Finance Companies
+HQH,22.03,148000.0,3260440.1016,22.56,-2.3493,True,False,False,False,Finance Companies
 HQI,16.18,21400.0,346252.0065,16.14,0.2478,True,False,False,False,Professional Services
-HQL,18.01,121434.0,2187026.3678,20.64,-12.7422,True,False,False,False,Investment Managers
+HQL,18.01,121400.0,2186414.0278,20.64,-12.7422,True,False,False,False,Investment Managers
 HQY,101.12,969200.0,98005506.662,96.07,5.2566,True,True,True,False,Business Services
 HR,20.74,3581800.0,74286531.1802,19.12,8.4728,True,True,True,False,Real Estate Investment Trusts
 HRB,49.08,2583100.0,126778552.7298,49.06,0.0408,True,True,True,False,Other Consumer Services
@@ -2008,14 +2008,14 @@ HWM,228.64,1432700.0,327572527.1255,259.27,-11.8139,True,True,True,False,Metal F
 HXHX,2.48,44500.0,110360.0008,8.604,-71.1762,True,False,False,False,Trucking Freight/Courier Services
 HXL,78.3,662800.0,51897242.0227,91.98,-14.8728,True,True,True,False,Major Chemicals
 HY,18.64,216000.0,4026239.8682,35.75,-47.8601,True,False,False,False,Construction/Ag Equipment/Trucks
-HYAC,9.8,16298.0,159720.4031,,,True,False,False,False,Unclassified
+HYAC,9.8,16300.0,159740.0031,,,True,False,False,False,Unclassified
 HYLN,2.33,711200.0,1657095.9457,3.69,-36.8564,True,False,False,False,Construction/Ag Equipment/Trucks
 HYMC,17.79,1623600.0,28883845.4865,22.69,-21.5954,True,True,True,False,Precious Metals
 HYNE,17.73,37400.0,663101.9829,16.62,6.6787,True,False,False,False,Banks
 HYPD,2.06,68600.0,141315.9961,3.3,-37.5758,True,False,False,False,Finance: Consumer Services
 HZN,80.92,1269500.0,102727937.6755,73.21,10.5313,True,True,True,False,Electric Utilities: Central
 IA,20.3,139700.0,2835909.8934,18.52,9.6112,True,False,False,False,EDP Services
-IACO,10.055,1723023.0,17324996.7908,9.99,0.6507,True,True,True,False,Blank Checks
+IACO,10.06,1723000.0,17333380.723,9.99,0.7007,True,True,True,False,Blank Checks
 IACQ,9.98,37900.0,378241.9827,9.99,-0.1001,True,False,False,False,Blank Checks
 IAG,18.47,5099000.0,94178526.4988,20.48,-9.8145,True,True,True,False,Precious Metals
 IAM,18.68,326400.0,6097152.0996,,,True,True,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
@@ -2052,7 +2052,7 @@ IEX,236.56,568600.0,134508014.6118,223.74,5.7299,True,True,True,False,Fluid Cont
 IFF,85.72,2273300.0,194867278.775,86.35,-0.7296,True,True,True,False,Major Chemicals
 IFS,48.74,131700.0,6419058.2211,55.74,-12.5583,True,False,False,False,Commercial Banks
 IGAC,10.205,0.0,0.0,10.05,1.5423,True,False,False,False,Blank Checks
-IGI,15.03,15533.0,233460.9859,15.78,-4.7529,True,False,False,False,Investment Managers
+IGI,15.03,15500.0,232964.9959,15.78,-4.7529,True,False,False,False,Investment Managers
 IGIC,24.07,81000.0,1949669.9753,27.04,-10.9837,True,False,False,False,Property-Casualty Insurers
 IHG,179.91,153500.0,27616185.5621,159.95,12.4789,True,False,False,False,Hotels/Resorts
 IHS,8.44,213600.0,1802783.9104,8.47,-0.3542,True,False,False,False,Telecommunications Equipment
@@ -2136,9 +2136,9 @@ IOVA,7.16,7032300.0,50351266.927,8.79,-18.5438,True,True,True,False,Biotechnolog
 IP,32.73,7399200.0,242175812.6129,37.24,-12.1106,True,True,True,False,Paper
 IPAR,141.1,228400.0,32227241.394,116.69,20.9187,True,False,False,False,Package Goods/Cosmetics
 IPGP,67.84,704000.0,47759357.4219,78.0,-13.0256,True,True,True,False,Semiconductors
-IPHX,9.81,8661.0,84964.4136,,,True,False,False,False,Unclassified
+IPHX,9.81,8700.0,85347.0037,,,True,False,False,False,Unclassified
 IPI,31.88,103400.0,3296391.9132,40.51,-21.3034,True,False,False,False,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
-IPVV,9.9,27811.0,275328.8894,9.84,0.6098,True,False,False,False,Blank Checks
+IPVV,9.9,27800.0,275219.9894,9.84,0.6098,True,False,False,False,Blank Checks
 IPWR,2.23,109400.0,243962.0021,4.82,-53.7344,True,False,False,False,Semiconductors
 IPX,12.83,282400.0,3623191.9785,21.75,-41.0115,True,False,False,False,Other Metals and Minerals
 IQMX,9.04,299100.0,2703863.9886,10.8,-16.2963,True,False,False,False,Computer Software: Prepackaged Software
@@ -2148,7 +2148,7 @@ IRAB,10.02,0.0,0.0,10.01,0.0999,True,False,False,False,Unclassified
 IRD,4.75,1292600.0,6139850.0,4.67,1.7131,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 IRDM,45.72,435100.0,19892772.5311,47.21,-3.1561,True,True,True,False,Telecommunications Equipment
 IREN,14.48,76819600.0,1112347772.8348,44.68,-67.5918,True,True,True,False,Finance: Consumer Services
-IRHO,10.19,3020.0,30773.7987,10.05,1.393,True,False,False,False,Blank Checks
+IRHO,10.19,3000.0,30569.9987,10.05,1.393,True,False,False,False,Blank Checks
 IRLA,53.25,123300.0,6565725.0,31.32,70.0192,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 IRM,105.56,1736500.0,183304935.7605,116.86,-9.6697,True,True,True,False,Real Estate Investment Trusts
 IRMD,81.79,72700.0,5946133.0666,83.45,-1.9892,True,False,False,False,Medical/Dental Instruments
@@ -2157,7 +2157,7 @@ IRS,11.27,302100.0,3404667.1383,15.16,-25.6596,True,True,False,False,Homebuildin
 IRT,15.11,2556900.0,38634758.1222,16.09,-6.0907,True,True,True,False,Real Estate Investment Trusts
 IRTC,101.0,901900.0,91091900.0,123.07,-17.9329,True,True,True,False,Medical/Dental Instruments
 IRWD,6.07,3404300.0,20664101.5844,4.26,42.4883,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-ISBA,36.78,12534.0,461000.5047,40.04,-8.1419,True,False,False,False,Major Banks
+ISBA,36.78,12500.0,459749.9847,40.04,-8.1419,True,False,False,False,Major Banks
 ISNR,9.84,2100.0,20664.0003,9.83,0.1017,True,False,False,False,Blank Checks
 ISOU,6.48,126000.0,816480.0024,11.2,-42.1429,True,False,False,False,Unclassified
 ISPC,2.36,258200.0,609351.9729,9.24,-74.4589,True,False,False,False,Biotechnology: Commercial Physical & Biological Resarch
@@ -2165,7 +2165,7 @@ ISRG,421.63,1530100.0,645136070.4712,366.7,14.9795,True,True,True,False,Industri
 ISTR,25.87,167700.0,4338399.1407,31.1,-16.8167,True,False,False,False,Major Banks
 IT,189.74,862400.0,163631780.7373,186.42,1.7809,True,True,True,False,Other Consumer Services
 ITG,6.8,513400.0,3491120.0979,13.11,-48.1312,True,True,False,False,Water Sewer Pipeline Comm & Power Line Construction
-ITHA,10.15,5409.0,54901.3479,10.05,0.995,True,False,False,False,Unclassified
+ITHA,10.15,5400.0,54809.9979,10.05,0.995,True,False,False,False,Unclassified
 ITIC,240.09,34200.0,8211077.8748,297.97,-19.4248,True,False,False,False,Specialty Insurers
 ITP,2.74,11300.0,30962.0001,6.4,-57.1875,True,False,False,False,Containers/Packaging
 ITRI,104.37,309800.0,32333826.8509,97.01,7.5868,True,True,True,False,Electrical Products
@@ -2207,8 +2207,8 @@ JD,25.14,4959900.0,124691882.9727,28.26,-11.0403,True,True,True,False,Other Spec
 JEF,42.74,1331000.0,56886942.234,55.23,-22.6145,True,True,True,False,Investment Bankers/Brokers/Service
 JENA,10.49,100500.0,1054244.977,10.4,0.8654,True,False,False,False,Blank Checks
 JG,6.7,14900.0,99829.9972,6.48,3.3951,True,False,False,False,Computer Software: Programming Data Processing
-JHI,11.88,37294.0,443052.7243,13.17,-9.795,True,False,False,False,Trusts Except Educational Religious and Charitable
-JHS,10.2,22289.0,227347.7957,10.86,-6.0773,True,False,False,False,Finance Companies
+JHI,11.88,37300.0,443124.0043,13.17,-9.795,True,False,False,False,Trusts Except Educational Religious and Charitable
+JHS,10.2,22300.0,227459.9957,10.86,-6.0773,True,False,False,False,Finance Companies
 JHX,28.31,6972600.0,197394302.2762,30.39,-6.8444,True,True,True,False,Building Materials
 JILL,18.71,176900.0,3309798.838,19.98,-6.3564,True,False,False,False,Apparel
 JJSF,93.23,158400.0,14767632.5317,84.11,10.8429,True,False,False,False,Specialty Foods
@@ -2242,9 +2242,9 @@ KALU,103.44,196600.0,20336304.48,164.19,-36.9998,True,False,False,False,Metal Fa
 KARD,13.39,433600.0,5805904.1489,20.85,-35.7794,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 KARO,62.84,31800.0,1998312.0049,65.48,-4.0318,True,False,False,False,Computer Software: Prepackaged Software
 KB,113.56,117200.0,13309231.7139,128.68,-11.7501,True,False,False,False,Commercial Banks
-KBDC,11.96,363212.0,4344015.5339,13.45,-11.0781,True,True,False,False,Unclassified
+KBDC,11.96,363200.0,4343872.0139,13.45,-11.0781,True,True,False,False,Unclassified
 KBH,46.56,1025500.0,47747281.4083,52.25,-10.8899,True,True,True,False,Homebuilding
-KBON,10.2,509.0,5191.7999,10.14,0.5917,True,False,False,False,Blank Checks
+KBON,10.2,500.0,5099.9999,10.14,0.5917,True,False,False,False,Blank Checks
 KBR,37.8,1933500.0,73086298.5249,36.82,2.6616,True,True,True,False,Military/Government/Technical
 KC,6.67,1452000.0,9684840.1108,10.94,-39.0311,True,True,True,False,Computer Software: Prepackaged Software
 KCHV,10.595,0.0,0.0,10.45,1.3876,True,False,False,False,Unclassified
@@ -2321,7 +2321,7 @@ KSPI,89.69,518600.0,46513235.2661,107.53,-16.5907,True,True,True,False,Unclassif
 KSS,26.76,2908100.0,77820756.6656,19.44,37.6543,True,True,True,True,Department/Specialty Retail Stores
 KT,16.64,2227100.0,37058942.6407,19.79,-15.9171,True,True,True,False,Telecommunications Equipment
 KTB,82.04,538300.0,44162132.4928,73.59,11.4825,True,True,True,False,Garments and Clothing
-KTN,25.9,3505.0,90779.4987,25.47,1.6883,True,False,False,False,Finance: Consumer Services
+KTN,25.9,3500.0,90649.9987,25.47,1.6883,True,False,False,False,Finance: Consumer Services
 KTOS,30.89,2332700.0,72057101.5762,47.82,-35.4036,True,True,True,False,Military/Government/Technical
 KTWO,10.15,0.0,0.0,10.09,0.5946,True,False,False,False,Medical/Dental Instruments
 KURA,8.27,1124800.0,9302096.5149,13.25,-37.5849,True,True,True,False,Biotechnology: Pharmaceutical Preparations
@@ -2329,7 +2329,7 @@ KUST,2.27,30100.0,68326.9994,9.3,-75.5914,True,False,False,False,Radio And Telev
 KVHI,6.63,66400.0,440232.0076,7.21,-8.0444,True,False,False,False,Telecommunications Equipment
 KVYO,23.72,2988200.0,70880101.9482,18.61,27.4583,True,True,True,True,Computer Software: Prepackaged Software
 KWR,152.87,137800.0,21065485.3271,161.5,-5.3437,True,False,False,False,Major Chemicals
-KWY,8.4,82832.0,695788.7684,10.32,-18.6047,True,False,False,False,Property-Casualty Insurers
+KWY,8.4,82800.0,695519.9684,10.32,-18.6047,True,False,False,False,Property-Casualty Insurers
 KXIN,3.44,114200.0,392848.0065,1.24,177.4194,True,False,False,False,Retail-Auto Dealers and Gas Stations
 KYIV,11.05,438100.0,4841005.0836,14.11,-21.6867,True,True,False,False,Telecommunications Equipment
 KYMR,172.34,1827000.0,314865173.3093,117.39,46.8098,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
@@ -2364,7 +2364,7 @@ LCID,2.75,7882100.0,21675775.0,4.68,-41.2393,True,False,False,False,Auto Manufac
 LCII,104.78,120000.0,12573599.8535,102.6,2.1248,True,False,False,False,Auto Parts:O.E.M.
 LCLN,28.74,487100.0,13999253.8885,27.19,5.7006,True,True,True,False,Investment Managers
 LCNB,19.28,14900.0,287272.0102,19.53,-1.2801,True,False,False,False,Major Banks
-LCU,4.74,10637.0,50419.3776,4.59,3.268,True,False,False,False,Metal Mining
+LCU,4.74,10600.0,50243.9976,4.59,3.268,True,False,False,False,Metal Mining
 LCUT,7.19,92300.0,663637.0053,8.87,-18.9402,True,False,False,False,Industrial Machinery/Components
 LDOS,140.67,1258700.0,177061326.6953,133.05,5.7272,True,True,True,False,EDP Services
 LE,6.41,964400.0,6181803.8528,10.94,-41.4077,True,True,True,False,Clothing/Shoe/Accessory Stores
@@ -2378,7 +2378,7 @@ LEGO,10.03,0.0,0.0,9.99,0.4004,True,False,False,False,Military/Government/Techni
 LEN,79.67,3270100.0,260528861.0123,83.58,-4.6782,True,True,True,False,Homebuilding
 LEN-B,77.38,125400.0,9703451.6556,82.17,-5.8294,True,False,False,False,Homebuilding
 LENZ,3.04,292900.0,890415.9888,5.96,-48.9933,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
-LEO,5.75,133766.0,769154.5,6.07,-5.2718,True,False,False,False,Trusts Except Educational Religious and Charitable
+LEO,5.75,133800.0,769350.0,6.07,-5.2718,True,False,False,False,Trusts Except Educational Religious and Charitable
 LEU,83.5,638700.0,53331450.0,173.89,-51.9811,True,True,True,False,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 LEVI,23.87,2242800.0,53535637.8822,21.06,13.3428,True,True,True,False,Apparel
 LEXX,5.11,22000.0,112420.0029,14.15,-63.8869,True,False,False,False,Biotechnology: Pharmaceutical Preparations
@@ -2420,7 +2420,7 @@ LIVN,98.1,1027100.0,100758508.4328,81.92,19.751,True,True,True,False,Biotechnolo
 LKFN,57.61,168600.0,9713046.1029,60.57,-4.8869,True,False,False,False,Major Banks
 LKFT,38.81,510700.0,19820267.7013,28.49,36.2232,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 LKQ,19.24,2014500.0,38758979.5389,25.54,-24.6672,True,True,True,False,Motor Vehicles
-LKSP,10.36,10249.0,106179.6365,10.22,1.3699,True,False,False,False,Unclassified
+LKSP,10.36,10300.0,106707.9965,10.22,1.3699,True,False,False,False,Unclassified
 LLY,1424.0699,2974700.0,4236180869.2261,1149.36,23.9011,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 LLYVA,111.93,62600.0,7006818.0191,95.625,17.051,True,False,False,False,Services-Misc. Amusement & Recreation
 LLYVK,114.29,180200.0,20595058.165,98.995,15.4503,True,False,False,False,Services-Misc. Amusement & Recreation
@@ -2544,7 +2544,7 @@ MBLY,4.58,6797900.0,31134381.4814,8.56,-46.4953,True,False,False,False,Computer 
 MBRX,7.57,21300.0,161241.0037,14.2,-46.6901,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 MBUU,20.3,390800.0,7933239.7018,27.88,-27.1879,True,True,True,False,Marine Transportation
 MBVI,10.31,0.0,0.0,10.23,0.782,True,False,False,False,Unclassified
-MBWM,56.95,181614.0,10342917.4386,62.14,-8.3521,True,False,False,False,Major Banks
+MBWM,56.95,181600.0,10342120.1385,62.14,-8.3521,True,False,False,False,Major Banks
 MBX,60.67,556400.0,33756786.9812,61.72,-1.7012,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 MC,52.71,715400.0,37708733.345,69.02,-23.6308,True,True,True,False,Investment Managers
 MCAH,10.16,0.0,0.0,9.99,1.7017,True,False,False,False,Blank Checks
@@ -2555,7 +2555,7 @@ MCFT,22.14,92000.0,2036879.9438,24.15,-8.323,True,False,False,False,Marine Trans
 MCGA,10.452,25500.0,266525.9914,10.35,0.9855,True,False,False,False,Electric Utilities: Central
 MCHB,13.4,489200.0,6555279.8134,15.82,-15.2971,True,True,True,False,Major Banks
 MCHP,62.5,15772500.0,985781250.0,74.17,-15.7341,True,True,True,False,Semiconductors
-MCI,16.38,74303.0,1217083.0776,18.65,-12.1716,True,False,False,False,Trusts Except Educational Religious and Charitable
+MCI,16.38,74400.0,1218671.9376,18.65,-12.1716,True,False,False,False,Trusts Except Educational Religious and Charitable
 MCK,1073.8,506300.0,543664964.7217,907.99,18.2612,True,True,True,False,Other Pharmaceuticals
 MCO,491.57,541600.0,266234315.9668,493.55,-0.4012,True,True,True,False,Finance: Consumer Services
 MCRI,106.27,66400.0,7056327.7771,121.52,-12.5494,True,False,False,False,Hotels/Resorts
@@ -2586,7 +2586,7 @@ MET,99.53,2949000.0,293513966.4001,97.62,1.9566,True,True,True,False,Life Insura
 META,625.7,13591400.0,8504139145.9106,616.77,1.4479,True,True,True,False,Computer Software: Programming Data Processing
 METC,6.38,2696900.0,17206222.3086,13.2,-51.6667,True,True,True,False,Coal Mining
 METCB,3.36,50100.0,168335.9947,6.86,-51.0204,True,False,False,False,Coal Mining
-MEVO,10.05,26023.0,261531.155,10.02,0.2994,True,False,False,False,Blank Checks
+MEVO,10.05,26000.0,261300.005,10.02,0.2994,True,False,False,False,Blank Checks
 MF,20.68,20600.0,426008.0063,11.66,77.3585,True,False,False,False,Computer Software: Programming Data Processing
 MFA,6.27,2367400.0,14843597.9548,8.95,-29.9441,True,True,True,False,Real Estate Investment Trusts
 MFC,42.14,1698900.0,71591644.9631,44.34,-4.9617,True,True,True,False,Life Insurance
@@ -2677,7 +2677,7 @@ MPLT,6.74,254600.0,1716003.9417,13.77,-51.053,True,False,False,False,Biotechnolo
 MPT,1.94,21596500.0,41897211.2358,4.01,-51.6209,True,False,False,False,Real Estate Investment Trusts
 MPTI,66.37,25600.0,1699072.0703,74.57,-10.9964,True,False,False,False,Industrial Machinery/Components
 MPU,8.13,66600.0,541458.0076,3.8,113.9474,True,False,False,False,Movies/Entertainment
-MPV,14.88,4944.0,73566.7206,17.02,-12.5734,True,False,False,False,Finance Companies
+MPV,14.88,5000.0,74400.0006,17.02,-12.5734,True,False,False,False,Finance Companies
 MPWR,1339.74,858100.0,1149630885.6201,1223.86,9.4684,True,True,True,False,Semiconductors
 MQ,16.36,616500.0,10085940.3763,16.58,-1.3269,True,True,True,False,Computer Software: Prepackaged Software
 MRAM,11.92,413200.0,4925344.0315,16.37,-27.1839,True,True,False,False,Semiconductors
@@ -2712,7 +2712,7 @@ MSTR,64.4,63959000.0,4118959697.5937,142.8,-54.902,True,True,True,False,Computer
 MT,61.57,1055800.0,65005605.6778,78.74,-21.8059,True,True,True,False,Steel/Iron Ore
 MTA,7.39,564400.0,4170915.9246,10.31,-28.322,True,True,False,False,Precious Metals
 MTAK,9.91,0.0,0.0,,,True,False,False,False,Unclassified
-MTAL,10.14,1250.0,12675.0004,10.22,-0.7828,True,False,False,False,Metal Mining
+MTAL,10.14,1300.0,13182.0004,10.22,-0.7828,True,False,False,False,Metal Mining
 MTB,206.98,865900.0,179223978.3005,239.84,-13.7008,True,True,True,False,Major Banks
 MTC,5.31,8000.0,42479.9995,4.36,21.789,True,False,False,False,Computer Software: Prepackaged Software
 MTCH,41.96,3051800.0,128053525.206,41.86,0.2389,True,True,True,False,Computer Software: Programming Data Processing
@@ -2723,7 +2723,7 @@ MTG,26.65,1537400.0,40971709.4135,31.01,-14.06,True,True,True,False,Property-Cas
 MTH,62.83,587100.0,36887494.075,67.33,-6.6835,True,True,True,False,Homebuilding
 MTLS,6.26,68000.0,425680.0156,7.46,-16.0858,True,False,False,False,Computer Software: Prepackaged Software
 MTN,134.25,525600.0,70561800.0,134.96,-0.5261,True,True,True,False,Services-Misc. Amusement & Recreation
-MTNE,9.95,15810.0,157309.497,9.91,0.4036,True,False,False,False,Unclassified
+MTNE,9.95,15800.0,157209.997,9.91,0.4036,True,False,False,False,Unclassified
 MTR,2.55,7600.0,19379.9996,2.6,-1.9231,True,False,False,False,Oil & Gas Production
 MTRI,17.69,14400.0,254736.0077,13.8,28.1884,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 MTRN,209.46,105900.0,22181814.711,244.24,-14.2401,True,False,False,False,Industrial Specialties
@@ -2772,11 +2772,11 @@ NBIS,101.65,28159300.0,2862392887.9677,226.39,-55.0996,True,True,True,False,Comp
 NBIX,174.66,922700.0,161158785.379,155.64,12.2205,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 NBN,123.35,94400.0,11644239.856,132.86,-7.1579,True,False,False,False,Major Banks
 NBR,78.57,192300.0,15109010.9413,90.84,-13.5073,True,False,False,False,Oil & Gas Production
-NBRG,10.19,1709.0,17414.7093,10.07,1.1917,True,False,False,False,Blank Checks
+NBRG,10.19,1700.0,17322.9993,10.07,1.1917,True,False,False,False,Blank Checks
 NBTB,48.97,297600.0,14573472.3633,52.27,-6.3134,True,False,False,False,Major Banks
 NBTX,31.29,49000.0,1533210.0449,38.8,-19.3557,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 NC,31.07,41100.0,1276976.9875,41.93,-25.9003,True,False,False,False,Coal Mining
-NCDL,11.4,183906.0,2096528.3298,12.52,-8.9457,True,False,False,False,Unclassified
+NCDL,11.4,183900.0,2096459.9298,12.52,-8.9457,True,False,False,False,Unclassified
 NCEL,2.81,4300.0,12082.9998,3.35,-16.1194,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 NCEW,17.64,0.0,0.0,16.24,8.6207,True,False,False,False,Integrated Freight & Logistics
 NCI,4.13,637600.0,2633288.073,108.32,-96.1872,True,False,False,False,Apparel
@@ -2820,7 +2820,7 @@ NGVC,27.43,117600.0,3225768.0359,27.93,-1.7902,True,False,False,False,Food Chain
 NGVT,59.11,168700.0,9971857.103,70.54,-16.2036,True,False,False,False,Major Chemicals
 NHC,193.5,84200.0,16292700.0,218.64,-11.4984,True,False,False,False,Hospital/Nursing Management
 NHI,62.76,316600.0,19869815.4686,70.88,-11.456,True,True,True,False,Real Estate Investment Trusts
-NHIV,9.94,1021.0,10148.7396,10.1,-1.5842,True,False,False,False,Blank Checks
+NHIV,9.94,1000.0,9939.9996,10.1,-1.5842,True,False,False,False,Blank Checks
 NHP,16.04,932700.0,14960508.8539,16.2,-0.9877,True,True,True,False,Real Estate Investment Trusts
 NI,44.69,5602900.0,250393593.3056,41.39,7.9729,True,True,True,False,Power Generation
 NIC,162.6,148800.0,24194880.9082,172.12,-5.531,True,False,False,False,Major Banks
@@ -2837,7 +2837,7 @@ NKSH,36.42,15400.0,560867.9718,42.07,-13.43,True,False,False,False,Major Banks
 NKTR,32.67,576000.0,18817918.9453,74.19,-55.9644,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 NL,7.21,89300.0,643853.0034,6.79,6.1856,True,False,False,False,Major Chemicals
 NLOP,6.75,391100.0,2639925.0,11.0,-38.6364,True,True,False,False,Real Estate Investment Trusts
-NLST,5.65,2325109.0,13136866.0717,5.02,12.5498,True,True,True,False,Semiconductors
+NLST,5.65,2329200.0,13159980.2221,5.02,12.5498,True,True,True,False,Semiconductors
 NLY,17.73,10273400.0,182147377.2972,22.81,-22.2709,True,True,True,False,Real Estate Investment Trusts
 NMAD,3.33,208900.0,695636.9841,4.03,-17.3697,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 NMAX,7.17,586300.0,4203771.0447,10.63,-32.5494,True,True,False,False,Broadcasting
@@ -2949,7 +2949,7 @@ NXDR,2.22,2655500.0,5895210.076,2.24,-0.8929,True,False,False,False,Computer Sof
 NXDT,3.63,95100.0,345213.0109,5.47,-33.638,True,False,False,False,Real Estate Investment Trusts
 NXE,7.41,5585400.0,41387813.1477,10.73,-30.9413,True,True,True,False,Other Metals and Minerals
 NXGL,3.085,5200.0,16042.0002,6.34,-51.3407,True,False,False,False,Medical/Dental Instruments
-NXP,12.94,401118.0,5190466.7517,14.02,-7.7033,True,True,True,False,Trusts Except Educational Religious and Charitable
+NXP,12.94,401100.0,5190233.8317,14.02,-7.7033,True,True,True,False,Trusts Except Educational Religious and Charitable
 NXPI,268.6,5996200.0,1610579356.5979,227.84,17.8898,True,True,True,False,Semiconductors
 NXPL,6.4,1100.0,7040.0001,8.91,-28.1706,True,False,False,False,Telecommunications Equipment
 NXRT,14.68,445100.0,6534068.1358,23.78,-38.2675,True,True,True,False,Real Estate Investment Trusts
@@ -2967,7 +2967,7 @@ OBA,10.43,0.0,0.0,10.32,1.0659,True,False,False,False,Blank Checks
 OBDC,10.88,2701400.0,29391232.3092,11.4,-4.5614,True,True,True,False,Diversified Financial Services
 OBE,8.71,419100.0,3650361.016,11.82,-26.3113,True,True,False,False,Oil & Gas Production
 OBIO,8.89,1331400.0,11836146.4571,5.08,75.0,True,True,True,True, Medicinal Chemicals and Botanical Products 
-OBMT,19.17,12841.0,246161.971,22.89,-16.2516,True,False,False,False,Major Banks
+OBMT,19.17,12800.0,245376.001,22.89,-16.2516,True,False,False,False,Major Banks
 OBT,37.35,32200.0,1202669.9509,38.72,-3.5382,True,False,False,False,Major Banks
 OBX,17.79,289100.0,5143089.2647,16.82,5.767,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 OC,123.09,1494800.0,183994926.5259,138.72,-11.2673,True,True,True,False,Industrial Machinery/Components
@@ -3040,7 +3040,7 @@ OPCH,31.54,1501500.0,47357311.3747,24.21,30.2768,True,True,True,True,Medical/Nur
 OPFI,5.92,578300.0,3423536.0441,7.42,-20.2156,True,True,False,False,Finance: Consumer Services
 OPHC,7.82,113800.0,889916.0195,8.98,-12.9176,True,False,False,False,Major Banks
 OPHI,4.0,26300.0,105200.0,3.55,12.6761,True,False,False,False,Industrial Specialties
-OPI,12.93,88923.0,1149774.4171,17.73,-27.0728,True,False,False,False,Real Estate
+OPI,12.93,88900.0,1149477.0271,17.73,-27.0728,True,False,False,False,Real Estate
 OPLN,34.51,826000.0,28505258.6136,35.46,-2.6791,True,True,True,False,Retail-Auto Dealers and Gas Stations
 OPRA,13.08,576500.0,7540619.956,18.78,-30.3514,True,True,True,False,Computer Software: Prepackaged Software
 OPRT,11.39,494300.0,5630077.1697,7.87,44.7268,True,True,True,True,Finance: Consumer Services
@@ -3060,7 +3060,7 @@ ORKA,105.09,971100.0,102052895.4437,92.51,13.5985,True,True,True,False,Biotechno
 ORLY,91.07,5796700.0,527905467.231,87.89,3.6182,True,True,True,False,Auto & Home Supply Stores
 ORMP,3.89,109300.0,425177.0115,5.01,-22.3553,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 ORN,6.85,369400.0,2530389.9648,9.28,-26.1853,True,True,False,False,Military/Government/Technical
-ORRF,39.81,75615.0,3010233.2538,43.13,-7.6977,True,False,False,False,Major Banks
+ORRF,39.81,76200.0,3033522.1046,43.13,-7.6977,True,False,False,False,Major Banks
 OSBC,23.46,479700.0,11253761.5608,25.72,-8.7869,True,True,True,False,Major Banks
 OSCR,25.69,4356800.0,111926194.3268,32.25,-20.3411,True,True,True,False,Medical Specialities
 OSG,4.41,231500.0,1020914.9647,4.97,-11.2676,True,False,False,False,Property-Casualty Insurers
@@ -3082,12 +3082,12 @@ OUST,31.49,1680700.0,52925242.6153,36.43,-13.5603,True,True,True,False,Industria
 OUT,32.59,852300.0,27776457.1301,28.96,12.5345,True,True,True,False,Real Estate Investment Trusts
 OVBC,42.24,5500.0,232320.0092,46.86,-9.8592,True,False,False,False,Major Banks
 OVID,2.73,1497700.0,4088721.0286,2.8,-2.5,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-OVLY,31.86,7644.0,243537.8447,34.88,-8.6583,True,False,False,False,Major Banks
+OVLY,31.86,7600.0,242136.0046,34.88,-8.6583,True,False,False,False,Major Banks
 OVV,62.22,2055700.0,127905656.5094,64.76,-3.9222,True,True,True,False,Oil & Gas Production
 OWL,9.68,22091800.0,213848630.7419,11.75,-17.617,True,True,True,False,Investment Managers
 OWLS,1.94,30000.0,58200.0017,5.48,-64.5985,True,False,False,False,Computer Software: Prepackaged Software
 OWLT,3.03,75700.0,229370.9978,4.98,-39.1566,True,False,False,False,Industrial Machinery/Components
-OXLC,5.57,628991.0,3503479.978,9.66,-42.3395,True,True,False,False,Investment Managers
+OXLC,5.57,629000.0,3503530.108,9.66,-42.3395,True,True,False,False,Investment Managers
 OXM,22.94,907300.0,20813462.4846,30.87,-25.6884,True,True,True,False,Garments and Clothing
 OXY,54.56,8088500.0,441308571.1079,60.04,-9.1272,True,True,True,False,Oil & Gas Production
 OYSE,10.5,1300.0,13650.0,10.39,1.0587,True,False,False,False,Blank Checks
@@ -3106,7 +3106,7 @@ PAII,10.41,0.0,0.0,10.29,1.1662,True,False,False,False,Unclassified
 PAL,3.01,847700.0,2551576.9919,5.12,-41.2109,True,False,False,False,Transportation Services
 PALO,10.05,0.0,0.0,9.99,0.6006,True,False,False,False,Blank Checks
 PAM,62.12,256400.0,15927567.7261,84.8,-26.7453,True,False,False,False,Electric Utilities: Central
-PAMT,9.29,19022.0,176714.3793,13.15,-29.3536,True,False,False,False,Trucking Freight/Courier Services
+PAMT,9.29,19000.0,176509.9993,13.15,-29.3536,True,False,False,False,Trucking Freight/Courier Services
 PANL,9.09,530600.0,4823154.081,8.55,6.3158,True,True,False,False,Marine Transportation
 PANW,466.61,9382800.0,4378108170.5566,333.26,40.0138,True,True,True,True,Computer peripheral equipment
 PAR,24.3,467400.0,11357819.6434,19.77,22.9135,True,True,True,True,Office Equipment/Supplies/Services
@@ -3126,7 +3126,7 @@ PAYS,12.64,878700.0,11106768.3017,13.45,-6.0223,True,True,True,False,EDP Service
 PAYX,116.29,2036500.0,236824586.8645,121.71,-4.4532,True,True,True,False,Diversified Commercial Services
 PB,68.56,1435900.0,98445300.4944,72.81,-5.8371,True,True,True,False,Major Banks
 PBA,51.87,575900.0,29871932.3849,48.41,7.1473,True,True,True,False,Oil & Gas Production
-PBAM,76.64,72700.0,5571727.9556,90.1,-14.939,True,False,False,False,Major Banks
+PBAM,76.64,79300.0,6077551.9516,90.1,-14.939,True,False,False,False,Major Banks
 PBF,61.94,1972100.0,122151871.2917,74.34,-16.6801,True,True,True,False,Integrated oil Companies
 PBFS,17.89,10200.0,182477.9938,18.54,-3.5059,True,False,False,False,Banks
 PBH,52.28,525500.0,27473139.3585,52.26,0.0383,True,True,True,False,Biotechnology: Pharmaceutical Preparations
@@ -3137,7 +3137,7 @@ PBM,2.44,37200.0,90768.0021,4.54,-46.2555,True,False,False,False,Biotechnology: 
 PBR,16.49,9496000.0,156589037.8265,20.12,-18.0418,True,True,True,False,Oil & Gas Production
 PBT,29.32,132700.0,3890763.9595,34.18,-14.2188,True,False,False,False,Oil & Gas Production
 PBYI,7.95,317400.0,2523329.9395,9.55,-16.7539,True,True,False,False,Biotechnology: Pharmaceutical Preparations
-PCAP,10.48,1000009.0,10480093.8622,10.37,1.0607,True,True,True,False,Blank Checks
+PCAP,10.48,1000000.0,10479999.5422,10.37,1.0607,True,True,True,False,Blank Checks
 PCAR,113.69,4065800.0,462240811.9263,124.7,-8.8292,True,True,True,False,Auto Manufacturing
 PCB,27.48,32000.0,879359.9854,28.14,-2.3454,True,False,False,False,Major Banks
 PCG,14.57,28436200.0,414315425.322,14.3,1.8881,True,True,True,False,Power Generation
@@ -3156,7 +3156,7 @@ PDM,9.67,912200.0,8820974.0696,9.68,-0.1033,True,True,True,False,Building operat
 PDS,97.2,63100.0,6133319.8074,89.92,8.0961,True,False,False,False,Oil & Gas Production
 PDYN,3.22,527800.0,1699516.0151,5.71,-43.6077,True,False,False,False,Computer Software: Prepackaged Software
 PEB,22.1,1590100.0,35141210.6066,18.03,22.5735,True,True,True,True,Real Estate Investment Trusts
-PEBK,38.28,24668.0,944291.0099,44.14,-13.2759,True,False,False,False,Major Banks
+PEBK,38.28,24700.0,945515.9698,44.14,-13.2759,True,False,False,False,Major Banks
 PEBO,35.85,181900.0,6521114.7224,39.99,-10.3526,True,False,False,False,Major Banks
 PECE,10.09,16900.0,170521.0026,10.01,0.7992,True,False,False,False,Blank Checks
 PECO,40.34,1194200.0,48174028.1822,38.96,3.5421,True,True,True,False,Real Estate Investment Trusts
@@ -3201,7 +3201,7 @@ PI,184.3,395200.0,72835361.2061,172.57,6.7972,True,True,True,False,Industrial Ma
 PICS,5.19,490400.0,2545176.0281,11.46,-54.712,True,True,False,False,Finance: Consumer Services
 PII,62.29,878700.0,54734223.8045,62.52,-0.3679,True,True,True,False,Industrial Specialties
 PIII,2.356,21300.0,50182.7989,9.35,-74.8021,True,False,False,False,Medical/Nursing Services
-PIM,2.94,35892.0,105522.4821,3.15,-6.6667,True,False,False,False,Finance Companies
+PIM,2.94,35900.0,105546.0021,3.15,-6.6667,True,False,False,False,Finance Companies
 PINE,16.6,111000.0,1842600.0423,19.65,-15.5216,True,False,False,False,Real Estate Investment Trusts
 PINS,20.84,18936000.0,394626242.8894,20.4,2.1569,True,True,True,False,Computer Software: Programming Data Processing
 PIPR,61.92,344200.0,21312863.3698,77.04,-19.6262,True,True,True,False,Investment Bankers/Brokers/Service
@@ -3215,7 +3215,7 @@ PKX,49.96,147500.0,7369099.865,62.74,-20.3698,True,False,False,False,Steel/Iron 
 PL,11.31,6696200.0,75734024.8098,18.12,-37.5828,True,True,True,False,Radio And Television Broadcasting And Communications Equipment
 PLAB,26.33,698900.0,18402036.9467,29.13,-9.6121,True,True,True,False,Semiconductors
 PLAY,6.0,938000.0,5628000.0,8.72,-31.1927,True,True,True,False,Restaurants
-PLBC,60.965,154303.0,9407082.4185,63.24,-3.5974,True,False,False,False,Finance Companies
+PLBC,60.97,154300.0,9407671.1884,63.24,-3.5895,True,False,False,False,Finance Companies
 PLBL,8.39,162000.0,1359180.0556,5.4,55.3704,True,False,False,False,Consumer Electronics/Appliances
 PLCI,9.96,1000.0,9960.0,9.88,0.8097,True,False,False,False,Blank Checks
 PLD,128.37,2742600.0,352067548.6084,137.34,-6.5312,True,True,True,False,Real Estate Investment Trusts
@@ -3241,10 +3241,10 @@ PMT,7.58,2455400.0,18611931.8127,9.64,-21.3693,True,True,True,False,Real Estate 
 PMTR,10.51,7100.0,74621.0016,10.43,0.767,True,False,False,False,Blank Checks
 PMTS,27.65,68400.0,1891259.9739,28.24,-2.0892,True,False,False,False,Publishing
 PN,2.09,15600.0,32603.9987,2.37,-11.8143,True,False,False,False,Retail: Computer Software & Peripheral Equipment
-PNAQ,9.885,126.0,1245.51,,,True,False,False,False,Unclassified
+PNAQ,9.89,100.0,989.0,,,True,False,False,False,Unclassified
 PNC,212.82,1479200.0,314803354.834,245.6,-13.3469,True,True,True,False,Major Banks
 PNFP,93.52,1904500.0,178108833.6067,101.01,-7.4151,True,True,True,False,Major Banks
-PNNT,2.9,671829.0,1948304.1641,3.74,-22.4599,True,False,False,False,Finance: Consumer Services
+PNNT,2.9,672100.0,1949090.0641,3.74,-22.4599,True,False,False,False,Finance: Consumer Services
 PNR,71.2,1791100.0,127526314.534,60.21,18.2528,True,True,True,False,Industrial Machinery/Components
 PNRG,242.26,94600.0,22917795.4803,217.35,11.4608,True,False,False,False,Oil & Gas Production
 PNTG,36.18,264300.0,9562374.0807,38.0,-4.7895,True,False,False,False,Medical/Nursing Services
@@ -3257,7 +3257,7 @@ PONO,10.11,3400.0,34373.9988,10.03,0.7976,True,False,False,False,Blank Checks
 PONY,3.12,3449300.0,10761815.6053,7.35,-57.551,True,False,False,False,EDP Services
 POOL,219.66,427400.0,93882685.5652,185.22,18.5941,True,True,True,False,Industrial Specialties
 POR,47.08,882400.0,41543393.6157,48.76,-3.4454,True,True,True,False,Electric Utilities: Central
-PORT,9.82,1629.0,15996.7795,,,True,False,False,False,Unclassified
+PORT,9.82,1600.0,15711.9995,,,True,False,False,False,Unclassified
 POST,81.55,552100.0,45023756.6849,84.64,-3.6508,True,True,True,False,Packaged Foods
 POWI,42.96,470400.0,20208383.5693,50.45,-14.8464,True,True,True,False,Semiconductors
 POWL,168.85,645600.0,109009563.9404,181.17,-6.8002,True,True,True,False,Electrical Products
@@ -3269,7 +3269,7 @@ PPIH,27.26,37200.0,1014072.0085,28.38,-3.9464,True,False,False,False,Pollution C
 PPL,35.82,7774700.0,278489751.6273,35.11,2.0222,True,True,True,False,Electric Utilities: Central
 PPLI,43.33,955500.0,41401816.7496,38.99,11.1311,True,True,True,False,Computer Software: Programming Data Processing
 PPSI,2.03,30400.0,61711.9991,2.89,-29.7578,True,False,False,False,Industrial Machinery/Components
-PPT,3.2,234154.0,749292.8112,3.4,-5.8824,True,False,False,False,Finance Companies
+PPT,3.2,234200.0,749440.0112,3.4,-5.8824,True,False,False,False,Finance Companies
 PPTA,17.74,1363700.0,24192037.6879,25.09,-29.2945,True,True,True,False,Precious Metals
 PR,21.66,10791300.0,233739556.3534,23.36,-7.2774,True,True,True,False,Oil & Gas Production
 PRAA,11.32,394400.0,4464607.8796,19.02,-40.4837,True,True,False,False,Finance Companies
@@ -3312,7 +3312,7 @@ PSNYW,2.98,8000.0,23840.0002,5.0,-40.4,True,False,False,False,Auto Manufacturing
 PSO,16.75,845800.0,14167150.0,15.98,4.8185,True,True,True,False,Books
 PSQL,4.45,1044600.0,4648469.8008,7.96,-44.0955,True,False,False,False,EDP Services
 PSTL,22.86,261300.0,5973318.1595,23.69,-3.5036,True,False,False,False,Real Estate Investment Trusts
-PSUS,37.21,494608.0,18404363.2272,38.98,-4.5408,True,True,True,False,Unclassified
+PSUS,37.21,494600.0,18404065.5472,38.98,-4.5408,True,True,True,False,Unclassified
 PSX,251.83,2173000.0,547226593.9789,255.09,-1.278,True,True,True,False,Integrated oil Companies
 PTAC,10.05,0.0,0.0,9.94,1.1066,True,False,False,False,Blank Checks
 PTC,196.5,1048700.0,206069550.0,141.02,39.3419,True,True,True,True,Computer Software: Prepackaged Software
@@ -3379,15 +3379,15 @@ QVCG,9.46,217100.0,2053766.0083,16.71,-43.3872,True,False,False,False,Catalog/Sp
 QXL,4.79,18267900.0,87503240.3031,4.475,7.0391,True,False,False,False,Computer Software: Prepackaged Software
 QXO,12.25,15319600.0,187665100.0,13.35,-8.2397,True,True,True,False,RETAIL: Building Materials
 R,301.59,277100.0,83570587.9852,248.44,21.3935,True,False,False,False,Rental/Leasing Companies
-RAC,10.64,1173.0,12480.7204,10.56,0.7576,True,False,False,False,Unclassified
+RAC,10.64,1200.0,12768.0004,10.56,0.7576,True,False,False,False,Unclassified
 RACC,10.31,2158100.0,22250011.9056,11.44,-9.8776,True,True,True,False,Blank Checks
-RACD,10.7001,34371.0,367773.1352,12.05,-11.2025,True,False,False,False,Unclassified
+RACD,10.7,34500.0,369149.9934,12.05,-11.2033,True,False,False,False,Unclassified
 RACE,405.22,324000.0,131291280.3955,409.95,-1.1538,True,True,True,False,Auto Manufacturing
-RACV,10.37,24636.0,255475.3172,,,True,False,False,False,Unclassified
+RACV,10.37,24600.0,255101.9972,,,True,False,False,False,Unclassified
 RAIL,5.14,173300.0,890761.9769,7.1,-27.6056,True,False,False,False,Railroads
 RAL,75.94,1398900.0,106232469.4153,63.46,19.6659,True,True,True,False,Industrial Machinery/Components
 RAND,9.29,800.0,7432.0,10.29,-9.7182,True,False,False,False,Finance: Consumer Services
-RANG,10.98,26033.0,285842.3281,10.76,2.0446,True,False,False,False,Blank Checks
+RANG,10.98,26000.0,285479.9881,10.76,2.0446,True,False,False,False,Blank Checks
 RAPP,25.46,532400.0,13554903.5126,45.77,-44.374,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 RARE,18.82,1736900.0,32688457.4699,15.3,23.0065,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 RAVE,2.25,44700.0,100575.0,3.04,-25.9868,True,False,False,False,Food Distributors
@@ -3412,7 +3412,7 @@ RDAG,10.53,970900.0,10223576.7407,10.43,0.9588,True,True,True,False,Blank Checks
 RDCM,11.81,60000.0,708600.0252,10.03,17.7468,True,False,False,False,Computer peripheral equipment
 RDDT,97.39,4099700.0,399269780.4977,154.46,-36.9481,True,True,True,False,EDP Services
 RDI,1.95,19200.0,37440.0009,2.34,-16.6667,True,False,False,False,Movies/Entertainment
-RDIB,,440.0,,14.99,,False,False,False,False,Movies/Entertainment
+RDIB,9.82,479.0,4703.7799,14.99,-34.4897,True,False,False,False,Movies/Entertainment
 RDN,37.08,825700.0,30616957.5119,36.66,1.1457,True,True,True,False,Property-Casualty Insurers
 RDNT,72.6,512000.0,37171199.2188,73.71,-1.5059,True,True,True,False,Medical Specialities
 RDNW,3.86,147400.0,568963.9845,5.84,-33.9041,True,False,False,False,EDP Services
@@ -3453,7 +3453,7 @@ RGNX,7.87,602700.0,4743248.931,8.94,-11.9687,True,True,False,False,Biotechnology
 RGP,2.36,151100.0,356595.9841,4.04,-41.5842,True,False,False,False,Business Services
 RGR,54.14,175400.0,9496155.8929,38.49,40.6599,True,False,False,False,Ordnance And Accessories
 RGS,18.75,16000.0,300000.0,28.5,-34.2105,True,False,False,False,Other Consumer Services
-RGT,15.34,7591.0,116445.9412,15.15,1.2541,True,False,False,False,Trusts Except Educational Religious and Charitable
+RGT,15.34,7600.0,116584.0012,15.15,1.2541,True,False,False,False,Trusts Except Educational Religious and Charitable
 RGTI,10.675,44864200.0,478925343.5572,15.2,-29.7697,True,True,True,False,EDP Services
 RH,97.87,1571300.0,153783135.3157,147.99,-33.8672,True,True,True,False,Other Specialty Stores
 RHI,37.27,2528600.0,94240923.1575,42.58,-12.4706,True,True,True,False,Professional Services
@@ -3487,15 +3487,15 @@ RMIX,6.94,756100.0,5247334.0433,16.7,-58.4431,True,True,True,False,Building Mate
 RML,3.73,7000.0,26110.0001,,,True,False,False,False,Unclassified
 RMNI,5.62,794100.0,4462841.9091,5.01,12.1756,True,True,False,False,Business Services
 RMR,15.95,72400.0,1154779.9862,19.55,-18.4143,True,False,False,False,Professional Services
-RMT,12.76,100967.0,1288338.9431,13.93,-8.3991,True,False,False,False,Investment Managers
+RMT,12.76,101000.0,1288760.0231,13.93,-8.3991,True,False,False,False,Investment Managers
 RMTI,6.07,10400.0,63128.0018,7.99,-24.03,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-RMTX,37.0,8419.0,311503.0,27.9,32.6165,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
+RMTX,37.0,8400.0,310800.0,27.9,32.6165,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 RNA,7.09,114500.0,811805.0175,14.19,-50.0352,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 RNAC,7.28,134700.0,980616.0283,9.27,-21.4671,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 RNAQ,10.0,0.0,0.0,,,True,False,False,False,Blank Checks
 RNG,74.02,1003600.0,74286468.631,73.39,0.8584,True,True,True,False,EDP Services
 RNGR,11.16,143300.0,1599227.9781,16.78,-33.4923,True,False,False,False,Oilfield Services/Equipment
-RNGT,10.26,26894.0,275932.4462,10.18,0.7859,True,False,False,False,Blank Checks
+RNGT,10.26,26900.0,275994.0062,10.18,0.7859,True,False,False,False,Blank Checks
 RNR,328.83,376000.0,123640074.9512,330.38,-0.4692,True,True,True,False,Property-Casualty Insurers
 RNST,38.07,712000.0,27105839.7827,41.4,-8.0435,True,True,True,False,Major Banks
 RNTZ,3.4,19400.0,65960.0019,4.5,-24.4444,True,False,False,False,Water Sewer Pipeline Comm & Power Line Construction
@@ -3521,7 +3521,7 @@ RPRX,72.76,2939100.0,213848922.2786,63.96,13.7586,True,True,True,False,Biotechno
 RPT,10.86,11300.0,122717.9961,12.94,-16.0742,True,False,False,False,Real Estate Investment Trusts
 RRBI,99.15,92100.0,9131715.1405,103.36,-4.0731,True,False,False,False,Major Banks
 RRC,49.1,6494600.0,318884850.09,42.0,16.9048,True,True,True,False,Oil & Gas Production
-RREV,9.94,52434.0,521193.938,9.91,0.3027,True,False,False,False,Blank Checks
+RREV,9.94,52400.0,520855.978,9.91,0.3027,True,False,False,False,Blank Checks
 RRGB,6.29,200700.0,1262402.9923,8.47,-25.7379,True,False,False,False,Restaurants
 RRR,45.48,697300.0,31713203.6808,57.15,-20.42,True,True,True,False,Hotels/Resorts
 RRX,164.56,905500.0,149009077.7893,162.86,1.0438,True,True,True,False,Industrial Machinery/Components
@@ -3543,7 +3543,7 @@ RUSHB,57.81,75300.0,4353093.1034,51.82,11.5592,True,False,False,False,Retail-Aut
 RVLV,19.04,1192700.0,22709009.0919,21.35,-10.8197,True,True,True,False,Catalog/Specialty Distribution
 RVMD,187.32,1320600.0,247374801.6724,210.02,-10.8085,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 RVSB,6.35,70200.0,445769.9933,5.32,19.3609,True,False,False,False,Savings Institutions
-RVT,16.93,236838.0,4009667.4123,18.47,-8.3378,True,False,False,False,Trusts Except Educational Religious and Charitable
+RVT,16.93,236800.0,4009024.0723,18.47,-8.3378,True,False,False,False,Trusts Except Educational Religious and Charitable
 RVTY,157.53,924000.0,145557718.8721,130.22,20.9722,True,True,True,True,Biotechnology: Laboratory Analytical Instruments
 RWAY,6.24,300000.0,1871999.9313,6.65,-6.1654,True,True,False,False,Finance: Consumer Services
 RWT,2.65,4819400.0,12771410.4596,4.51,-41.2417,True,False,False,False,Real Estate Investment Trusts
@@ -3565,7 +3565,7 @@ S,31.89,41937400.0,1337383660.4034,19.88,60.4125,True,True,True,True,Computer So
 SA,23.33,546000.0,12738179.9583,31.83,-26.7044,True,True,True,False,Precious Metals
 SAAQ,10.09,11200.0,113008.0017,10.1,-0.099,True,False,False,False,Blank Checks
 SABS,3.45,2785000.0,9608250.1328,3.72,-7.2581,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
-SAC,10.17,281379.0,2861624.4515,10.1,0.6931,True,False,False,False,Blank Checks
+SAC,10.17,281400.0,2861838.0215,10.1,0.6931,True,False,False,False,Blank Checks
 SAFE,9.29,1171300.0,10881376.9553,15.12,-38.5582,True,True,True,False,Real Estate Investment Trusts
 SAFT,103.89,103400.0,10742225.9369,103.15,0.7174,True,False,False,False,Property-Casualty Insurers
 SAGU,10.09,0.0,0.0,10.04,0.498,True,False,False,False,Blank Checks
@@ -3591,7 +3591,7 @@ SBAC,181.7,796600.0,144742217.569,189.44,-4.0857,True,True,True,False,Real Estat
 SBC,6.62,329900.0,2183937.9622,4.12,60.6796,True,True,False,False,Medical/Nursing Services
 SBCF,30.19,855500.0,25827545.4569,34.6,-12.7457,True,True,True,False,Major Banks
 SBET,4.36,7234600.0,31542856.9659,8.68,-49.7696,True,False,False,False,Computer Software: Prepackaged Software
-SBFG,26.94,45507.0,1225958.6043,29.99,-10.1701,True,False,False,False,Major Banks
+SBFG,26.94,45500.0,1225770.0243,29.99,-10.1701,True,False,False,False,Major Banks
 SBFM,2.54,18200.0,46227.9993,22.8,-88.8596,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 SBGI,16.03,724300.0,11610529.4973,13.81,16.0753,True,True,True,False,Broadcasting
 SBH,18.16,1266500.0,22999639.8067,16.7,8.7425,True,True,True,False,Other Specialty Stores
@@ -3604,12 +3604,12 @@ SBSI,32.03,174900.0,5602046.7865,32.83,-2.4368,True,False,False,False,Major Bank
 SBSW,8.76,4865400.0,42620905.1136,12.79,-31.509,True,True,True,False,Precious Metals
 SBUX,109.37,6215800.0,679822063.0722,104.47,4.6903,True,True,True,False,Restaurants
 SBXE,10.15,0.0,0.0,10.1,0.495,True,False,False,False,Unclassified
-SCAT,9.97,858.0,8554.2602,,,True,False,False,False,Blank Checks
+SCAT,9.97,900.0,8973.0002,,,True,False,False,False,Blank Checks
 SCCO,152.71,1229800.0,187802766.2567,196.7921,-22.4003,True,True,True,False,Metal Mining
 SCHL,38.8,241800.0,9381839.8155,35.66,8.8054,True,False,False,False,Books
 SCHW,89.89,10692100.0,961112862.4741,109.29,-17.7509,True,True,True,False,Investment Bankers/Brokers/Service
 SCI,75.07,1860100.0,139637706.4323,82.21,-8.6851,True,True,True,False,Other Consumer Services
-SCII,10.26,1208.0,12394.0803,10.14,1.1834,True,False,False,False,Unclassified
+SCII,10.26,1200.0,12312.0003,10.14,1.1834,True,False,False,False,Unclassified
 SCL,67.72,143500.0,9717820.1752,63.42,6.7802,True,False,False,False,Package Goods/Cosmetics
 SCM,6.04,203200.0,1227327.9922,8.78,-31.2073,True,False,False,False,Finance/Investors Services
 SCOR,3.5,42300.0,148050.0,5.17,-32.3017,True,False,False,False,Business Services
@@ -3643,7 +3643,7 @@ SERV,2.45,2326100.0,5698945.1109,4.945,-50.455,True,False,False,False,Industrial
 SEVN,6.39,86400.0,552095.9885,7.54,-15.252,True,False,False,False,Real Estate Investment Trusts
 SEZL,150.87,395400.0,59653996.0693,120.58,25.1202,True,True,True,True,Finance: Consumer Services
 SF,67.25,858000.0,57700500.0,81.49,-17.4745,True,True,True,False,Investment Bankers/Brokers/Service
-SFBC,44.9,927.0,41622.3014,47.75,-5.9686,True,False,False,False,Savings Institutions
+SFBC,44.9,1000.0,44900.0015,47.75,-5.9686,True,False,False,False,Savings Institutions
 SFBS,37.45,694600.0,26012770.5299,43.13,-13.1695,True,True,True,False,Major Banks
 SFD,19.3,1510000.0,29142998.848,21.97,-12.1529,True,True,True,False,Meat/Poultry/Fish
 SFIX,2.27,4762300.0,10810420.9092,3.05,-25.5738,True,False,False,False,Catalog/Specialty Distribution
@@ -3784,8 +3784,8 @@ SONY,26.27,4700600.0,123484764.1518,24.56,6.9625,True,True,True,False,Consumer E
 SOPH,6.45,538600.0,3473969.8973,8.09,-20.2719,True,True,False,False,EDP Services
 SOR,46.39,3800.0,176281.9977,46.47,-0.1722,True,False,False,False,Investment Managers
 SORA,2.26,200.0,452.0,2.35,-3.8298,True,False,False,False,Other Specialty Stores
-SORN,10.08,10510.0,105940.7992,9.96,1.2048,True,False,False,False,Blank Checks
-SOS,3.231,2800.0,9046.7999,15.76,-79.4987,True,False,False,False,Investment Bankers/Brokers/Service
+SORN,10.08,10500.0,105839.9992,9.96,1.2048,True,False,False,False,Blank Checks
+SOS,3.2306,2813.0,9087.6781,15.757,-79.4974,False,False,False,False,Investment Bankers/Brokers/Service
 SOTK,4.69,60800.0,285152.0035,5.02,-6.5737,True,False,False,False,Industrial Machinery/Components
 SOUL,10.59,0.0,0.0,10.46,1.2428,True,False,False,False,Publishing
 SOUN,2.98,17220700.0,51317686.3285,6.74,-55.7863,True,False,False,False,Computer Software: Prepackaged Software
@@ -3828,7 +3828,7 @@ SRRK,54.55,1755400.0,95757068.6607,55.33,-1.4097,True,True,True,False,Biotechnol
 SRTA,4.84,914500.0,4426180.1395,5.32,-9.0226,True,False,False,False,Medical/Nursing Services
 SRTS,2.08,131200.0,272895.99,3.19,-34.7962,True,False,False,False,Medical/Dental Instruments
 SRZN,33.82,244800.0,8279135.9253,22.76,48.594,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
-SSAC,10.22,2329.0,23802.3806,10.1,1.1881,True,False,False,False,Blank Checks
+SSAC,10.22,2300.0,23506.0006,10.1,1.1881,True,False,False,False,Blank Checks
 SSB,95.83,722200.0,69208427.3224,107.98,-11.2521,True,True,True,False,Major Banks
 SSBI,11.65,200.0,2329.9999,12.66,-7.9779,True,False,False,False,Major Banks
 SSD,198.54,268400.0,53288134.198,180.97,9.7088,True,False,False,False,Industrial Machinery/Components
@@ -3881,7 +3881,7 @@ SUJA,6.0,130400.0,782400.0,10.51,-42.9115,True,False,False,False,Beverages (Prod
 SUMA,10.01,0.0,0.0,9.93,0.8056,True,False,False,False,Unclassified
 SUNB,82.15,3295200.0,270700685.0281,68.59,19.7697,True,True,True,False,Diversified Commercial Services
 SUNS,6.65,43900.0,291935.0042,7.48,-11.0963,True,False,False,False,Real Estate Investment Trusts
-SUPA,3.13,85628.0,268015.6498,3.92,-20.1531,True,False,False,False,EDP Services
+SUPA,3.13,85600.0,267928.0098,3.92,-20.1531,True,False,False,False,EDP Services
 SUPN,31.33,2130700.0,66754830.8374,34.94,-10.332,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 SUPV,4.98,1259300.0,6271314.024,8.79,-43.3447,True,False,False,False,Commercial Banks
 SUPX,3.8,272600.0,1035879.987,8.12,-53.202,True,False,False,False,Unclassified
@@ -3890,7 +3890,7 @@ SVAQ,10.34,2692100.0,27836314.4108,10.06,2.7833,True,True,True,False,Blank Check
 SVC,5.16,1710200.0,8824631.739,7.61,-32.1945,True,True,True,False,Real Estate Investment Trusts
 SVCC,10.61,2400.0,25463.9992,10.67,-0.5623,True,False,False,False,Unclassified
 SVCO,7.02,166200.0,1166723.9968,6.54,7.3394,True,False,False,False,Computer Software: Prepackaged Software
-SVIV,10.1,32227.0,325492.7123,10.18,-0.7859,True,False,False,False,Blank Checks
+SVIV,10.1,32300.0,326230.0123,10.18,-0.7859,True,False,False,False,Blank Checks
 SVM,7.65,1727100.0,13212315.1647,12.48,-38.7019,True,True,True,False,Precious Metals
 SVRA,4.47,3208300.0,14341100.3269,5.37,-16.7598,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 SVRN,18.41,24000.0,441839.9963,9.07,102.9769,True,False,False,False,Marine Transportation
@@ -3940,7 +3940,7 @@ TBCH,15.73,289700.0,4556980.8674,12.48,26.0417,True,False,False,False,Telecommun
 TBCV,9.81,0.0,0.0,,,True,False,False,False,Blank Checks
 TBI,11.63,366600.0,4263558.042,9.85,18.0711,True,True,False,False,Professional Services
 TBLA,1.98,2153300.0,4263534.0411,3.86,-48.7047,True,False,False,False,Computer Software: Programming Data Processing
-TBLD,20.21,52374.0,1058478.4921,22.07,-8.4277,True,False,False,False,Investment Managers
+TBLD,20.21,52400.0,1059003.952,22.07,-8.4277,True,False,False,False,Investment Managers
 TBN,24.5,106300.0,2604350.0,39.43,-37.8646,True,False,False,False,Oil & Gas Production
 TCBK,47.3,228300.0,10798589.8258,54.4,-13.0515,True,False,False,False,Major Banks
 TCBS,18.48,53400.0,986831.9756,17.5,5.6,True,False,False,False,Banks
@@ -3952,7 +3952,7 @@ TCOM,39.76,2273800.0,90406284.1835,41.03,-3.0953,True,True,True,False,Business S
 TCPC,4.1,601200.0,2464919.9427,4.07,0.7371,True,False,False,False,Finance/Investors Services
 TCRT,2.54,353500.0,897889.9865,1.63,55.8282,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 TCX,15.63,103100.0,1611453.0118,10.73,45.6664,True,False,False,False,EDP Services
-TCXB,10.18,10401.0,105882.1832,,,True,False,False,False,Unclassified
+TCXB,10.18,10400.0,105872.0032,,,True,False,False,False,Unclassified
 TD,112.61,1110400.0,125042144.6777,121.63,-7.4159,True,True,True,False,Commercial Banks
 TDAC,10.92,3300.0,36036.0003,10.845,0.6916,True,False,False,False,Unclassified
 TDAY,6.47,1902300.0,12307880.6009,6.33,2.2117,True,True,True,False,Newspapers/Magazines
@@ -3962,7 +3962,7 @@ TDIC,1.97,142700.0,281119.0041,2.19,-10.0457,True,False,False,False,Other Consum
 TDOC,7.84,3659700.0,28692048.5584,6.28,24.8408,True,True,True,True,Medical/Nursing Services
 TDS,34.47,668900.0,23056983.8165,37.83,-8.8818,True,True,True,False,Telecommunications Equipment
 TDW,76.77,499400.0,38338936.3235,94.26,-18.5551,True,True,True,False,Marine Transportation
-TDWD,10.2,5318.0,54243.599,10.1,0.9901,True,False,False,False,Blank Checks
+TDWD,10.2,5300.0,54059.999,10.1,0.9901,True,False,False,False,Blank Checks
 TDY,673.8,306700.0,206654456.2561,610.65,10.3414,True,True,True,False,Industrial Machinery/Components
 TEAM,136.45,3030900.0,413566295.7504,189.58,-28.0251,True,True,True,False,Computer Software: Prepackaged Software
 TECK,56.74,2098600.0,119074567.5224,69.1,-17.8871,True,True,True,False,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
@@ -4126,8 +4126,8 @@ TUSK,3.29,150300.0,494486.9943,3.12,5.4487,True,False,False,False,Oilfield Servi
 TV,1.96,997700.0,1955492.0381,2.63,-25.4753,True,False,False,False,Broadcasting
 TVA,10.7,68500.0,732949.9869,10.54,1.518,True,False,False,False,Unclassified
 TVAI,10.55,1800.0,18990.0003,10.385,1.5888,True,False,False,False,Unclassified
-TVC,23.7,115469.0,2736615.3881,23.87,-0.7122,True,False,False,False,Electric Utilities: Central
-TVE,23.03,8752.0,201558.566,23.39,-1.5391,True,False,False,False,Electric Utilities: Central
+TVC,23.7,115500.0,2737350.0881,23.87,-0.7122,True,False,False,False,Electric Utilities: Central
+TVE,23.03,8800.0,202664.006,23.39,-1.5391,True,False,False,False,Electric Utilities: Central
 TVGN,9.0,24200.0,217800.0,7.34,22.6158,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 TVIV,10.0,0.0,0.0,9.92,0.8065,True,False,False,False,Unclassified
 TVTX,56.92,965400.0,54950566.2323,65.28,-12.8064,True,True,True,False,Biotechnology: Pharmaceutical Preparations
@@ -4137,17 +4137,17 @@ TWG,1.7,3688700.0,6270790.1759,44.3,-96.1625,True,False,False,False,Packaged Foo
 TWI,4.8,396600.0,1903680.0756,8.33,-42.3769,True,False,False,False,Steel/Iron Ore
 TWIN,24.27,56100.0,1361547.0257,23.85,1.761,True,False,False,False,Industrial Machinery/Components
 TWLO,188.73,1191200.0,224815170.9106,232.98,-18.993,True,True,True,False,Computer Software: Prepackaged Software
-TWLV,10.145,700012.0,7101622.0604,10.07,0.7448,True,True,True,False,Blank Checks
+TWLV,10.145,700000.0,7101500.3204,10.07,0.7448,True,True,True,False,Blank Checks
 TWST,110.08,1440500.0,158570242.6376,124.72,-11.7383,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
 TX,52.93,344900.0,18255557.1053,58.0,-8.7414,True,True,True,False,Steel/Iron Ore
 TXG,60.79,1744500.0,106048156.5971,62.65,-2.9689,True,True,True,False,Biotechnology: Laboratory Analytical Instruments
 TXN,282.19,7013500.0,1979139582.1228,258.44,9.1898,True,True,True,False,Semiconductors
 TXNM,59.3,693000.0,41094899.4713,58.0,2.2414,True,True,True,False,Electric Utilities: Central
-TXR,50.11,31175.0,1562179.269,50.32,-0.4173,True,False,False,False,Unclassified
+TXR,50.11,32900.0,1648619.0201,50.32,-0.4173,True,False,False,False,Unclassified
 TXRH,194.55,927200.0,180386762.8296,189.56,2.6324,True,True,True,False,Restaurants
 TXT,83.29,1413800.0,117755403.2944,79.07,5.337,True,True,True,False,Aerospace
-TY,33.12,34777.0,1151814.2029,35.59,-6.9402,True,False,False,False,Finance Companies
-TYG,37.13,163406.0,6067264.9545,42.46,-12.553,True,False,False,False,Investment Managers
+TY,33.12,34800.0,1152575.9628,35.59,-6.9402,True,False,False,False,Finance Companies
+TYG,37.13,163400.0,6067042.1745,42.46,-12.553,True,False,False,False,Investment Managers
 TYL,426.19,547000.0,233125931.3354,364.03,17.0755,True,True,True,False,Computer Software: Prepackaged Software
 TYRA,26.91,1617200.0,43518851.7532,28.65,-6.0733,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 TZOO,5.67,119800.0,679266.0091,6.25,-9.28,True,False,False,False,Advertising
@@ -4157,7 +4157,7 @@ UAA,4.8,11310500.0,54290402.1573,5.25,-8.5714,True,False,False,False,Apparel
 UAC,10.04,0.0,0.0,9.97,0.7021,True,False,False,False,Blank Checks
 UAL,106.96,2706600.0,289497933.522,111.38,-3.9684,True,True,True,False,Air Freight/Delivery Services
 UAMY,2.39,5584600.0,13347194.5858,5.2,-54.0385,True,False,False,False,Metal Fabrications
-UBCP,13.725,4750.0,65193.7518,15.88,-13.5705,True,False,False,False,Major Banks
+UBCP,13.73,4900.0,67276.9978,15.88,-13.539,True,False,False,False,Major Banks
 UBER,64.56,16709200.0,1078745911.2061,75.76,-14.7835,True,True,True,False,Business Services
 UBS,44.39,1445500.0,64165744.1177,55.38,-19.8447,True,True,True,False,Major Banks
 UBSI,44.73,951100.0,42542702.5646,47.83,-6.4813,True,True,True,False,Major Banks
@@ -4230,7 +4230,7 @@ UUUU,5.88,11074200.0,65116297.2673,14.47,-59.3642,True,True,True,False,Mining & 
 UVE,47.13,145100.0,6838563.155,44.14,6.7739,True,False,False,False,Property-Casualty Insurers
 UVSP,37.61,176200.0,6626882.1075,42.35,-11.1924,True,False,False,False,Major Banks
 UVV,36.26,349400.0,12669243.4135,45.61,-20.4999,True,True,True,False,Farming/Seeds/Milling
-UYSC,11.09,2478.0,27481.0204,10.99,0.9099,True,False,False,False,Blank Checks
+UYSC,11.09,2500.0,27725.0004,10.99,0.9099,True,False,False,False,Blank Checks
 V,430.97,4900900.0,2112140878.9825,375.07,14.9039,True,True,True,False,Business Services
 VABK,48.61,10900.0,529849.0067,46.94,3.5577,True,False,False,False,Major Banks
 VAC,110.48,321500.0,35519321.0793,106.62,3.6203,True,True,True,False,Real Estate
@@ -4246,7 +4246,7 @@ VCIG,2.34,90600.0,212003.9922,32.76,-92.8571,True,False,False,False,Diversified 
 VCRE,11.61,2600.0,30185.9991,11.59,0.1726,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 VCTR,125.0,497200.0,62150000.0,113.73,9.9094,True,True,True,False,Investment Managers
 VCYT,30.16,1236900.0,37304903.8113,42.53,-29.0853,True,True,True,False,Medical Specialities
-VECA,10.1,841.0,8494.1003,10.02,0.7984,True,False,False,False,Blank Checks
+VECA,10.1,800.0,8080.0003,10.02,0.7984,True,False,False,False,Blank Checks
 VECO,39.59,570400.0,22582136.087,44.67,-11.3723,True,True,True,False,Industrial Machinery/Components
 VEEA,5.61,52200.0,292842.007,1.7,230.0,True,False,False,False,EDP Services
 VEEE,7.045,16100.0,113424.5012,9.9,-28.8384,True,False,False,False,Marine Transportation
@@ -4263,7 +4263,7 @@ VFF,2.44,583300.0,1423252.0334,2.92,-16.4384,True,False,False,False,Farming/Seed
 VFS,2.93,442000.0,1295060.0295,3.08,-4.8701,True,False,False,False,Auto Manufacturing
 VG,12.24,9408300.0,115157589.8466,14.42,-15.1179,True,True,True,False,Oil/Gas Transmission
 VGAS,2.65,772500.0,2047125.0737,1.34,97.7612,True,False,False,False,Major Chemicals
-VGM,8.8,200515.0,1764532.0382,10.1,-12.8713,True,False,False,False,Trusts Except Educational Religious and Charitable
+VGM,8.8,200500.0,1764400.0382,10.1,-12.8713,True,False,False,False,Trusts Except Educational Religious and Charitable
 VGNT,45.21,541200.0,24467651.5045,50.22,-9.9761,True,True,True,False,Auto Parts:O.E.M.
 VGZ,2.51,2907600.0,7298075.9723,2.24,12.0536,True,False,False,False,Precious Metals
 VHC,7.78,6400.0,49792.0013,11.65,-33.2189,True,False,False,False,Multi-Sector Companies
@@ -4290,7 +4290,7 @@ VLGEA,35.35,109700.0,3877894.8326,43.37,-18.492,True,False,False,False,Food Chai
 VLO,356.38,1756600.0,626017116.5771,370.72,-3.8681,True,True,True,False,Integrated oil Companies
 VLOS,10.72,0.0,0.0,10.72,0.0,True,False,False,False,Unclassified
 VLRS,7.96,469000.0,3733240.0179,6.85,16.2044,True,True,False,False,Air Freight/Delivery Services
-VLT,8.66,43944.0,380555.0333,9.83,-11.9023,True,False,False,False,Trusts Except Educational Religious and Charitable
+VLT,8.66,43900.0,380173.9933,9.83,-11.9023,True,False,False,False,Trusts Except Educational Religious and Charitable
 VLTO,120.33,1539400.0,185236004.8187,96.31,24.9403,True,True,True,True,Electrical Products
 VLY,13.21,7658800.0,101172748.2922,14.03,-5.8446,True,True,True,False,Major Banks
 VMAR,4.09,5600.0,22904.0009,8.685,-52.9073,True,False,False,False,Marine Transportation
@@ -4302,7 +4302,7 @@ VMRK,66.39,4952400.0,328789832.9773,65.35,1.5914,True,True,True,False,Real Estat
 VNCE,10.03,442500.0,4438274.8818,6.4,56.7187,True,True,False,False,Clothing/Shoe/Accessory Stores
 VNDA,4.36,1200700.0,5235052.1603,5.43,-19.7053,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 VNET,2.14,4577000.0,9794780.4801,6.37,-66.405,True,False,False,False,Computer Software: Programming Data Processing
-VNME,10.39,200116.0,2079205.3087,10.28,1.07,True,False,False,False,Blank Checks
+VNME,10.39,200100.0,2079039.0687,10.28,1.07,True,False,False,False,Blank Checks
 VNO,35.3,1249900.0,44121469.0464,36.59,-3.5256,True,True,True,False,Real Estate Investment Trusts
 VNOM,42.52,1000400.0,42537008.4579,44.39,-4.2127,True,True,True,False,Oil & Gas Production
 VNT,45.77,1935500.0,88587835.886,33.3,37.4475,True,True,True,True,Industrial Machinery/Components
@@ -4319,7 +4319,7 @@ VRDN,38.55,1557700.0,60049333.8116,22.92,68.1937,True,True,True,True,Biotechnolo
 VREX,18.3,1421200.0,26007958.9157,18.51,-1.1345,True,True,True,False,Industrial Machinery/Components
 VRM,4.72,50600.0,238831.9894,10.83,-56.4174,True,False,False,False,Retail-Auto Dealers and Gas Stations
 VRNS,49.78,7567700.0,376720096.7621,46.09,8.0061,True,True,True,False,Computer Software: Prepackaged Software
-VRSA,20.14,56599.0,1139903.8255,22.41,-10.1294,True,False,False,False,Commercial Banks
+VRSA,20.14,62800.0,1264791.9617,22.41,-10.1294,True,False,False,False,Commercial Banks
 VRSK,202.52,1482500.0,300235906.3339,185.79,9.0048,True,True,True,False,EDP Services
 VRSN,337.42,1192500.0,402373366.0126,292.08,15.5232,True,True,True,False,EDP Services
 VRT,191.54,5999700.0,1149182497.7188,280.53,-31.7221,True,True,True,False,Industrial Machinery/Components
@@ -4336,14 +4336,14 @@ VSTS,16.53,2057200.0,34005517.4126,13.26,24.6606,True,True,True,True,Consumer Sp
 VSXY,75.92,4253900.0,322956080.2109,75.56,0.4764,True,True,True,False,Clothing/Shoe/Accessory Stores
 VTEX,3.26,381500.0,1243689.9964,3.61,-9.6953,True,False,False,False,Computer Software: Prepackaged Software
 VTMX,35.46,160400.0,5687783.8531,34.7,2.1902,True,False,False,False,Real Estate
-VTN,9.62,86006.0,827377.7102,10.44,-7.8544,True,False,False,False,Finance Companies
+VTN,9.62,86000.0,827319.9902,10.44,-7.8544,True,False,False,False,Finance Companies
 VTOL,40.88,255000.0,10424400.2724,43.32,-5.6325,True,False,False,False,Transportation Services
 VTR,90.74,2362100.0,214336948.954,90.27,0.5207,True,True,True,False,Real Estate Investment Trusts
 VTRS,20.46,6935800.0,141906461.6501,16.88,21.2085,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 VTS,13.65,512200.0,6991529.8046,17.78,-23.2284,True,True,True,False,Oil & Gas Production
 VTSI,4.03,88400.0,356252.0185,3.09,30.4207,True,False,False,False,Miscellaneous manufacturing industries
 VTVT,24.71,18700.0,462076.9829,33.35,-25.907,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-VVR,2.81,1122128.0,3153179.6158,2.92,-3.7671,True,False,False,False,Trusts Except Educational Religious and Charitable
+VVR,2.81,1122100.0,3153100.9358,2.92,-3.7671,True,False,False,False,Trusts Except Educational Religious and Charitable
 VVV,39.09,2137100.0,83539239.3261,32.03,22.0418,True,True,True,True,Major Chemicals
 VVVV,17.43,252100.0,4394103.0769,,,True,False,False,False,Medical/Dental Instruments
 VVX,80.71,271700.0,21928906.7513,74.18,8.8029,True,False,False,False,Diversified Commercial Services
@@ -4355,7 +4355,7 @@ W,98.4,1644400.0,161808962.5092,99.43,-1.0359,True,True,True,False,Catalog/Speci
 WAB,298.66,780200.0,233014534.8572,282.86,5.5858,True,True,True,False,Railroads
 WABC,56.64,165900.0,9396575.8987,59.39,-4.6304,True,False,False,False,Major Banks
 WAFD,25.46,910700.0,23186421.1662,36.3,-29.8623,True,True,True,False,Major Banks
-WAFDP,14.1,35543.0,501156.3136,16.56,-14.8551,True,False,False,False,Major Banks
+WAFDP,14.1,35500.0,500550.0135,16.56,-14.8551,True,False,False,False,Major Banks
 WAL,66.1,1078900.0,71315288.3537,80.95,-18.3447,True,True,True,False,Major Banks
 WASH,35.73,160800.0,5745383.9264,40.26,-11.2519,True,False,False,False,Major Banks
 WAT,486.44,887000.0,431472282.1655,409.38,18.8236,True,True,True,False,Biotechnology: Laboratory Analytical Instruments
@@ -4377,7 +4377,7 @@ WDS,22.07,400400.0,8836827.8778,22.77,-3.0742,True,True,True,False,Oil & Gas Pro
 WEC,119.32,2084800.0,248758335.3638,105.94,12.6298,True,True,True,False,Power Generation
 WELL,254.11,2209400.0,561430635.3485,236.17,7.5962,True,True,True,False,Real Estate Investment Trusts
 WEN,9.71,7140300.0,69332313.2724,8.03,20.9215,True,True,True,True,Restaurants
-WENC,10.07,9619.0,96863.3271,10.0,0.7,True,False,False,False,Blank Checks
+WENC,10.07,9600.0,96671.9971,10.0,0.7,True,False,False,False,Blank Checks
 WENN,10.51,0.0,0.0,10.386,1.1939,True,False,False,False,Unclassified
 WERN,26.91,473800.0,12749957.9277,40.04,-32.7922,True,True,True,False,Trucking Freight/Courier Services
 WEST,8.68,389200.0,3378256.1188,7.75,12.0,True,True,False,False,Beverages (Production/Distribution)
@@ -4404,7 +4404,7 @@ WIX,63.61,720500.0,45831005.4398,76.21,-16.5333,True,True,True,False,Computer So
 WK,69.19,726900.0,50294212.7747,76.55,-9.6146,True,True,True,False,Computer Software: Prepackaged Software
 WKC,37.32,779000.0,29072279.7623,35.4,5.4237,True,True,True,False,Oil Refining/Marketing
 WKHS,3.32,101000.0,335319.9933,3.09,7.4434,True,False,False,False,Auto Manufacturing
-WLCO,9.855,800186.0,7885832.6637,9.81,0.4587,True,True,True,False,Blank Checks
+WLCO,9.86,800200.0,7889971.7253,9.81,0.5097,True,True,True,False,Blank Checks
 WLDN,73.94,102500.0,7578850.2502,85.78,-13.8027,True,False,False,False,Military/Government/Technical
 WLFC,40.66,127200.0,5171951.9806,56.22,-27.677,True,False,False,False,Industrial Specialties
 WLII,10.13,1200.0,12156.0001,10.26,-1.2671,True,False,False,False,Blank Checks
@@ -4468,19 +4468,19 @@ WYHG,2.905,5000.0,14524.9999,4.06,-28.4483,True,False,False,False,Specialty Food
 WYNN,82.85,1905400.0,157862387.0926,91.54,-9.4931,True,True,True,False,Hotels/Resorts
 WYY,8.32,184200.0,1532543.9438,10.92,-23.8095,True,False,False,False,EDP Services
 XBIT,2.25,46200.0,103950.0,2.2,2.2727,True,False,False,False,Biotechnology: Pharmaceutical Preparations
-XCBE,10.09,2517.0,25396.5304,10.0,0.9,True,False,False,False,Unclassified
+XCBE,10.09,2500.0,25225.0004,10.0,0.9,True,False,False,False,Unclassified
 XCH,7.08,12600.0,89207.999,3.12,126.9231,True,False,False,False,Industrial Machinery/Components
 XE,8.53,6558900.0,55947415.2486,17.71,-51.8351,True,True,True,False,Metal Fabrications
 XEL,81.76,9767300.0,798574468.8652,75.72,7.9768,True,True,True,False,Power Generation
 XENE,41.49,1369800.0,56833004.2992,59.75,-30.5607,True,True,True,False,Biotechnology: Pharmaceutical Preparations
 XERS,18.94,2031500.0,38476611.0849,8.53,122.0399,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 XFLH,10.19,0.0,0.0,9.96,2.3092,True,False,False,False,Blank Checks
-XFLT,15.99,36372.0,581588.2717,19.45,-17.7892,True,False,False,False,Investment Managers
+XFLT,15.99,36400.0,582035.9917,19.45,-17.7892,True,False,False,False,Investment Managers
 XFOR,3.08,344000.0,1059519.9738,4.04,-23.7624,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 XGN,4.56,356700.0,1626551.9796,7.58,-39.8417,True,False,False,False,Medical Specialities
 XHG,3.33,10500.0,34964.9992,3.31,0.6042,True,False,False,False,Specialty Insurers
 XHR,22.44,841900.0,18892236.4496,17.97,24.8748,True,True,True,True,Hotels/Resorts
-XIII,10.23,3464.0,35436.7184,,,True,False,False,False,Unclassified
+XIII,10.23,3500.0,35804.9984,,,True,False,False,False,Unclassified
 XLO,7.7,8900.0,68529.9983,9.0,-14.4444,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 XMAX,6.26,559500.0,3502470.1281,8.63,-27.4623,True,True,False,False,Computer Software: Programming Data Processing
 XMTR,114.7,385200.0,44182438.8245,92.53,23.9598,True,True,True,True,Business Services
@@ -4499,7 +4499,7 @@ XPRO,12.43,839900.0,10439957.2563,17.96,-30.7906,True,True,True,False,Oilfield S
 XRAY,8.1,5349100.0,43327712.0405,11.38,-28.8225,True,True,True,False,Medical/Dental Instruments
 XRN,32.41,330900.0,10724468.9495,36.96,-12.3106,True,True,True,False,Real Estate Investment Trusts
 XRPN,7.57,295800.0,2239206.0508,10.55,-28.2464,True,False,False,False,Investment Bankers/Brokers/Service
-XSLL,10.07,64121.0,645698.4504,9.99,0.8008,True,False,False,False,Blank Checks
+XSLL,10.07,64100.0,645486.9804,9.99,0.8008,True,False,False,False,Blank Checks
 XTER,9.82,500.0,4909.9998,9.81,0.1019,True,False,False,False,Blank Checks
 XXI,3.42,2408200.0,8236044.1837,6.1,-43.9344,True,False,False,False,Finance: Consumer Services
 XYF,5.14,61500.0,316109.9918,5.53,-7.0524,True,False,False,False,Finance: Consumer Services
@@ -4517,7 +4517,7 @@ YETI,37.02,1248900.0,46234278.5717,40.82,-9.3092,True,True,True,False,Recreation
 YEXT,7.71,536300.0,4134873.0205,6.51,18.4332,True,True,False,False,EDP Services
 YHGJ,3.5,4900.0,17150.0,2.88,21.5278,True,False,False,False,Specialty Chemicals
 YI,2.8,1700.0,4759.9999,3.47,-19.3084,True,False,False,False,Retail-Drug Stores and Proprietary Stores
-YICC,9.89,21038.0,208065.8272,9.95,-0.603,True,False,False,False,Blank Checks
+YICC,9.89,21000.0,207690.0072,9.95,-0.603,True,False,False,False,Blank Checks
 YMM,9.09,8120300.0,73813528.2391,8.65,5.0867,True,True,True,False,Computer Software: Prepackaged Software
 YORW,31.85,90800.0,2891980.0346,34.05,-6.4611,True,False,False,False,Water Supply
 YOU,56.48,1627000.0,91892959.2552,44.33,27.4081,True,True,True,True,Computer Software: Prepackaged Software
