@@ -409,31 +409,87 @@ def sec2(ctx):
             f'{R.ddmm(ctx.get("asof", ""))} 收市；Cboe 未出就留空，唔會用上一日。高 = 多人買 put（驚），低 = 自滿。</p>')
 
 
+def _g_pct(x, nd=2):
+    return "" if x is None else f"{x*100:+.{nd}f}%"
+
+
+def _g_cls(x):
+    return "" if x is None or abs(x) < 5e-5 else ("text-green" if x > 0 else "text-red")
+
+
+def _g_rsi(f):
+    if f is None:
+        return '<span class="na-val"></span>'
+    if f >= 70:
+        fill, txt = "rsi-fill rsi-ob", "text-red"
+    elif f <= 30:
+        fill, txt = "rsi-fill rsi-os", "text-green"
+    else:
+        fill, txt = "rsi-fill rsi-neu", ""
+    return (f'<div class="rsi-wrap"><span class="{txt}">{f:.1f}</span><div class="rsi-track">'
+            f'<div class="{fill}" style="width:{max(0, min(100, f)):.0f}%"></div></div></div>')
+
+
+def _g_pill(x):
+    return f'<span class="chg-pill {"text-green-bg" if x >= 0 else "text-red-bg"}">{_g_pct(x)}</span>'
+
+
 def sec3(ctx):
+    """Same layout and colour rules as Grok's Section 3 (08/12/26)."""
     ix = ctx.get("indices")
     if not ix:
         return '<div class="mm-box">指數數據今次攞唔到。</div>'
-    names = {"SPY": "S&amp;P 500", "QQQ": "Nasdaq 100", "DIA": "Dow Jones", "IWM": "Russell 2000"}
-    tr = []
+    names = {"SPY": "S&amp;P 500 ETF", "QQQ": "Nasdaq 100 ETF", "DIA": "Dow Jones ETF", "IWM": "Russell 2000 ETF"}
+    rows = []
     for s, nm in names.items():
         r = ix.get(s)
         if not r:
-            tr.append(f'<tr><td style="text-align:left"><b>{s}</b> {nm}</td><td colspan="7">—</td></tr>')
+            rows.append(f'<tr><td><div class="sym-cell"><span class="sym">{s}</span><span class="sym-name">{nm}</span></div></td>'
+                        '<td colspan="7">—</td></tr>')
             continue
-        ad = r.get("ad")
-        ad_s = (f'{ad["up"] / ad["down"]:.2f}（{ad["up"]}↑/{ad["down"]}↓）' if ad and ad["down"] else "—")
-        tr.append(f'<tr><td style="text-align:left"><b>{s}</b> {nm}</td><td>{r["close"]:,.2f}</td><td class="{tcls(r["chg"])}">{_pct(r["chg"])}</td>'
-                  f'<td>{R.f(r["rsi"],1)}</td><td class="{tcls(r["vs20"])}">{_pct(r["vs20"])}</td><td class="{tcls(r["vs50"])}">{_pct(r["vs50"])}</td>'
-                  f'<td class="{tcls(r["vs200"])}">{_pct(r["vs200"])}</td><td>{ad_s}</td></tr>')
+        a = r.get("ad") or {}
+        up, dn = a.get("up"), a.get("down")
+        if up is not None and dn:
+            q = up / dn
+            adc = "text-green" if q >= 1.0 else ("text-red" if q < 0.8 else "text-amber")
+            ad = (f'<span class="{adc}">{q:.3f}</span>'
+                  f'<span style="font-size:10px;color:var(--text-muted)"> ({up}↑/{dn}↓)</span>')
+        else:
+            ad = ""
+        rows.append(f'<tr><td><div class="sym-cell"><span class="sym">{s}</span><span class="sym-name">{nm}</span></div></td>'
+                    f'<td>{r["close"]:.2f}</td><td class="hide-on-mobile">{_g_pill(r["chg"])}</td>'
+                    f'<td class="hide-on-mobile">{_g_rsi(r["rsi"])}</td>'
+                    f'<td class="hide-on-mobile {_g_cls(r["vs20"])}">{_g_pct(r["vs20"])}</td>'
+                    f'<td class="hide-on-mobile {_g_cls(r["vs50"])}">{_g_pct(r["vs50"])}</td>'
+                    f'<td class="hide-on-mobile {_g_cls(r["vs200"])}">{_g_pct(r["vs200"])}</td><td>{ad}</td></tr>')
     p = ix.get("participation") or {}
     c = p.get("chg") or {}
-    part = (f'<div class="mm-box">參與度（1 日）：SPY {_pct(c.get("SPY"))} · RSP 等權重 {_pct(c.get("RSP"))} · IWM {_pct(c.get("IWM"))} · '
-            f'RSP − SPY {R.f((p.get("rsp_minus_spy") or 0)*100,2,True)} pp · IWM − SPY {R.f((p.get("iwm_minus_spy") or 0)*100,2,True)} pp</div>')
-    return (part + '<div class="mm-wrap"><table class="mm-t"><tr><th style="text-align:left">指數 ETF</th><th>價</th><th>1 日</th><th>RSI 14</th>'
-            '<th>vs 20MA</th><th>vs 50MA</th><th>vs 200MA</th><th>A/D</th></tr>' + "".join(tr) + '</table></div>'
-            '<p class="mm-note">價錢用 Yahoo 除息調整收市價；RSI 用 Wilder 14 日；MA 係簡單平均線。A/D = 當日升 ÷ 跌嘅成份股數：'
-            'S&amp;P 500、Nasdaq-100、Dow 30 用本站價錢計；Russell 2000 用 Finviz 執行時嘅數。</p>')
 
+    def pa(label, x, spread=False):
+        if x is None:
+            v = '<span class="na-val"></span>'
+        else:
+            num = (f"{x*100:+.2f} pp" if spread else _g_pct(x)).replace("-", "&minus;")
+            v = f'<strong class="{_g_cls(x)}">{num}</strong>'
+        return f'<span style="white-space:nowrap;"><span style="color:var(--text-muted);">{label}</span> {v}</span>'
+
+    asof = ctx.get("asof", "")
+    part = ('<div style="background:var(--bg-card2);border:1px solid var(--border);border-radius:8px;padding:8px 14px;margin-bottom:10px;font-size:12px;">'
+            '<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;">'
+            '<span style="font-size:11px;font-weight:700;color:#ccc;">Participation (1D)</span>'
+            + pa("SPY", c.get("SPY")) + pa("RSP (equal weight)", c.get("RSP")) + pa("IWM", c.get("IWM"))
+            + pa("RSP &minus; SPY", p.get("rsp_minus_spy"), True) + pa("IWM &minus; SPY", p.get("iwm_minus_spy"), True)
+            + '</div><div style="font-size:10px;color:var(--text-muted);margin-top:2px;">'
+            f'Yahoo 日線，{R.ddmm(asof)} 收市；RSP = S&amp;P 500 等權重 ETF。1 日變幅用除息調整收市價，同下面 1D Chg% 一樣。'
+            '差距單位係百分點（pp）；負數 = 等權重或者小型股 ETF 跑輸 SPY。</div></div>')
+    table = ('<div class="table-wrap"><table class="data-table"><thead><tr><th>Symbol</th><th>Price</th>'
+             '<th class="hide-on-mobile">1D Chg%</th><th class="hide-on-mobile">RSI 14</th><th class="hide-on-mobile">vs 20MA</th>'
+             '<th class="hide-on-mobile">vs 50MA</th><th class="hide-on-mobile">vs 200MA</th><th>A/D Ratio</th></tr></thead><tbody>'
+             + "".join(rows) + '</tbody></table></div>')
+    note = ('<p class="src-note" style="margin-top:8px;">價錢用 Yahoo 除息調整收市價；RSI 用 Wilder 14 日；MA 係簡單平均線。'
+            'A/D = 當日升 ÷ 跌嘅成份股數（≥ 1.0 綠、0.8–1.0 琥珀、&lt; 0.8 紅，同 Grok 一樣）：S&amp;P 500、Nasdaq-100、Dow 30 用本站價錢計；'
+            'Russell 2000 用 Finviz 執行時嘅數。RSI ≥ 70 紅、≤ 30 綠。</p>')
+    return part + table + note
 
 def sec4b(ctx):
     sb = ctx.get("stockbee")
