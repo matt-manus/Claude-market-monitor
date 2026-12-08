@@ -47,6 +47,8 @@ V3_CSS = """
 .mm-t td.tp{background:rgba(76,175,80,.16)}
 .mm-t td.tn{background:rgba(244,67,54,.16)}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chart-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:640px){.chart-grid2{grid-template-columns:1fr}}
 @media (max-width:640px){
  .table-wrap .data-table{font-size:11px;width:100%}
  .table-wrap .data-table th,.table-wrap .data-table td{padding:6px 3px;font-size:10.5px;letter-spacing:0}
@@ -70,7 +72,7 @@ def tcls(x):
 
 
 # ---------------------------------------------------------------- charts
-def line_chart(series, w=340, hgt=150, ymin=0, ymax=100, colors=(), labels=(), title=""):
+def line_chart(series, w=360, hgt=190, ymin=0, ymax=100, colors=(), labels=(), title=""):
     """series: list of pd.Series sharing an index."""
     pl, pr, pt, pb = 30, 38, 18, 20
     iw, ih = w - pl - pr, hgt - pt - pb
@@ -117,7 +119,7 @@ def sec4a():
                    labels=("> 20 日", "> 50 日", "> 200 日"), title=f"{nm}（{cnt.get(nm, '?')} 隻）")
         for nm in names)
     missing = [x for x in ["S&P 500", "Nasdaq-100", "Dow 30"] if x not in names]
-    return (f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px">{charts}</div>'
+    return (f'<div class="chart-grid2">{charts}</div>'
             f'<p class="mm-note">% 成份股收市高過 20／50／200 日簡單平均線，最近 130 個交易日。成份股名單：S&amp;P 500 用 Wikipedia，Nasdaq-100 用 NASDAQ 官網 API，'
             f'Dow 30 用 SSGA DIA 持倉；Russell 2000 唔包（冇攞到成份股名單）。全段歷史都用今日嘅名單，所以舊啲嘅數係近似值。價錢 = Yahoo Finance。'
             + (f' 今次攞唔到：{"、".join(missing)}。' if missing else "") + '</p>')
@@ -354,9 +356,8 @@ def multi_chart(dates, series, title, unit="%", nd=1, sign=False, zero=False, W=
 
 def trend20(h, latest, n=20):
     t = h.iloc[-n:]
-    c1 = multi_chart(list(t.index), [("> 20 日 EMA", t.pct20.tolist(), C20), ("> 50 日 SMA", t.pct50.tolist(), C50),
-                                     ("動力股", t.mom_pct.tolist(), C200)],
-                     "% 高過均線同動力股比例（全市場）")
+    c1 = multi_chart(list(t.index), [("> 20 日 EMA", t.pct20.tolist(), C20), ("> 50 日 SMA", t.pct50.tolist(), C50)],
+                     "% 高過均線（全市場）")
     rel = ((latest.get("themes") or {}).get("rel_closes")) or {}
     if all(k in rel for k in ("SPY", "RSP", "IWM")):
         df = pd.DataFrame({k: pd.Series({pd.Timestamp(d): v for d, v in rel[k]}) for k in ("SPY", "RSP", "IWM")}).dropna()
@@ -371,8 +372,8 @@ def trend20(h, latest, n=20):
                  '單位係百分點；高過 0 = 跑贏 SPY，即係參與度闊過大型股。')
     else:
         c3, note3 = '<div class="mm-box">RSP／IWM 數據等下一次 run。</div>', ""
-    return (f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px">{c1}{c3}</div>'
-            f'<p class="mm-note">最近 {n} 個交易日。左圖：全市場（同 4C 一樣嘅宇宙同定義）% 高過 20 日 EMA、50 日 SMA，同動力股比例。'
+    return (f'<div class="chart-grid2">{c1}{c3}</div>'
+            f'<p class="mm-note">最近 {n} 個交易日。左圖：全市場（同 4C 一樣嘅宇宙同定義）% 高過 20 日 EMA 同 50 日 SMA。'
             f'{note3}游標放喺圖上（手機用手指撳住）會顯示嗰日每條線嘅數值。</p>')
 
 
