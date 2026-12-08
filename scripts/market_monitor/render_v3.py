@@ -204,9 +204,9 @@ HOVER_JS = """
 </script>
 <script>
 (function(){
-  function fmt(p){return p.d+' · '+p.v.toFixed(1)+'% · 10 年第 '+Math.round(p.p)+' 百分位';}
+  function fmt(p,ref){return p.d+' · '+p.v.toFixed(1)+'% · '+ref+'第 '+Math.round(p.p)+' 百分位';}
   document.querySelectorAll('svg[data-pts]').forEach(function(svg){
-    var pts=JSON.parse(svg.getAttribute('data-pts'));
+    var pts=JSON.parse(svg.getAttribute('data-pts')); var ref=svg.getAttribute('data-ref')||'10 年';
     var ns='http://www.w3.org/2000/svg';
     var vb=svg.viewBox.baseVal;
     var line=document.createElementNS(ns,'line');line.setAttribute('stroke','#666');line.setAttribute('y1',0);line.setAttribute('y2',vb.height);line.style.display='none';
@@ -221,7 +221,7 @@ HOVER_JS = """
       for(var i=1;i<pts.length;i++){if(Math.abs(pts[i].x-x)<Math.abs(best.x-x))best=pts[i];}
       line.setAttribute('x1',best.x);line.setAttribute('x2',best.x);line.style.display='';
       dot.setAttribute('cx',best.x);dot.setAttribute('cy',best.y);dot.style.display='';
-      tip.textContent=fmt(best);tip.style.display='';
+      tip.textContent=fmt(best,ref);tip.style.display='';
       var px=best.x/vb.width*r.width, py=best.y/vb.height*r.height;
       tip.style.left=Math.min(Math.max(px-60,0),r.width-170)+'px';tip.style.top=Math.max(py-30,0)+'px';
     }
@@ -234,7 +234,7 @@ HOVER_JS = """
 """
 
 
-def mom_chart(series, ref, title, note, W=700, H=210, color="#ce93d8"):
+def mom_chart(series, ref, title, note, W=700, H=210, color="#ce93d8", ref_label="10 年"):
     """series: dated mom_pct values to plot; ref: 10y weekly series for percentiles."""
     import json as _json
     series = series.dropna()
@@ -281,11 +281,11 @@ def mom_chart(series, ref, title, note, W=700, H=210, color="#ce93d8"):
     poly = " ".join(f"{p['x']},{p['y']}" for p in pts)
     lv, lp = pts[-1]["v"], pts[-1]["p"]
     svg = (f"<svg viewBox=\"0 0 {W} {H}\" xmlns=\"http://www.w3.org/2000/svg\" style=\"touch-action:pan-y;cursor:crosshair\" "
-           f"data-pts='{_json.dumps(pts, separators=(',', ':'))}'>{''.join(g)}"
+           f"data-ref='{ref_label}' data-pts='{_json.dumps(pts, separators=(',', ':'))}'>{''.join(g)}"
            f'<polyline points="{poly}" fill="none" stroke="{color}" stroke-width="1.4"/>'
            f'<circle cx="{pts[-1]["x"]}" cy="{pts[-1]["y"]}" r="3" fill="{color}"/></svg>')
     return (f'<div class="sub-title">{R.esc(title)}</div><div class="mom-chart" style="padding:8px">{svg}</div>'
-            f'<p class="mm-note">今日 {lv:.1f}%，係 10 年入面第 {lp:.0f} 百分位（即係 {lp:.0f}% 嘅星期等於或者低過今日）。'
+            f'<p class="mm-note">今日 {lv:.1f}%，係{ref_label}入面第 {lp:.0f} 百分位（即係 {lp:.0f}% 嘅{"交易日" if ref_label != "10 年" else "星期"}等於或者低過今日）。'
             f'將游標放喺線上（手機用手指撳住）就見到嗰日嘅數值、日期同百分位。{note}</p>')
 
 
@@ -303,8 +303,8 @@ def momentum_charts(h):
     else:
         w10 = w
     ref = w10
-    return (mom_chart(recent, ref, "動力股比例：最近 260 個交易日（每日）",
-                      "百分位線用 10 年每星期數據計。")
+    return (mom_chart(recent, recent, "動力股比例：最近 260 個交易日（每日）",
+                      "百分位線用呢 260 個交易日自己計（08/12 改）。", ref_label="最近 260 日")
             + mom_chart(w10, ref, "動力股比例：10 年（每星期最後一個交易日）",
                         "定義同每日數字一樣（$5、30 萬股、$500 萬、63 日 ≥ +20%）。用今日嘅股票名單倒計，冇計已經除牌嘅股票，"
                         "舊時嘅數會偏高少少：當大概走勢睇，唔好當準確歷史。"))
