@@ -378,14 +378,14 @@ def _st(r):
 def group_map_box(sec):
     if not sec or sec.get("unmapped") is None:
         return ""
-    rows = sorted(sec["rows"], key=lambda r: -r["base"])
+    rows = sorted(sec["rows"], key=lambda r: str(r["industry"]).lower())  # A→Z (08/12/26)
     tr = "".join(
         f'<tr><td style="text-align:left"><b>{esc(r["industry"])}</b></td><td>{r["base"]}</td>'
         f'<td style="text-align:left;font-size:11px">{"、".join(f"{esc(k)} ({v})" for k, v in (r.get("members") or []))}</td></tr>'
         for r in rows)
     um = sec.get("unmapped") or []
     return ('<div class="sub-title">組別對照表（初稿 v0，等你改）</div>'
-            '<p class="mm-note">每組 = 幾個 NASDAQ industry 併埋，括號係今日入 universe 嘅股票數。對照係按行業，唔係按股票，所以新上市股票會自動入組。'
+            '<p class="mm-note">每組 = 幾個 NASDAQ industry 併埋，括號係今日入 universe 嘅股票數；組別按英文字母排。對照係按行業，唔係按股票，所以新上市股票會自動入組。'
             + (f'<b>未有對照嘅新行業：{esc("、".join(um))}</b>' if um else "今日冇未對照嘅行業。") + '</p>'
             '<div class="mm-wrap"><table class="mm-t"><tr><th style="text-align:left">組別</th><th>股票</th><th style="text-align:left">包括嘅 NASDAQ industry</th></tr>'
             + tr + '</table></div>')
