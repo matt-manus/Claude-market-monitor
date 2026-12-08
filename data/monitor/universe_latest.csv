@@ -171,7 +171,7 @@ ALCO,37.51,23700.0,888986.9602,39.74,-5.6115,True,False,False,False,Farming/Seed
 ALEC,3.29,2536600.0,8345413.9032,2.47,33.1984,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 ALF,10.85,0.0,0.0,10.89,-0.3673,True,False,False,False,Unclassified
 ALG,148.96,222500.0,33143601.4938,172.53,-13.6614,True,False,False,False,Industrial Machinery/Components
-ALGM,29.12,1455700.0,42389985.2217,36.47,-20.1536,True,True,True,False,Semiconductors
+ALGM,,,,,,False,False,False,False,Semiconductors
 ALGN,156.18,974600.0,152213020.8618,153.49,1.7525,True,True,True,False,Industrial Specialties
 ALGT,87.74,561300.0,49248460.8009,76.06,15.3563,True,True,True,False,Air Freight/Delivery Services
 ALH,26.0,2496600.0,64911600.0,22.23,16.9591,True,True,True,False,Industrial Machinery/Components
@@ -4056,7 +4056,7 @@ TSAT,45.89,139600.0,6406243.9148,47.16,-2.693,True,False,False,False,Metal Fabri
 TSBK,43.74,31600.0,1382184.053,46.08,-5.0781,True,False,False,False,Banks
 TSCO,34.79,15684600.0,545667248.3597,35.29,-1.4168,True,True,True,False,RETAIL: Building Materials
 TSEM,123.58,3504200.0,433049042.4164,219.82,-43.7813,True,True,True,False,Semiconductors
-TSGB,3.91,130800.0,511428.0112,66.96,-94.1607,True,False,False,False,Unclassified
+TSGB,3.91,130800.0,511428.0112,,,True,False,False,False,Unclassified
 TSHA,4.2,3351400.0,14075879.3608,5.48,-23.3577,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
 TSLA,368.12,73427200.0,27030020505.4688,368.16,-0.0109,True,True,True,False,Auto Manufacturing
 TSLX,16.8,505900.0,8499119.614,18.04,-6.8736,True,True,True,False,Investment Managers
