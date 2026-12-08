@@ -247,15 +247,30 @@ def mom_chart(series, ref, title, note, W=700, H=210, color="#ce93d8"):
     g = [f'<line x1="{pl}" y1="{Y(v):.1f}" x2="{pl+iw}" y2="{Y(v):.1f}" stroke="#2a2a2a"/>'
          f'<text x="{pl-4}" y="{Y(v)+3:.1f}" text-anchor="end" font-size="9" fill="#888">{v}%</text>'
          for v in range(0, ymax + 1, 10)]
+    labs = []
     for q, lab, col in [(.05, "第 5", "#c62828"), (.10, "第 10", "#ef5350"), (.50, "中位數", "#9e9e9e"),
                         (.90, "第 90", "#66bb6a"), (.95, "第 95", "#2e7d32")]:
         v = ref.quantile(q)
-        g.append(f'<line x1="{pl}" y1="{Y(v):.1f}" x2="{pl+iw}" y2="{Y(v):.1f}" stroke="{col}" stroke-dasharray="4 3" stroke-width="1"/>'
-                 f'<text x="{pl+iw+3}" y="{Y(v)+3:.1f}" font-size="9" fill="{col}">{lab} {v:.1f}%</text>')
+        g.append(f'<line x1="{pl}" y1="{Y(v):.1f}" x2="{pl+iw}" y2="{Y(v):.1f}" stroke="{col}" stroke-dasharray="4 3" stroke-width="1"/>')
+        labs.append([Y(v), f"{lab} {v:.1f}%", col])
+    # keep percentile labels at least 11 units apart (top to bottom)
+    labs.sort(key=lambda e: e[0])
+    for i in range(1, len(labs)):
+        labs[i][0] = max(labs[i][0], labs[i - 1][0] + 11)
+    over = labs[-1][0] - (pt + ih + 4)
+    if over > 0:
+        for e in labs:
+            e[0] -= over
+    for y, txt, col in labs:
+        g.append(f'<text x="{pl+iw+3}" y="{y+3:.1f}" font-size="9" fill="{col}">{txt}</text>')
     idx = series.index
     if (idx[-1] - idx[0]).days > 800:
+        last_x = -999
         for yr in sorted({d.year for d in idx}):
             k = next(i for i, d in enumerate(idx) if d.year == yr)
+            if X(k) - last_x < 28:  # skip a year label that would overlap the previous one
+                continue
+            last_x = X(k)
             g.append(f'<text x="{X(k)+2:.1f}" y="{H-6}" font-size="9" fill="#888">{yr}</text>')
     else:
         for k in sorted({0, n // 4, n // 2, 3 * n // 4, n - 1}):
