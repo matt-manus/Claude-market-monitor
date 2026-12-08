@@ -86,14 +86,24 @@ def line_chart(series, w=360, hgt=190, ymin=0, ymax=100, colors=(), labels=(), t
                  f'<text x="{pl-4}" y="{Y(v)+3:.1f}" text-anchor="end" font-size="9" fill="#888">{v:g}</text>')
     for k in sorted({0, n // 2, n - 1}):
         g.append(f'<text x="{X(k):.1f}" y="{hgt-5}" text-anchor="middle" font-size="9" fill="#888">{R.ddmm(idx[k])}</text>')
-    lines = []
+    lines, ends = [], []
     for s, col in zip(series, colors):
         pts = [(X(k), Y(v)) for k, v in enumerate(s.tolist()) if v == v]
         if len(pts) < 2:
             continue
         lines.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="{col}" stroke-width="1.6"/>')
         lv = s.dropna().iloc[-1]
-        lines.append(f'<text x="{pl+iw+3}" y="{Y(lv)+3:.1f}" font-size="9" fill="{col}">{lv:.0f}</text>')
+        ends.append([Y(lv), f"{lv:.0f}", col])
+    # end labels: keep at least 11 units apart so they never overlap
+    ends.sort(key=lambda e: e[0])
+    for i in range(1, len(ends)):
+        ends[i][0] = max(ends[i][0], ends[i - 1][0] + 11)
+    over = ends[-1][0] - (pt + ih) if ends else 0
+    if over > 0:
+        for e in ends:
+            e[0] -= over
+    for y, txt, col in ends:
+        lines.append(f'<text x="{pl+iw+3}" y="{y+3:.1f}" font-size="9" fill="{col}">{txt}</text>')
     leg = "".join(f'<span style="margin-right:8px;white-space:nowrap"><span style="display:inline-block;width:9px;height:3px;'
                   f'background:{c};vertical-align:middle;margin-right:3px"></span>{R.esc(l)}</span>'
                   for c, l in zip(colors, labels))
