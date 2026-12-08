@@ -46,6 +46,18 @@ V3_CSS = """
 .mm-t tr:hover td{background-color:rgba(255,255,255,.07)}
 .mm-t td.tp{background:rgba(76,175,80,.16)}
 .mm-t td.tn{background:rgba(244,67,54,.16)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:640px){
+ .table-wrap .data-table{font-size:11px;width:100%}
+ .table-wrap .data-table th,.table-wrap .data-table td{padding:6px 3px;font-size:10.5px;letter-spacing:0}
+ .table-wrap .data-table th{font-size:9px}
+ .table-wrap .sym-name,.table-wrap .rsi-track,.table-wrap .ad-cnt{display:none}
+ .table-wrap .sym{font-size:12px}
+ .table-wrap .chg-pill{padding:1px 3px;font-size:10.5px}
+ .table-wrap .rsi-wrap{gap:0}
+ .table-wrap .dsk{display:none}
+ .page-wrap>.section{padding:12px 8px 8px}
+}
 .sub-title{color:#bdbdbd;font-size:11px}
 </style>
 """
@@ -453,15 +465,15 @@ def sec3(ctx):
             q = up / dn
             adc = "text-green" if q >= 1.0 else ("text-red" if q < 0.8 else "text-amber")
             ad = (f'<span class="{adc}">{q:.3f}</span>'
-                  f'<span style="font-size:10px;color:var(--text-muted)"> ({up}↑/{dn}↓)</span>')
+                  f'<span class="ad-cnt" style="font-size:10px;color:var(--text-muted)"> ({up}↑/{dn}↓)</span>')
         else:
             ad = ""
         rows.append(f'<tr><td><div class="sym-cell"><span class="sym">{s}</span><span class="sym-name">{nm}</span></div></td>'
-                    f'<td>{r["close"]:.2f}</td><td class="hide-on-mobile">{_g_pill(r["chg"])}</td>'
-                    f'<td class="hide-on-mobile">{_g_rsi(r["rsi"])}</td>'
-                    f'<td class="hide-on-mobile {_g_cls(r["vs20"])}">{_g_pct(r["vs20"])}</td>'
-                    f'<td class="hide-on-mobile {_g_cls(r["vs50"])}">{_g_pct(r["vs50"])}</td>'
-                    f'<td class="hide-on-mobile {_g_cls(r["vs200"])}">{_g_pct(r["vs200"])}</td><td>{ad}</td></tr>')
+                    f'<td>{r["close"]:.2f}</td><td>{_g_pill(r["chg"])}</td>'
+                    f'<td>{_g_rsi(r["rsi"])}</td>'
+                    f'<td class="{_g_cls(r["vs20"])}">{_g_pct(r["vs20"])}</td>'
+                    f'<td class="{_g_cls(r["vs50"])}">{_g_pct(r["vs50"])}</td>'
+                    f'<td class="{_g_cls(r["vs200"])}">{_g_pct(r["vs200"])}</td><td>{ad}</td></tr>')
     p = ix.get("participation") or {}
     c = p.get("chg") or {}
 
@@ -483,8 +495,8 @@ def sec3(ctx):
             f'Yahoo 日線，{R.ddmm(asof)} 收市；RSP = S&amp;P 500 等權重 ETF。1 日變幅用除息調整收市價，同下面 1D Chg% 一樣。'
             '差距單位係百分點（pp）；負數 = 等權重或者小型股 ETF 跑輸 SPY。</div></div>')
     table = ('<div class="table-wrap"><table class="data-table"><thead><tr><th>Symbol</th><th>Price</th>'
-             '<th class="hide-on-mobile">1D Chg%</th><th class="hide-on-mobile">RSI 14</th><th class="hide-on-mobile">vs 20MA</th>'
-             '<th class="hide-on-mobile">vs 50MA</th><th class="hide-on-mobile">vs 200MA</th><th>A/D Ratio</th></tr></thead><tbody>'
+             '<th>1D<span class="dsk"> Chg%</span></th><th>RSI<span class="dsk"> 14</span></th><th><span class="dsk">vs </span>20MA</th>'
+             '<th><span class="dsk">vs </span>50MA</th><th><span class="dsk">vs </span>200MA</th><th>A/D<span class="dsk"> Ratio</span></th></tr></thead><tbody>'
              + "".join(rows) + '</tbody></table></div>')
     note = ('<p class="src-note" style="margin-top:8px;">價錢用 Yahoo 除息調整收市價；RSI 用 Wilder 14 日；MA 係簡單平均線。'
             'A/D = 當日升 ÷ 跌嘅成份股數（≥ 1.0 綠、0.8–1.0 琥珀、&lt; 0.8 紅，同 Grok 一樣）：S&amp;P 500、Nasdaq-100、Dow 30 用本站價錢計；'
