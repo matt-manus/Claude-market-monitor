@@ -3,7 +3,7 @@ A,184.04,1503600.0,276722533.905,144.75,27.1433,True,True,True,True,Biotechnolog
 AA,35.68,3190000.0,113819200.9735,50.73,-29.6669,True,True,True,False,Aluminum
 AAC,10.01,0.0,0.0,10.06,-0.497,True,False,False,False,Metal Fabrications
 AACI,10.15,1200.0,12179.9995,10.04,1.0956,True,False,False,False,Blank Checks
-AACO,,,,,,False,False,False,False,Unclassified
+AACO,10.06,800.0,8048.0003,9.99,0.7007,True,False,False,False,Unclassified
 AACP,10.16,135700.0,1378711.9793,10.07,0.8937,True,False,False,False,Blank Checks
 AADX,8.28,1128900.0,9347291.6986,11.94,-30.6533,True,True,True,False,Military/Government/Technical
 AAL,11.54,67611100.0,780232091.4208,12.94,-10.8192,True,True,True,False,Air Freight/Delivery Services
@@ -141,7 +141,7 @@ AIFU,12.71,35500.0,451205.0014,15.45,-17.7346,True,False,False,False,Specialty I
 AIG,79.28,2631900.0,208657028.7872,75.03,5.6644,True,True,True,False,Property-Casualty Insurers
 AII,30.57,195300.0,5970320.9404,25.92,17.9398,True,False,False,False,Property-Casualty Insurers
 AIIA,10.395,349400.0,3632013.1599,10.24,1.5137,True,True,False,False,Blank Checks
-AIIO,8.72,79900.0,696728.0213,46.5,-81.2473,True,False,False,False,Computer Software: Prepackaged Software
+AIIO,8.72,79900.0,696728.0213,46.5,-81.2473,True,False,False,False,Auto Manufacturing
 AIIR,6.15,12400.0,76260.0012,7.285,-15.58,True,False,False,False,Tobacco
 AIN,65.8,207000.0,13620600.6317,60.58,8.6167,True,False,False,False,Textiles
 AIOK,4.28,31400.0,134392.0066,,,True,False,False,False,Marine Transportation
@@ -829,7 +829,7 @@ CEPL,2.46,103500.0,254610.0039,5.77,-57.3657,True,False,False,False,Industrial M
 CEPO,10.86,144300.0,1567097.9505,10.75,1.0233,True,False,False,False,Blank Checks
 CEPS,10.1,300.0,3030.0001,10.35,-2.4155,True,False,False,False,Blank Checks
 CEPU,10.44,106800.0,1114991.9552,14.15,-26.2191,True,False,False,False,Electric Utilities: Central
-CEPV,10.235,192200.0,1967166.934,10.39,-1.4918,True,False,False,False,Unclassified
+CEPV,10.235,192200.0,1967166.934,10.39,-1.4918,True,False,False,False,Blank Checks
 CERS,2.4,1732100.0,4157040.1652,2.51,-4.3825,True,False,False,False,Medical/Dental Instruments
 CERT,11.1,2625700.0,29145271.0016,7.63,45.4784,True,True,True,True,Computer Software: Prepackaged Software
 CET,52.84,16500.0,871860.0025,55.6,-4.964,True,False,False,False,Finance/Investors Services
@@ -3376,7 +3376,7 @@ RDAC,11.28,0.0,0.0,5.76,95.8333,True,False,False,False,Unclassified
 RDAG,10.56,0.0,0.0,10.43,1.2464,True,False,False,False,Blank Checks
 RDCM,11.19,26100.0,292058.989,10.06,11.2326,True,False,False,False,Computer peripheral equipment
 RDDT,96.7,4022800.0,389004747.7234,146.44,-33.9661,True,True,True,False,EDP Services
-RDIB,,18252.0,,13.48,,False,False,False,False,Movies/Entertainment
+RDIB,10.39,18470.0,191903.3063,13.48,-22.9228,True,False,False,False,Movies/Entertainment
 RDN,36.81,984800.0,36250489.3524,36.35,1.2655,True,True,True,False,Property-Casualty Insurers
 RDNT,72.05,621500.0,44779076.8967,70.87,1.665,True,True,True,False,Medical Specialities
 RDNW,3.67,89000.0,326630.0068,5.52,-33.5145,True,False,False,False,EDP Services
@@ -3746,7 +3746,7 @@ SOPH,6.89,312500.0,2153124.9583,7.68,-10.2865,True,True,False,False,EDP Services
 SOR,46.06,12800.0,589568.0176,46.04,0.0434,True,False,False,False,Investment Managers
 SORA,2.24,0.0,0.0,2.18,2.7523,True,False,False,False,Other Specialty Stores
 SORN,10.11,1700.0,17186.9994,10.0,1.1,True,False,False,False,Blank Checks
-SOS,2.91,54972.0,159968.5247,15.348,-81.0399,False,False,False,False,Investment Bankers/Brokers/Service
+SOS,2.91,55000.0,160050.0047,15.34,-81.03,True,False,False,False,Investment Bankers/Brokers/Service
 SOTK,4.23,25600.0,108288.0005,4.66,-9.2275,True,False,False,False,Industrial Machinery/Components
 SOUL,10.59,62800.0,665052.0096,10.461,1.2331,True,False,False,False,Publishing
 SOUN,2.82,9611500.0,27104429.3584,6.48,-56.4815,True,False,False,False,Computer Software: Prepackaged Software
@@ -4505,4 +4505,4 @@ ZUMZ,10.98,410500.0,4507289.8121,17.55,-37.4359,True,True,False,False,Clothing/S
 ZVRA,9.34,507800.0,4742852.0775,12.04,-22.4252,True,True,False,False,Biotechnology: Pharmaceutical Preparations
 ZWS,45.92,701200.0,32199102.7161,46.63,-1.5226,True,True,True,False,Industrial Machinery/Components
 ZYME,27.72,648400.0,17973647.5548,27.15,2.0994,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-ZYMX,2.54,119900.0,304545.9954,,,True,False,False,False,Unclassified
+ZYMX,2.54,119900.0,304545.9954,1.2,111.6667,True,False,False,False,Unclassified
