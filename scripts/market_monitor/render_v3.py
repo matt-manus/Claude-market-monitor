@@ -46,6 +46,14 @@ V3_CSS = """
 .mm-t tr:hover td{background-color:rgba(255,255,255,.07)}
 .mm-t td.tp{background:rgba(76,175,80,.16)}
 .mm-t td.tn{background:rgba(244,67,54,.16)}
+/* colour classes must beat the row striping/hover (09/12/26 fix) */
+.mm-t tbody tr td.g1{background:rgba(76,175,80,.22)}
+.mm-t tbody tr td.g2{background:#1b5e20;color:#fff}
+.mm-t tbody tr td.r1{background:rgba(244,67,54,.22)}
+.mm-t tbody tr td.r2{background:#8e1b1b;color:#fff}
+.mm-t tbody tr td.a1{background:rgba(255,193,7,.22)}
+.mm-t tbody tr td.tp{background:rgba(76,175,80,.16)}
+.mm-t tbody tr td.tn{background:rgba(244,67,54,.16)}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .chart-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media (max-width:640px){.chart-grid2{grid-template-columns:1fr}}
