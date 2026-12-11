@@ -180,7 +180,7 @@ ALKS,50.6,1546300.0,78242777.6405,45.97,10.0718,True,True,True,False,Biotechnolo
 ALKT,11.32,1718900.0,19457947.4754,20.51,-44.8074,True,True,True,False,Computer Software: Prepackaged Software
 ALL,260.53,1480700.0,385766769.1925,253.71,2.6881,True,True,True,False,Property-Casualty Insurers
 ALLE,182.92,865700.0,158353842.4149,153.35,19.2827,True,True,True,False,Diversified Commercial Services
-ALLT,,,,,,False,False,False,False,Computer Communications Equipment
+ALLT,9.0,261600.0,2354400.0,7.52,19.6809,True,False,False,False,Computer Communications Equipment
 ALLY,35.55,4238200.0,150668006.7665,42.07,-15.498,True,True,True,False,Major Banks
 ALM,7.27,4244100.0,30854606.9191,15.49,-53.0665,True,True,True,False,Metal Mining
 ALMR,25.17,478500.0,12043845.0365,27.89,-9.7526,True,True,True,False,Biotechnology: Laboratory Analytical Instruments
@@ -3732,7 +3732,7 @@ SOPH,6.5,755700.0,4912050.0,7.87,-17.4079,True,True,False,False,EDP Services
 SOR,45.95,8400.0,385980.0064,46.56,-1.3101,True,False,False,False,Investment Managers
 SORA,2.12,400.0,848.0,2.24,-5.3571,True,False,False,False,Other Specialty Stores
 SORN,10.1,235700.0,2380570.0899,10.0,1.0,True,False,False,False,Blank Checks
-SOS,2.71,16305.0,44186.5506,15.28,-82.2644,False,False,False,False,Investment Bankers/Brokers/Service
+SOS,2.71,16300.0,44173.0006,15.28,-82.2644,True,False,False,False,Investment Bankers/Brokers/Service
 SOTK,4.16,7000.0,29119.9989,4.59,-9.3682,True,False,False,False,Industrial Machinery/Components
 SOUL,10.599,0.0,0.0,10.46,1.3289,True,False,False,False,Publishing
 SOUN,2.64,11219300.0,29618953.177,6.26,-57.8275,True,False,False,False,Computer Software: Prepackaged Software
