@@ -121,7 +121,7 @@ AGL,105.4,187300.0,19741420.2858,92.38,14.094,True,False,False,False,Misc Health
 AGLT,10.42,4986000.0,51954120.3804,12.0,-13.1667,True,True,True,False,Industrial Machinery/Components
 AGM,162.16,137300.0,22264568.5028,225.21,-27.9961,True,False,False,False,Finance Companies
 AGMB,5.02,94500.0,474389.9982,12.28,-59.1205,True,False,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
-AGNC,,,,,,False,False,False,False,Real Estate Investment Trusts
+AGNC,8.04,34628200.0,278410726.679,10.09,-20.3171,True,True,True,False,Real Estate Investment Trusts
 AGNT,2.34,2538100.0,5939153.7822,4.11,-43.0657,True,False,False,False,Real Estate
 AGO,63.98,541600.0,34651567.7521,72.92,-12.26,True,True,True,False,Property-Casualty Insurers
 AGPU,5.09,150800.0,767572.023,10.76,-52.6952,True,False,False,False,Industrial Specialties
@@ -3732,7 +3732,7 @@ SOPH,6.26,271800.0,1701468.0622,7.86,-20.3562,True,False,False,False,EDP Service
 SOR,46.04,21600.0,994464.0198,46.16,-0.26,True,False,False,False,Investment Managers
 SORA,2.15,7300.0,15695.0007,2.22,-3.1532,True,False,False,False,Other Specialty Stores
 SORN,10.1,0.0,0.0,10.02,0.7984,True,False,False,False,Blank Checks
-SOS,2.84,2264.0,6429.7598,15.532,-81.7152,False,False,False,False,Investment Bankers/Brokers/Service
+SOS,2.84,2300.0,6531.9998,15.54,-81.7246,True,False,False,False,Investment Bankers/Brokers/Service
 SOTK,4.11,38000.0,156180.0051,4.43,-7.2235,True,False,False,False,Industrial Machinery/Components
 SOUL,10.59,5600.0,59304.0009,10.464,1.2041,True,False,False,False,Publishing
 SOUN,2.59,13841900.0,35850519.8119,6.47,-59.9691,True,False,False,False,Computer Software: Prepackaged Software
