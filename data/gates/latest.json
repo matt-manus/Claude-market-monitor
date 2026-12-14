@@ -1,28 +1,28 @@
 {
- "run_utc": "2026-12-12 16:05",
- "session": "2026-12-11",
+ "run_utc": "2026-12-14 22:44",
+ "session": "2026-12-14",
  "gate1": {
   "closed": true,
-  "ratio_pct": -4.6381,
-  "new_high": 23,
-  "new_low": 139,
-  "universe": 2501,
+  "ratio_pct": -6.7362,
+  "new_high": 17,
+  "new_low": 172,
+  "universe": 2301,
   "closed_since": "2026-12-10"
  },
  "gate2": {
   "closed": false,
-  "excess_pct": 3.7543,
-  "pctile": 62.5661,
-  "port_ret_pct": -3.4212,
-  "spy_ret_pct": -7.1755,
+  "excess_pct": 7.5666,
+  "pctile": 75.7937,
+  "port_ret_pct": -0.3172,
+  "spy_ret_pct": -7.8838,
   "n_stocks": 44.0
  },
  "gate4": {
   "closed": false,
-  "spy": 705.29,
-  "spy_sma200": 735.3368,
-  "iwm": 263.25,
-  "iwm_sma200": 280.0697
+  "spy": 697.43,
+  "spy_sma200": 735.394,
+  "iwm": 260.92,
+  "iwm_sma200": 280.0673
  },
  "rules": {
   "gate1": "(new highs - new lows) / universe < -2.0% -> closed. New high/low = close is the highest/lowest close of the last 252 sessions (closing prices). Universe = close >= $5, volume >= 300,000 that day, with 252 sessions of history.",
@@ -31,30 +31,30 @@
   "gate3": "from the Trade Journal, not this script"
  },
  "coverage": {
-  "session": "2026-12-11",
-  "liquid_priced": 2335,
-  "liquid_total": 2336,
-  "all_priced": 4486,
-  "all_total": 4488,
+  "session": "2026-12-14",
+  "liquid_priced": 2622,
+  "liquid_total": 2622,
+  "all_priced": 4357,
+  "all_total": 4482,
   "dropped": false
  },
  "universe_info": {
   "screener_ok": true,
   "symdir_ok": true,
-  "candidates": 4488
+  "candidates": 4482
  },
  "no_data_tickers": 0,
  "log": [
-  "[16:09:41Z] Bars: 4488 tickers x 1135 days; no data for 0",
-  "[16:09:41Z] Coverage: 2026-12-11 liquid names priced 2335/2336; all names 4486/4488",
-  "[16:05:54Z] NASDAQ screener rows: 7324",
-  "[16:05:54Z] NASDAQ Trader symbol directory rows: 13330",
-  "[16:05:54Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
-  "[16:05:54Z] Candidate tickers after filters: 4488",
-  "[16:06:03Z] downloaded 200/4488",
-  "[16:06:53Z] downloaded 1200/4488",
-  "[16:07:44Z] downloaded 2200/4488",
-  "[16:08:34Z] downloaded 3200/4488",
-  "[16:09:24Z] downloaded 4200/4488"
+  "[22:50:36Z] Bars: 4482 tickers x 1134 days; no data for 0",
+  "[22:50:36Z] Coverage: 2026-12-14 liquid names priced 2622/2622; all names 4357/4482",
+  "[22:44:28Z] NASDAQ screener rows: 7321",
+  "[22:44:29Z] NASDAQ Trader symbol directory rows: 13320",
+  "[22:44:29Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
+  "[22:44:29Z] Candidate tickers after filters: 4482",
+  "[22:44:44Z] downloaded 200/4482",
+  "[22:46:10Z] downloaded 1200/4482",
+  "[22:47:30Z] downloaded 2200/4482",
+  "[22:48:49Z] downloaded 3200/4482",
+  "[22:50:10Z] downloaded 4200/4482"
  ]
 }
