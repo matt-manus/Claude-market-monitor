@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-15 16:18",
+ "run_utc": "2026-12-15 20:55",
  "session": "2026-12-14",
  "gate1": {
   "closed": true,
@@ -32,9 +32,9 @@
  },
  "coverage": {
   "session": "2026-12-15",
-  "liquid_priced": 2410,
+  "liquid_priced": 2411,
   "liquid_total": 2413,
-  "all_priced": 4237,
+  "all_priced": 4356,
   "all_total": 4481,
   "dropped": false
  },
@@ -45,17 +45,17 @@
  },
  "no_data_tickers": 1,
  "log": [
-  "[16:25:49Z] Bars: 4481 tickers x 1134 days; no data for 1",
-  "[16:25:49Z] Coverage: 2026-12-15 liquid names priced 2410/2413; all names 4237/4481",
-  "[16:25:49Z] Dropping 2026-12-15: US session not closed yet (ET 11:25)",
-  "[16:20:34Z] NASDAQ screener rows: 7322",
-  "[16:20:34Z] NASDAQ Trader symbol directory rows: 13311",
-  "[16:20:34Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
-  "[16:20:34Z] Candidate tickers after filters: 4481",
-  "[16:20:45Z] downloaded 200/4481",
-  "[16:21:48Z] downloaded 1200/4481",
-  "[16:22:51Z] downloaded 2200/4481",
-  "[16:24:04Z] downloaded 3200/4481",
-  "[16:25:23Z] downloaded 4200/4481"
+  "[21:00:47Z] Bars: 4481 tickers x 1134 days; no data for 1",
+  "[21:00:47Z] Coverage: 2026-12-15 liquid names priced 2411/2413; all names 4356/4481",
+  "[21:00:47Z] Dropping 2026-12-15: US session not closed yet (ET 16:00)",
+  "[20:55:36Z] NASDAQ screener rows: 7322",
+  "[20:55:37Z] NASDAQ Trader symbol directory rows: 13311",
+  "[20:55:37Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; IEP=Icahn Enterprises L.P. Common Stock; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
+  "[20:55:37Z] Candidate tickers after filters: 4481",
+  "[20:55:49Z] downloaded 200/4481",
+  "[20:56:57Z] downloaded 1200/4481",
+  "[20:58:05Z] downloaded 2200/4481",
+  "[20:59:13Z] downloaded 3200/4481",
+  "[21:00:25Z] downloaded 4200/4481"
  ]
 }
