@@ -3656,7 +3656,7 @@ SLQT,6.52,37700.0,245803.9993,9.86,-33.8742,True,False,False,False,Specialty Ins
 SLRC,10.61,794100.0,8425400.7274,12.07,-12.0961,True,True,True,False,Finance/Investors Services
 SLS,14.16,16064700.0,227476149.5487,11.29,25.4207,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 SLSR,4.84,136300.0,659692.0208,7.11,-31.9269,True,False,False,False,Unclassified
-SLTE,116.1,49367.0,5731508.6247,113.4,2.3809,True,False,False,False,Unclassified
+SLTE,116.1,49367.0,5731508.6247,113.4,2.3809,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 SLVM,35.02,245200.0,8586904.1122,34.89,0.3726,True,False,False,False,Paper
 SM,26.78,3083400.0,82573454.1172,41.29,-35.1417,True,True,True,False,Oil & Gas Production
 SMA,38.43,473900.0,18211977.1446,32.09,19.7569,True,True,True,False,Real Estate Investment Trusts
@@ -3709,7 +3709,7 @@ SONY,25.64,4274000.0,109585357.3914,23.92,7.1906,True,True,True,False,Consumer E
 SOPH,6.38,242800.0,1549064.0278,7.96,-19.8492,True,False,False,False,EDP Services
 SOR,45.75,18300.0,837225.0,46.06,-0.673,True,False,False,False,Investment Managers
 SORN,10.11,700.0,7076.9998,10.02,0.8982,True,False,False,False,Blank Checks
-SOS,2.83,6400.0,18111.9995,15.72,-81.9975,True,False,False,False,Investment Bankers/Brokers/Service
+SOS,,,,15.728,,False,False,False,False,Investment Bankers/Brokers/Service
 SOTK,4.11,14500.0,59595.0019,4.5,-8.6667,True,False,False,False,Industrial Machinery/Components
 SOUL,10.59,0.0,0.0,10.46,1.2428,True,False,False,False,Publishing
 SOUN,2.46,15356500.0,37776990.5858,6.15,-60.0,True,False,False,False,Computer Software: Prepackaged Software
@@ -3991,7 +3991,7 @@ TRI,104.2,1527100.0,159123815.3397,102.61,1.5496,True,True,True,False,Publishing
 TRIB,5.05,16900.0,85345.0032,7.33,-31.105,True,False,False,False,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 TRIN,16.23,1573100.0,25531412.2799,17.79,-8.769,True,True,True,False,Finance: Consumer Services
 TRIP,7.48,3459500.0,25877060.066,9.01,-16.9811,True,True,True,False,Computer Software: Programming Data Processing
-TRLN,32.43,223100.0,7235133.0681,24.15,34.2857,True,False,False,False,Unclassified
+TRLN,32.43,223100.0,7235133.0681,24.15,34.2857,True,False,False,False,Biotechnology: Laboratory Analytical Instruments
 TRLV,10.29,3102400.0,31923695.8817,11.6,-11.2931,True,True,True,False, Medicinal Chemicals and Botanical Products 
 TRMB,53.3,2494000.0,132930198.0972,58.8,-9.3537,True,True,True,False,Industrial Machinery/Components
 TRMD,33.31,848400.0,28260205.1651,34.93,-4.6378,True,True,True,False,Marine Transportation
