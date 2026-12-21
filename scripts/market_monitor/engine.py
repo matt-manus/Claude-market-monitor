@@ -199,10 +199,22 @@ def massive_ready():
         M.update_cache(OUT_DIR, log=log, max_calls=8)
     except Exception as e:  # noqa: BLE001
         log(f"Massive cache update failed: {e!r}")
-    n = len(M.cached_sessions(OUT_DIR))
+    have = M.cached_sessions(OUT_DIR)
+    n = len(have)
     if n < MASSIVE_MIN_SESSIONS:
         return False, f"Massive cache has {n} sessions, need {MASSIVE_MIN_SESSIONS} (run the backfill workflow)"
-    return True, f"Massive cache {n} sessions"
+    # Free plan only serves a session after "end of day". If Yahoo already has a newer
+    # session than the cache, use the Yahoo path this run so the page is not a day behind.
+    try:
+        import yfinance as yf
+        spy = yf.download("SPY", period="10d", auto_adjust=False, progress=False)
+        y_last = str(pd.Timestamp(spy.index[-1]).date()) if len(spy) else None
+    except Exception as e:  # noqa: BLE001
+        y_last = None
+        log(f"Yahoo SPY check failed: {e!r}")
+    if y_last and y_last > have[-1]:
+        return False, f"Massive newest session {have[-1]}, Yahoo already has {y_last}"
+    return True, f"Massive cache {n} sessions, newest {have[-1]}"
 
 
 def load_massive():
