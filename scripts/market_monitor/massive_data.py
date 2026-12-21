@@ -160,6 +160,9 @@ def fetch_day(day, out_dir, log=print):
     try:
         j = _get(f"{BASE}/v2/aggs/grouped/locale/us/market/stocks/{ds}", {"adjusted": "false"}, log)
     except NotEntitled as e:
+        if "end of day" in str(e).lower():      # free plan: today's bars only after the day ends
+            log(f"Massive {ds}: not available yet (before end of day)")
+            return "empty"
         log(f"Massive refused {ds} (outside plan): {e}")
         return "refused"
     res = j.get("results") or []
