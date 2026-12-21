@@ -208,7 +208,11 @@ def massive_ready():
     try:
         import yfinance as yf
         spy = yf.download("SPY", period="10d", auto_adjust=False, progress=False)
-        y_last = str(pd.Timestamp(spy.index[-1]).date()) if len(spy) else None
+        y_idx = list(spy.index)
+        now_et = pd.Timestamp.now(tz="America/New_York")
+        if y_idx and pd.Timestamp(y_idx[-1]).date() == now_et.date() and (now_et.hour, now_et.minute) < (16, 45):
+            y_idx = y_idx[:-1]   # today's bar is still in progress (same rule as index_atr_distance)
+        y_last = str(pd.Timestamp(y_idx[-1]).date()) if y_idx else None
     except Exception as e:  # noqa: BLE001
         y_last = None
         log(f"Yahoo SPY check failed: {e!r}")
