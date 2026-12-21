@@ -189,7 +189,11 @@ def sector_tables(sec):
     lab = "組別" if (sec or {}).get("unmapped") is not None else "行業"
     if not sec:
         return '<div class="mm-box">行業數據今日計唔到（資料不足）。</div>', '<div class="mm-box">—</div>'
-    rows = pd.DataFrame(sec["rows"])
+    rows = pd.DataFrame(sec.get("rows") or [])
+    if rows.empty or "base" not in rows:
+        # e.g. NASDAQ screener timed out -> no industry per stock -> every name "Unclassified"
+        return ('<div class="mm-box">行業／組別數據今日計唔到（每隻股嘅行業資料攞唔到）。其他 section 照常。</div>',
+                '<div class="mm-box">—</div>')
     ranked = rows[rows.base >= 20]
     strong = ranked[ranked.z > 1.96].sort_values("lift", ascending=False)
     weak = ranked[ranked.z < -1.96].sort_values("z")
