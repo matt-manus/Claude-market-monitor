@@ -1,28 +1,28 @@
 {
- "run_utc": "2026-12-17 07:48",
- "session": "2026-12-16",
+ "run_utc": "2026-12-21 13:29",
+ "session": "2026-12-18",
  "gate1": {
-  "closed": true,
-  "ratio_pct": -4.732,
-  "new_high": 34,
-  "new_low": 147,
-  "universe": 2388,
-  "closed_since": "2026-12-10"
+  "closed": false,
+  "ratio_pct": 1.2557,
+  "new_high": 73,
+  "new_low": 40,
+  "universe": 2628,
+  "closed_since": null
  },
  "gate2": {
   "closed": false,
-  "excess_pct": 9.525,
-  "pctile": 82.1429,
-  "port_ret_pct": 3.6057,
-  "spy_ret_pct": -5.9193,
-  "n_stocks": 44.0
+  "excess_pct": 7.1178,
+  "pctile": 78.4392,
+  "port_ret_pct": 6.733,
+  "spy_ret_pct": -0.3848,
+  "n_stocks": 45.0
  },
  "gate4": {
   "closed": false,
-  "spy": 696.15,
-  "spy_sma200": 735.4841,
-  "iwm": 258.54,
-  "iwm_sma200": 280.0276
+  "spy": 727.39,
+  "spy_sma200": 735.8845,
+  "iwm": 266.81,
+  "iwm_sma200": 280.0936
  },
  "rules": {
   "gate1": "(new highs - new lows) / universe < -2.0% -> closed. New high/low = close is the highest/lowest close of the last 252 sessions (closing prices). Universe = close >= $5, volume >= 300,000 that day, with 252 sessions of history.",
@@ -31,30 +31,30 @@
   "gate3": "from the Trade Journal, not this script"
  },
  "coverage": {
-  "session": "2026-12-16",
-  "liquid_priced": 2415,
-  "liquid_total": 2415,
-  "all_priced": 4453,
-  "all_total": 4458,
+  "session": "2026-12-18",
+  "liquid_priced": 2485,
+  "liquid_total": 2485,
+  "all_priced": 5568,
+  "all_total": 5570,
   "dropped": false
  },
  "universe_info": {
-  "screener_ok": true,
+  "screener_ok": false,
   "symdir_ok": true,
-  "candidates": 4458
+  "candidates": 5570
  },
- "no_data_tickers": 2,
+ "no_data_tickers": 0,
  "log": [
-  "[07:52:32Z] Bars: 4458 tickers x 1133 days; no data for 2",
-  "[07:52:33Z] Coverage: 2026-12-16 liquid names priced 2415/2415; all names 4453/4458",
-  "[07:48:11Z] NASDAQ screener rows: 7371",
-  "[07:48:12Z] NASDAQ Trader symbol directory rows: 13318",
-  "[07:48:12Z] Kept by screener name but flagged by symbol-directory name: 25 ARCC=Ares Capital Corporation Common Stock; BANX=ArrowMark Financial Corp. Common Stock; BCIC=BCP Investment Corporation Common Stock; CGBD=Carlyle Secured Lending Inc. Common Stock; CPZ=Calamos Long/Short Equity & Dynamic Income Trust Common Stock; CSQ=Calamos Strategic Total Return Common Stock; DXR=Daxor Corporation Common Stock; FCNCP=First Citizens BancShares Inc. Depositary Shares; FDUS=Fidus Investment Corporation Common Stock; FRMEP=First Merchants Corporation Depository Shares; FUND=Sprott Focus Trust Inc. Common Stock; GBDC=Golub Capital BDC Inc. Common Stock; GECC=Great Elm Capital Corp. Common Stock; GLAD=Gladstone Capital Corporation Common Stock; KACQ.U=Kartoon Studios Acquisition Corp.; MFIC=MidCap Financial Investment Corporation Common Stock; NSLR=Neostellar Capital Corp. Common Stock; OCSL=Oaktree Specialty Lending Corporation Common Stock; OFS=OFS Capital Corporation Common Stock; OXLC=Oxford Lane Capital Corp. Common Stock; RAND=Rand Capital Corporation Common Stock; SLRC=SLR Investment Corp. Common Stock; TBLD=Thornburg Income Builder Opportunities Trust Common Stock; TCPC=BlackRock TCP Capital Corp. Common Stock; WHF=WhiteHorse Finance Inc. Common Stock",
-  "[07:48:12Z] Candidate tickers after filters: 4458",
-  "[07:48:21Z] downloaded 200/4458",
-  "[07:49:12Z] downloaded 1200/4458",
-  "[07:50:22Z] downloaded 2200/4458",
-  "[07:51:24Z] downloaded 3200/4458",
-  "[07:52:15Z] downloaded 4200/4458"
+  "[13:35:57Z] Bars: 5570 tickers x 1133 days; no data for 0",
+  "[13:35:57Z] Coverage: 2026-12-18 liquid names priced 2485/2485; all names 5568/5570",
+  "[13:30:12Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[13:30:13Z] NASDAQ Trader symbol directory rows: 13310",
+  "[13:30:13Z] Candidate tickers after filters: 5570",
+  "[13:30:23Z] downloaded 200/5570",
+  "[13:31:23Z] downloaded 1200/5570",
+  "[13:32:22Z] downloaded 2200/5570",
+  "[13:33:22Z] downloaded 3200/5570",
+  "[13:34:26Z] downloaded 4200/5570",
+  "[13:35:31Z] downloaded 5200/5570"
  ]
 }
