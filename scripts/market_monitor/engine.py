@@ -26,6 +26,7 @@ import requests
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "data", "monitor")
 HIST_CSV = os.path.join(OUT_DIR, "breadth_history.csv")
 LATEST_JSON = os.path.join(OUT_DIR, "latest.json")
+INDUSTRY_MAP_CSV = os.path.join(OUT_DIR, "industry_map.csv")  # per-stock industry backup (21/12/26)
 
 # ---- rules (match Kelileo where known) ----
 MIN_PRICE = 5.0
@@ -88,6 +89,37 @@ def fetch_symdir():
     return pd.concat(frames, ignore_index=True)
 
 
+def apply_industry_map(uni, info, screener_ok):
+    """Per-stock industry backup (21/12/26).
+
+    The NASDAQ screener is the only source of each stock's industry. From 18/12/26
+    it timed out on every GitHub run, so every stock became "Unclassified" and
+    Section 6 had nothing to group. industry_map.csv keeps the last industry the
+    screener gave for each ticker:
+      - screener OK   -> refresh the map with today's industries (old tickers kept)
+      - screener down -> fill industries from the map; names not in it stay "Unclassified"
+    """
+    try:
+        m = pd.read_csv(INDUSTRY_MAP_CSV, dtype=str, keep_default_na=False)
+    except FileNotFoundError:
+        m = pd.DataFrame(columns=["ticker", "industry", "as_of"])
+    if screener_ok:
+        new = uni.loc[uni["industry"] != "Unclassified", ["ysym", "industry"]].rename(columns={"ysym": "ticker"})
+        new["as_of"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        m = pd.concat([m[~m["ticker"].isin(new["ticker"])], new], ignore_index=True).sort_values("ticker")
+        m.to_csv(INDUSTRY_MAP_CSV, index=False)
+        info["industry_source"] = "screener"
+        log(f"Industry map refreshed: {len(new)} from screener, {len(m)} tickers in map")
+    else:
+        hit = uni["ysym"].map(m.set_index("ticker")["industry"]) if len(m) else pd.Series(index=uni.index, dtype=object)
+        uni["industry"] = hit.fillna("Unclassified")
+        as_of = m["as_of"].max() if len(m) else None
+        info["industry_source"] = "backup"
+        info["industry_map_as_of"] = as_of
+        log(f"Industry from backup map (latest {as_of}): {int(hit.notna().sum())}/{len(uni)} candidates")
+    return uni
+
+
 def build_universe():
     info = {"screener_ok": False, "symdir_ok": False}
     scr = sd = None
@@ -141,6 +173,7 @@ def build_universe():
     uni = uni.drop_duplicates("ysym").reset_index(drop=True)
     uni["industry"] = uni["industry"].fillna("").replace("", "Unclassified")
     uni["sector"] = uni["sector"].fillna("")
+    uni = apply_industry_map(uni, info, screener_ok=scr is not None)
     info["candidates"] = int(len(uni))
     log(f"Candidate tickers after filters: {len(uni)}")
     return uni, info

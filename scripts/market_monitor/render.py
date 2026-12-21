@@ -450,7 +450,9 @@ def etf_section(th):
 def notes_box(latest, h):
     info = latest.get("universe_info", {})
     r = latest.get("rules", {})
-    src_ok = ("NASDAQ screener ✓" if info.get("screener_ok") else "NASDAQ screener ✗（行業分類攞唔到）") + \
+    src_ok = ("NASDAQ screener ✓" if info.get("screener_ok") else
+              (f"NASDAQ screener ✗（行業用備份，最新 {info.get('industry_map_as_of')}）"
+               if info.get("industry_source") == "backup" else "NASDAQ screener ✗（行業分類攞唔到）")) + \
              " · " + ("NASDAQ Trader 名單 ✓" if info.get("symdir_ok") else "NASDAQ Trader 名單 ✗")
     return f"""<div class="mm-box"><b>數據來源同限制（Section 8–14）</b><br>
 來源：股票名單 + 行業 = NASDAQ；每日股價 = Yahoo Finance（免費、非官方，有機會改動或者擋）。{src_ok}。<br>
