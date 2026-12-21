@@ -82,7 +82,16 @@ def nasdaq100_api():
     return sorted({_ysym(x["symbol"]) for x in rows if x.get("symbol")})
 
 
-def members(log):
+MEMBERS_CACHE = "index_members_cache.json"  # last good member list per index (21/12/26)
+
+
+def members(log, out_dir=None):
+    import json
+    cache_p = os.path.join(out_dir, MEMBERS_CACHE) if out_dir else None
+    try:
+        cache = json.load(open(cache_p)) if cache_p and os.path.exists(cache_p) else {}
+    except Exception:  # noqa: BLE001
+        cache = {}
     out = {}
     for name, (url, cols, expect) in WIKI.items():
         try:
@@ -96,12 +105,6 @@ def members(log):
                 log(f"4A Dow 30 from SSGA DIA holdings: {len(out[name])}")
             except Exception as e:  # noqa: BLE001
                 log(f"4A Dow 30 SSGA failed: {e!r}")
-        if not out[name] and name == "Nasdaq-100":
-            try:
-                out[name] = nasdaq100_api()
-                log(f"4A Nasdaq-100 from api.nasdaq.com: {len(out[name])}")
-            except Exception as e:  # noqa: BLE001
-                log(f"4A Nasdaq-100 api failed: {e!r}")
         for furl, fcols, fexp in FALLBACK_WIKI.get(name, []):
             if out[name]:
                 break
@@ -109,10 +112,19 @@ def members(log):
                 out[name] = wiki_members(furl, fcols, fexp, log)
             except Exception as e:  # noqa: BLE001
                 log(f"4A fallback {furl} failed: {e!r}")
+        if not out[name] and cache.get(name, {}).get("members"):
+            c = cache[name]
+            out[name] = c["members"]
+            log(f"4A {name}: all sources failed; using cached list from {c.get('as_of')} ({len(out[name])})")
+        elif out[name]:
+            cache[name] = {"as_of": str(pd.Timestamp.now(tz="UTC").date()), "members": out[name]}
         if not out[name]:
             del out[name]
         else:
             log(f"4A members {name}: {len(out[name])}")
+    if cache_p:
+        with open(cache_p, "w") as f:
+            json.dump(cache, f, indent=0)
     return out
 
 
@@ -145,7 +157,7 @@ def compute(close, mem, download, start, log):
 
 
 def run(close, download, start, out_dir, log):
-    mem = members(log)
+    mem = members(log, out_dir)
     df = compute(close, mem, download, start, log)
     if df is not None:
         df.to_csv(os.path.join(out_dir, "index_breadth.csv"))

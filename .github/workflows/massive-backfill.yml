@@ -1,0 +1,39 @@
+name: Massive backfill
+
+# Manual only. Fills data/monitor/bars with Massive daily bars (~170 sessions per run,
+# 5 calls/minute). Re-run until the log says "nothing left to fetch".
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: pip install pandas requests
+      - name: Backfill
+        env:
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+        run: python scripts/market_monitor/massive_backfill.py
+      - name: Commit
+        if: always()
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/monitor/bars
+          if git diff --staged --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Massive backfill $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done

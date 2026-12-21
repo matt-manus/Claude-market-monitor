@@ -28,8 +28,10 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install
-        run: pip install "yfinance>=0.2.40" pandas numpy requests lxml openpyxl
+        run: pip install "yfinance>=0.2.40" pandas numpy requests lxml openpyxl html5lib beautifulsoup4
       - name: Engine
+        env:
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
         run: python scripts/market_monitor/engine.py
       - name: Render
         run: python scripts/market_monitor/render_v3.py

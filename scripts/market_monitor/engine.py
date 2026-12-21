@@ -2,8 +2,11 @@
 """
 Market Monitor engine (Kelileo-style breadth + sector momentum).
 
-Data
-  - Stock list + industry: NASDAQ stock screener API (api.nasdaq.com)
+Data (from 21/12/26, once the Massive bar cache is filled)
+  - Stock list + daily bars: Massive (massive_data.py; free plan, 5 calls/min)
+  - Industry: industry_map.csv (last industries NASDAQ's screener gave, 16/12/26)
+Fallback (Massive key missing or cache not yet filled): the old path
+  - Stock list + industry: NASDAQ stock screener API (api.nasdaq.com; down since 18/12/26)
   - ETF / test-issue flags: NASDAQ Trader symbol directory
   - Daily bars: Yahoo Finance via yfinance
 Outputs (data/monitor/)
@@ -177,6 +180,55 @@ def build_universe():
     info["candidates"] = int(len(uni))
     log(f"Candidate tickers after filters: {len(uni)}")
     return uni, info
+
+
+# --------------------------------------------------------------------------
+# Massive path (21/12/26)
+# --------------------------------------------------------------------------
+MASSIVE_MIN_SESSIONS = 470   # 4A needs 200-day SMA + 260 sessions of history
+MASSIVE_LOAD_SESSIONS = 520  # about what the Yahoo path downloaded (760 calendar days)
+
+
+def massive_ready():
+    """Top up the bar cache, then say whether it is deep enough to use."""
+    import massive_data as M
+    if not M.key():
+        return False, "MASSIVE_API_KEY missing"
+    log("MASSIVE_API_KEY: present")
+    try:
+        M.update_cache(OUT_DIR, log=log, max_calls=8)
+    except Exception as e:  # noqa: BLE001
+        log(f"Massive cache update failed: {e!r}")
+    n = len(M.cached_sessions(OUT_DIR))
+    if n < MASSIVE_MIN_SESSIONS:
+        return False, f"Massive cache has {n} sessions, need {MASSIVE_MIN_SESSIONS} (run the backfill workflow)"
+    return True, f"Massive cache {n} sessions"
+
+
+def load_massive():
+    import massive_data as M
+    info = {"source": "massive", "screener_ok": False, "symdir_ok": False}
+    lst = M.stock_list(log)
+    lst = lst[~lst["name"].fillna("").str.contains(EXCLUDE_NAME)].copy()
+    lst["ysym"] = lst["ticker"].map(yahoo_symbol)
+    lst = lst[lst["ysym"].str.fullmatch(r"[A-Z]{1,5}(-[A-Z])?")].drop_duplicates("ysym")
+    sessions = M.cached_sessions(OUT_DIR)[-MASSIVE_LOAD_SESSIONS:]
+    splits = M.splits_since(OUT_DIR, sessions[0], log)
+    close, vol = M.load_cache(OUT_DIR, tickers=set(lst["ticker"]), sessions=MASSIVE_LOAD_SESSIONS, splits=splits)
+    ren = dict(zip(lst["ticker"], lst["ysym"]))
+    close, vol = close.rename(columns=ren), vol.rename(columns=ren)
+    lastc = close.ffill().iloc[-1]
+    keep = set(lastc.index[lastc >= PREFILTER_PRICE])
+    uni = lst[lst["ysym"].isin(keep)][["ysym", "name"]].copy().reset_index(drop=True)
+    uni["sector"] = ""
+    uni["industry"] = "Unclassified"
+    uni = apply_industry_map(uni, info, screener_ok=False)
+    info["candidates"] = int(len(uni))
+    cols = list(uni["ysym"])
+    close, vol = close[cols], vol.reindex(columns=cols)
+    log(f"Massive: {len(lst)} listed common/ADR names, {len(uni)} candidates (last close >= ${PREFILTER_PRICE:.0f}); "
+        f"bars {close.shape[0]} sessions {close.index[0].date()} -> {close.index[-1].date()}")
+    return uni, info, close, vol, []
 
 
 # --------------------------------------------------------------------------
@@ -373,15 +425,22 @@ def main():
     started = datetime.now(timezone.utc)
     start = (started - timedelta(days=760)).strftime("%Y-%m-%d")
 
-    uni, info = build_universe()
-    close, vol, failed = download_bars(uni["ysym"].tolist(), start)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    use_massive, why = massive_ready()
+    log(f"Price source: {'Massive' if use_massive else 'Yahoo'} ({why})")
+    if use_massive:
+        uni, info, close, vol, failed = load_massive()
+    else:
+        uni, info = build_universe()
+        info["source"] = "yahoo"
+        close, vol, failed = download_bars(uni["ysym"].tolist(), start)
     log(f"Bars: {close.shape[1]} tickers x {close.shape[0]} days; no data for {len(failed)}")
     if close.empty:
         raise SystemExit("No price data — stopping.")
 
-    # retry tickers that have history but no bar on the latest session
+    # retry tickers that have history but no bar on the latest session (Yahoo only)
     last = close.index[-1]
-    miss = [t for t in close.columns if pd.isna(close.at[last, t]) and close[t].notna().any()]
+    miss = [] if use_massive else [t for t in close.columns if pd.isna(close.at[last, t]) and close[t].notna().any()]
     log(f"Missing latest bar ({pd.Timestamp(last).date()}): {len(miss)} tickers, e.g. {miss[:15]}")
     if miss:
         rstart = (pd.Timestamp(last) - pd.Timedelta(days=10)).strftime("%Y-%m-%d")

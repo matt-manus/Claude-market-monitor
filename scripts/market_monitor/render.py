@@ -454,14 +454,19 @@ def notes_box(latest, h):
               (f"NASDAQ screener ✗（行業用備份，最新 {info.get('industry_map_as_of')}）"
                if info.get("industry_source") == "backup" else "NASDAQ screener ✗（行業分類攞唔到）")) + \
              " · " + ("NASDAQ Trader 名單 ✓" if info.get("symdir_ok") else "NASDAQ Trader 名單 ✗")
+    if info.get("source") == "massive":
+        src_line = (f"來源：股票名單 + 每日股價 = Massive（免費 plan）；行業 = NASDAQ 舊紀錄（最新 {info.get('industry_map_as_of')}），"
+                    "之後新上市嘅股未有行業；ETF、指數、宏觀 = Yahoo Finance。")
+    else:
+        src_line = f"來源：股票名單 + 行業 = NASDAQ；每日股價 = Yahoo Finance（免費、非官方，有機會改動或者擋）。{src_ok}。"
     return f"""<div class="mm-box"><b>數據來源同限制（Section 8–14）</b><br>
-來源：股票名單 + 行業 = NASDAQ；每日股價 = Yahoo Finance（免費、非官方，有機會改動或者擋）。{src_ok}。<br>
+{src_line}<br>
 監察表範圍：{esc(r.get('breadth_universe',''))}。<br>
 動力股範圍：{esc(r.get('momentum_universe',''))}。<br>
 均線：{esc(r.get('ma',''))}。{esc(r.get('atr',''))}。<br>
 名單用<b>今日</b>上市嘅股票倒推歷史，已除牌嘅股票唔喺入面（survivorship bias），舊日子嘅數會偏好少少；{esc(r.get('prefilter',''))}。<br>
 同 Kelileo（Massive／Polygon 數據）數字唔會完全一樣，睇方向同極端值為主。<br>
-今次：候選 {info.get('candidates','—')} 隻，Yahoo 冇數據 {latest.get('no_data_tickers','—')} 隻；最新交易日 {ddmm(latest['session'])}/{pd.Timestamp(latest['session']).year}；運行時間 {esc(latest.get('run_utc',''))} UTC。
+今次：候選 {info.get('candidates','—')} 隻，冇數據 {latest.get('no_data_tickers','—')} 隻；最新交易日 {ddmm(latest['session'])}/{pd.Timestamp(latest['session']).year}；運行時間 {esc(latest.get('run_utc',''))} UTC。
 全部係市場結構嘅客觀量度，唔係買賣訊號。</div>"""
 
 
