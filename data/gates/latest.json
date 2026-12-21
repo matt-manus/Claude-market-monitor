@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-21 16:57",
+ "run_utc": "2026-12-21 17:12",
  "session": "2026-12-18",
  "gate1": {
   "closed": false,
@@ -32,9 +32,9 @@
  },
  "coverage": {
   "session": "2026-12-21",
-  "liquid_priced": 2745,
+  "liquid_priced": 2746,
   "liquid_total": 2750,
-  "all_priced": 5358,
+  "all_priced": 5376,
   "all_total": 5570,
   "dropped": false
  },
@@ -47,18 +47,18 @@
  },
  "no_data_tickers": 0,
  "log": [
-  "[17:02:35Z] Bars: 5570 tickers x 1134 days; no data for 0",
-  "[17:02:35Z] Coverage: 2026-12-21 liquid names priced 2745/2750; all names 5358/5570",
-  "[17:02:35Z] Dropping 2026-12-21: US session not closed yet (ET 12:02)",
-  "[16:58:50Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[16:58:50Z] NASDAQ Trader symbol directory rows: 13310",
-  "[16:58:50Z] Industry from backup map (latest 2026-12-16): 4255/5570 candidates",
-  "[16:58:50Z] Candidate tickers after filters: 5570",
-  "[16:58:56Z] downloaded 200/5570",
-  "[16:59:34Z] downloaded 1200/5570",
-  "[17:00:12Z] downloaded 2200/5570",
-  "[17:00:51Z] downloaded 3200/5570",
-  "[17:01:33Z] downloaded 4200/5570",
-  "[17:02:17Z] downloaded 5200/5570"
+  "[17:18:44Z] Bars: 5570 tickers x 1134 days; no data for 0",
+  "[17:18:44Z] Coverage: 2026-12-21 liquid names priced 2746/2750; all names 5376/5570",
+  "[17:18:44Z] Dropping 2026-12-21: US session not closed yet (ET 12:18)",
+  "[17:13:18Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[17:13:19Z] NASDAQ Trader symbol directory rows: 13310",
+  "[17:13:19Z] Industry from backup map (latest 2026-12-16): 4255/5570 candidates",
+  "[17:13:19Z] Candidate tickers after filters: 5570",
+  "[17:13:29Z] downloaded 200/5570",
+  "[17:14:25Z] downloaded 1200/5570",
+  "[17:15:21Z] downloaded 2200/5570",
+  "[17:16:17Z] downloaded 3200/5570",
+  "[17:17:18Z] downloaded 4200/5570",
+  "[17:18:19Z] downloaded 5200/5570"
  ]
 }
