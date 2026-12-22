@@ -1302,8 +1302,8 @@ GTEH,2025-11-21,5000.0,1.0,reverse_split
 EZGO,2025-11-21,25.0,1.0,reverse_split
 BLMZ,2025-11-21,10.0,1.0,reverse_split
 QYOUF,2025-11-24,12.0,1.0,reverse_split
-NWSZF,2025-11-24,10.0,11.0,forward_split
 NWSZF,2025-11-24,1.0,1.0483619129209214,stock_dividend
+NWSZF,2025-11-24,10.0,11.0,forward_split
 MHUA,2025-11-24,100.0,1.0,reverse_split
 ATVVF,2025-11-24,25.0,1.0,reverse_split
 AAMCF,2025-11-24,10000.0,1.0,reverse_split
@@ -1601,8 +1601,8 @@ SXTC,2026-02-03,150.0,1.0,reverse_split
 OTOVF,2026-02-03,10.0,1.0,reverse_split
 EDBL,2026-02-03,10.0,1.0,reverse_split
 AQIMF,2026-02-03,12.0,1.0,reverse_split
-AFOVF,2026-02-03,1.0,1.0173913043478262,stock_dividend
 AFOVF,2026-02-03,1.0,1.0036231884057971,stock_dividend
+AFOVF,2026-02-03,1.0,1.0173913043478262,stock_dividend
 RVSN,2026-02-04,30.0,1.0,reverse_split
 ILAL,2026-02-04,50.0,1.0,reverse_split
 CMTNF,2026-02-04,10.0,1.0,reverse_split
@@ -2221,8 +2221,8 @@ VREOF,2026-06-05,30.0,1.0,reverse_split
 SMSI,2026-06-05,5.0,1.0,reverse_split
 LNSPF,2026-06-05,54.84848,55.84848,stock_dividend
 INEOF,2026-06-05,10.0,1.0,reverse_split
-HUWWF,2026-06-05,71.366667,72.366667,stock_dividend
 HUWWF,2026-06-05,30.585714,31.585714,stock_dividend
+HUWWF,2026-06-05,71.366667,72.366667,stock_dividend
 ECMPF,2026-06-05,28.0,29.0,stock_dividend
 CURLF,2026-06-05,3.0,1.0,reverse_split
 CETX,2026-06-05,10.0,1.0,reverse_split
@@ -2552,8 +2552,8 @@ AEHL,2026-08-10,16.0,1.0,reverse_split
 SCCO,2026-08-11,1.0,1.012,stock_dividend
 MSGY,2026-08-11,8.0,1.0,reverse_split
 MNST,2026-08-11,1.0,2.0,stock_dividend
-BSTGF,2026-08-11,1.0,1.0227272727272727,stock_dividend
 BSTGF,2026-08-11,1.0,1.0255681818181819,stock_dividend
+BSTGF,2026-08-11,1.0,1.0227272727272727,stock_dividend
 TYOYY,2026-08-12,1.0,16.0,forward_split
 PHBI,2026-08-12,2000.0,1.0,reverse_split
 GURFF,2026-08-12,10.0,1.0,reverse_split
@@ -2857,8 +2857,8 @@ HKHUY,2026-10-09,1.0,10.0,forward_split
 DXJ,2026-10-09,1.0,3.0,forward_split
 DWAHY,2026-10-09,1.0,2.0,forward_split
 ARBFF,2026-10-09,1.0,1.0208172247665497,stock_dividend
-APPCF,2026-10-09,1.0,1.0446927374301676,stock_dividend
 APPCF,2026-10-09,1.0,1.0670391061452513,stock_dividend
+APPCF,2026-10-09,1.0,1.0446927374301676,stock_dividend
 ZBAO,2026-10-12,50.0,1.0,reverse_split
 POAS,2026-10-12,15.0,1.0,reverse_split
 NXGL,2026-10-12,20.0,1.0,reverse_split
@@ -3288,6 +3288,7 @@ IRE,2026-12-22,30.0,1.0,reverse_split
 IMTE,2026-12-22,6.0,1.0,reverse_split
 FRGT,2026-12-22,3.75,1.0,reverse_split
 BOLD,2026-12-22,30.0,1.0,reverse_split
+XXII,2026-12-23,10.0,1.0,reverse_split
 FLD,2026-12-23,25.0,1.0,reverse_split
 JZ,2026-12-24,15.0,1.0,reverse_split
 YOUL,2026-12-28,20.0,1.0,reverse_split
