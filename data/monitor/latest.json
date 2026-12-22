@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-22 03:10",
+ "run_utc": "2026-12-22 03:28",
  "session": "2026-12-21",
  "rules": {
   "breadth_universe": "US common stocks + ADRs (no ETFs/funds/preferreds/warrants/units), close >= $5, volume >= 300,000 shares that day",
@@ -6432,7 +6432,7 @@
    "IWM": [
     [
      "2026-08-27",
-     297.8211
+     297.821
     ],
     [
      "2026-08-28",
@@ -6448,11 +6448,11 @@
     ],
     [
      "2026-09-02",
-     292.0596
+     292.0595
     ],
     [
      "2026-09-03",
-     293.2318
+     293.2317
     ],
     [
      "2026-09-04",
@@ -8920,45 +8920,45 @@
   "n_theme": 33
  },
  "log": [
-  "[03:10:13Z] MASSIVE_API_KEY: present",
-  "[03:10:13Z] Massive cache update: asked 1 days -> {'ok': 1, 'closed': 0, 'empty': 0, 'refused': 0}; cached sessions now 498",
-  "[03:10:14Z] Price source: Massive (Massive cache 498 sessions, newest 2026-12-21)",
-  "[03:11:28Z] Massive tickers type CS: 5279",
-  "[03:11:41Z] Massive tickers type ADRC: 377",
-  "[03:11:53Z] Massive tickers type OS: 0",
-  "[03:12:06Z] Massive tickers type NYRS: 0",
-  "[03:12:18Z] Massive splits since 2024-12-26: 3313",
-  "[03:12:24Z] Industry from backup map (latest 2026-12-16): 4178/4460 candidates",
-  "[03:12:24Z] Massive: 5538 listed common/ADR names, 4460 candidates (last close >= $2); bars 498 sessions 2024-12-26 -> 2026-12-21",
-  "[03:12:24Z] Bars: 4460 tickers x 498 days; no data for 0",
-  "[03:12:24Z] Missing latest bar (2026-12-21): 0 tickers, e.g. []",
-  "[03:12:24Z] Coverage: 2026-12-21 liquid names priced 2760/2760",
-  "[03:12:24Z] 4A members S&P 500: 503",
-  "[03:12:24Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
-  "[03:12:24Z] 4A fallback https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies failed: ValueError('No tables found')",
-  "[03:12:24Z] 4A Nasdaq-100: all sources failed; using cached list from 2026-12-21 (101)",
-  "[03:12:24Z] 4A members Nasdaq-100: 101",
-  "[03:12:24Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
-  "[03:12:24Z] 4A Dow 30 from SSGA DIA holdings: 30",
-  "[03:12:24Z] 4A members Dow 30: 30",
-  "[03:12:24Z] 4A S&P 500: 503/503 members priced",
-  "[03:12:24Z] 4A Nasdaq-100: 101/101 members priced",
-  "[03:12:25Z] 4A Dow 30: 30/30 members priced",
-  "[03:12:25Z] Stocks priced on 2026-12-17: 4350",
-  "[03:12:25Z] Stocks priced on 2026-12-18: 4335",
-  "[03:12:25Z] Stocks priced on 2026-12-21: 4405",
-  "[03:12:25Z] SPY/QQQ/^GSPC last session: 2026-12-21",
-  "[03:12:26Z] Context macro: ok",
-  "[03:12:26Z] Context fear_greed: ok",
-  "[03:12:27Z] Context cboe: ok",
-  "[03:12:27Z] Context indices: ok",
-  "[03:12:28Z] Context stockbee: ok",
-  "[03:12:28Z] Universe export 2026-12-21 00:00:00: breadth 2389, momentum universe 2255, momentum 279",
-  "[03:12:28Z] Diag 2026-12-21 CWT: close 47.41 volume 402,222",
-  "[03:12:28Z] Diag 2026-12-21 NTGR: close 23.42 volume 405,677",
-  "[03:12:28Z] Diag 2026-12-21 INDB: close 69.32 volume 317,025",
-  "[03:12:28Z] Diag: pass $5 and $5M but volume < 300k: 372",
-  "[03:12:28Z] Groups: 35 ranked; unmapped industries []",
-  "[03:12:43Z] Themes: 79 ETFs, 33 stock themes; missing ['IRDM']"
+  "[03:28:32Z] MASSIVE_API_KEY: present",
+  "[03:28:32Z] Massive cache update: asked 0 days -> {'ok': 0, 'closed': 0, 'empty': 0, 'refused': 0}; cached sessions now 498",
+  "[03:28:33Z] Price source: Massive (Massive cache 498 sessions, newest 2026-12-21)",
+  "[03:29:36Z] Massive tickers type CS: 5279",
+  "[03:29:48Z] Massive tickers type ADRC: 377",
+  "[03:30:01Z] Massive tickers type OS: 0",
+  "[03:30:13Z] Massive tickers type NYRS: 0",
+  "[03:30:26Z] Massive splits since 2024-12-26: 3313",
+  "[03:30:31Z] Industry from backup map (latest 2026-12-16): 4178/4460 candidates",
+  "[03:30:31Z] Massive: 5538 listed common/ADR names, 4460 candidates (last close >= $2); bars 498 sessions 2024-12-26 -> 2026-12-21",
+  "[03:30:31Z] Bars: 4460 tickers x 498 days; no data for 0",
+  "[03:30:31Z] Missing latest bar (2026-12-21): 0 tickers, e.g. []",
+  "[03:30:31Z] Coverage: 2026-12-21 liquid names priced 2760/2760",
+  "[03:30:31Z] 4A members S&P 500: 503",
+  "[03:30:31Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
+  "[03:30:32Z] 4A fallback https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies failed: ValueError('No tables found')",
+  "[03:30:32Z] 4A Nasdaq-100: all sources failed; using cached list from 2026-12-21 (101)",
+  "[03:30:32Z] 4A members Nasdaq-100: 101",
+  "[03:30:32Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
+  "[03:30:32Z] 4A Dow 30 from SSGA DIA holdings: 30",
+  "[03:30:32Z] 4A members Dow 30: 30",
+  "[03:30:32Z] 4A S&P 500: 503/503 members priced",
+  "[03:30:32Z] 4A Nasdaq-100: 101/101 members priced",
+  "[03:30:32Z] 4A Dow 30: 30/30 members priced",
+  "[03:30:32Z] Stocks priced on 2026-12-17: 4350",
+  "[03:30:32Z] Stocks priced on 2026-12-18: 4335",
+  "[03:30:32Z] Stocks priced on 2026-12-21: 4405",
+  "[03:30:33Z] SPY/QQQ/^GSPC last session: 2026-12-21",
+  "[03:30:33Z] Context macro: ok",
+  "[03:30:34Z] Context fear_greed: ok",
+  "[03:30:35Z] Context cboe: ok",
+  "[03:30:36Z] Context indices: ok",
+  "[03:30:37Z] Context stockbee: ok",
+  "[03:30:37Z] Universe export 2026-12-21 00:00:00: breadth 2389, momentum universe 2255, momentum 279",
+  "[03:30:37Z] Diag 2026-12-21 CWT: close 47.41 volume 402,222",
+  "[03:30:37Z] Diag 2026-12-21 NTGR: close 23.42 volume 405,677",
+  "[03:30:37Z] Diag 2026-12-21 INDB: close 69.32 volume 317,025",
+  "[03:30:37Z] Diag: pass $5 and $5M but volume < 300k: 372",
+  "[03:30:38Z] Groups: 35 ranked; unmapped industries []",
+  "[03:30:56Z] Themes: 79 ETFs, 33 stock themes; missing ['IRDM']"
  ]
 }
