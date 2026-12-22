@@ -1,13 +1,14 @@
 name: Daily market monitor
 
-# Runs after the US close, twice each HK morning (Tue–Sat HKT):
-#   22:37 UTC Mon–Fri  = 06:37 HKT   (first build)
-#   01:37 UTC Tue–Sat  = 09:37 HKT   (rebuild once Yahoo data is complete)
+# Runs after the US close, twice each HK day (Tue–Sat HKT):
+#   22:37 UTC Mon–Fri  = 06:37 HKT   (first build; Massive's free plan has no bars yet, so Yahoo path)
+#   03:37 UTC Tue–Sat  = 11:37 HKT   (rebuild on Massive data; changed from 09:37 on 22/12/26 —
+#                                     Massive had the 21/12 session by 11:10 HKT but not at 06:38)
 # GitHub can start scheduled runs late.
 on:
   schedule:
     - cron: '37 22 * * 1-5'
-    - cron: '37 1 * * 2-6'
+    - cron: '37 3 * * 2-6'
   workflow_dispatch:
 
 concurrency:
