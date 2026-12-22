@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-21 22:44",
+ "run_utc": "2026-12-22 03:13",
  "session": "2026-12-21",
  "gate1": {
   "closed": false,
-  "ratio_pct": 1.8502,
+  "ratio_pct": 1.8405,
   "new_high": 69,
   "new_low": 27,
-  "universe": 2270,
+  "universe": 2282,
   "closed_since": null
  },
  "gate2": {
@@ -32,10 +32,10 @@
  },
  "coverage": {
   "session": "2026-12-21",
-  "liquid_priced": 2750,
-  "liquid_total": 2750,
-  "all_priced": 5506,
-  "all_total": 5570,
+  "liquid_priced": 2751,
+  "liquid_total": 2751,
+  "all_priced": 5565,
+  "all_total": 5569,
   "dropped": false
  },
  "universe_info": {
@@ -43,21 +43,21 @@
   "symdir_ok": true,
   "industry_source": "backup",
   "industry_map_as_of": "2026-12-16",
-  "candidates": 5570
+  "candidates": 5569
  },
- "no_data_tickers": 0,
+ "no_data_tickers": 1,
  "log": [
-  "[22:52:03Z] Bars: 5570 tickers x 1134 days; no data for 0",
-  "[22:52:03Z] Coverage: 2026-12-21 liquid names priced 2750/2750; all names 5506/5570",
-  "[22:45:16Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[22:45:17Z] NASDAQ Trader symbol directory rows: 13310",
-  "[22:45:17Z] Industry from backup map (latest 2026-12-16): 4255/5570 candidates",
-  "[22:45:17Z] Candidate tickers after filters: 5570",
-  "[22:45:30Z] downloaded 200/5570",
-  "[22:46:43Z] downloaded 1200/5570",
-  "[22:47:57Z] downloaded 2200/5570",
-  "[22:49:10Z] downloaded 3200/5570",
-  "[22:50:18Z] downloaded 4200/5570",
-  "[22:51:30Z] downloaded 5200/5570"
+  "[03:17:50Z] Bars: 5569 tickers x 1133 days; no data for 1",
+  "[03:17:50Z] Coverage: 2026-12-21 liquid names priced 2751/2751; all names 5565/5569",
+  "[03:14:14Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[03:14:15Z] NASDAQ Trader symbol directory rows: 13308",
+  "[03:14:15Z] Industry from backup map (latest 2026-12-16): 4253/5569 candidates",
+  "[03:14:15Z] Candidate tickers after filters: 5569",
+  "[03:14:21Z] downloaded 200/5569",
+  "[03:14:58Z] downloaded 1200/5569",
+  "[03:15:34Z] downloaded 2200/5569",
+  "[03:16:10Z] downloaded 3200/5569",
+  "[03:16:51Z] downloaded 4200/5569",
+  "[03:17:32Z] downloaded 5200/5569"
  ]
 }
