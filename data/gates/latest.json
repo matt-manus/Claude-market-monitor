@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-23 02:53",
+ "run_utc": "2026-12-23 10:52",
  "session": "2026-12-21",
  "gate1": {
   "closed": false,
@@ -32,9 +32,9 @@
  },
  "coverage": {
   "session": "2026-12-22",
-  "liquid_priced": 28,
+  "liquid_priced": 6,
   "liquid_total": 2388,
-  "all_priced": 190,
+  "all_priced": 21,
   "all_total": 5568,
   "dropped": true
  },
@@ -47,18 +47,18 @@
  },
  "no_data_tickers": 0,
  "log": [
-  "[02:58:01Z] Bars: 5568 tickers x 1133 days; no data for 0",
-  "[02:58:01Z] Coverage: 2026-12-22 liquid names priced 28/2388; all names 190/5568",
-  "[02:58:01Z] Coverage guard: liquid coverage below 98%; dropping 2026-12-22",
-  "[02:54:19Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[02:54:20Z] NASDAQ Trader symbol directory rows: 13311",
-  "[02:54:20Z] Industry from backup map (latest 2026-12-16): 4253/5568 candidates",
-  "[02:54:20Z] Candidate tickers after filters: 5568",
-  "[02:54:25Z] downloaded 200/5568",
-  "[02:55:04Z] downloaded 1200/5568",
-  "[02:55:42Z] downloaded 2200/5568",
-  "[02:56:20Z] downloaded 3200/5568",
-  "[02:57:01Z] downloaded 4200/5568",
-  "[02:57:42Z] downloaded 5200/5568"
+  "[10:57:08Z] Bars: 5568 tickers x 1133 days; no data for 0",
+  "[10:57:08Z] Coverage: 2026-12-22 liquid names priced 6/2388; all names 21/5568",
+  "[10:57:08Z] Coverage guard: liquid coverage below 98%; dropping 2026-12-22",
+  "[10:53:36Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[10:53:37Z] NASDAQ Trader symbol directory rows: 13311",
+  "[10:53:37Z] Industry from backup map (latest 2026-12-16): 4253/5568 candidates",
+  "[10:53:37Z] Candidate tickers after filters: 5568",
+  "[10:53:43Z] downloaded 200/5568",
+  "[10:54:19Z] downloaded 1200/5568",
+  "[10:54:55Z] downloaded 2200/5568",
+  "[10:55:31Z] downloaded 3200/5568",
+  "[10:56:11Z] downloaded 4200/5568",
+  "[10:56:51Z] downloaded 5200/5568"
  ]
 }
