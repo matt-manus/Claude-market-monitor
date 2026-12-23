@@ -15,6 +15,7 @@ AAPG,15.77,6987.0,110184.99,15.58,1.2195,True,False,False,False,Biotechnology: P
 AAPL,341.54,32543794.0,11115007402.76,337.02,1.3412,True,True,True,False,Computer Manufacturing
 AASE,4.04,14209.0,57404.36,,,True,False,False,False,Other Specialty Stores
 AAT,19.38,490013.0,9496451.94,21.49,-9.8185,True,True,True,False,Real Estate Investment Trusts
+AATD,14.05,177354.0,2491823.7,,,False,False,False,False,Unclassified
 AAUC,21.39,230876.0,4938437.64,22.38,-4.4236,True,False,False,False,Unclassified
 AB,30.44,785996.0,23925718.24,35.82,-15.0195,True,True,True,False,Unclassified
 ABBV,288.17,3874779.0,1116595064.43,265.08,8.7106,True,True,True,False,Biotechnology: Pharmaceutical Preparations
@@ -619,7 +620,6 @@ BOC,13.16,142718.0,1878168.88,13.38,-1.6442,True,False,False,False,Real Estate
 BOF,2.08,106985.0,222528.8,3.64,-42.8571,True,False,False,False,Unclassified
 BOH,58.46,552082.0,32274713.72,70.34,-16.8894,True,True,True,False,Major Banks
 BOKF,111.37,220647.0,24573456.39,130.58,-14.7113,True,False,False,False,Major Banks
-BOLD,,,,81.0,,False,False,False,False,Biotechnology: Pharmaceutical Preparations
 BOLT,5.055,3257.0,16464.135,3.65,38.4932,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 BOOM,9.06,191761.0,1737354.66,5.92,53.0405,True,False,False,False,Industrial Specialties
 BOOT,132.25,642114.0,84919576.5,124.49,6.2334,True,True,True,False,Clothing/Shoe/Accessory Stores
@@ -846,7 +846,6 @@ CHEF,118.41,331413.0,39242613.33,108.89,8.7428,True,True,True,False,Food Distrib
 CHH,115.3,343685.0,39626880.5,101.64,13.4396,True,True,True,False,Hotels/Resorts
 CHKP,178.88,842983.0,150792799.04,141.16,26.7215,True,True,True,True,Computer Software: Prepackaged Software
 CHMG,68.47,36476.0,2497511.72,81.22,-15.6981,True,False,False,False,Major Banks
-CHMI,,,,2.76,,False,False,False,False,Real Estate Investment Trusts
 CHNR,3.01,674.0,2028.74,3.81,-20.9974,False,False,False,False,Precious Metals
 CHOW,2.6,8268.0,21496.8,6.55,-60.3053,True,False,False,False,Computer Software: Prepackaged Software
 CHPG,10.58,2273.0,24048.34,10.45,1.244,True,False,False,False,Unclassified
@@ -1333,6 +1332,7 @@ ENB,48.48,3319137.0,160911761.76,47.85,1.3166,True,True,True,False,Natural Gas D
 ENHA,6.04,23850.0,144054.0,14.0,-56.8571,True,False,False,False,Services-Misc. Amusement & Recreation
 ENIC,4.22,1166122.0,4921034.84,4.34,-2.765,True,False,False,False,Electric Utilities: Central
 ENLT,80.82,88752.0,7172936.64,72.51,11.4605,True,False,False,False,Electric Utilities: Central
+ENLV,2.024,22564.4,45670.3456,51.2,-96.0469,True,False,False,False,Unclassified
 ENOV,28.13,837418.0,23556568.34,18.24,54.2215,True,True,True,True,Industrial Specialties
 ENPH,21.49,2538494.0,54552236.06,33.07,-35.0166,True,True,True,False,Semiconductors
 ENR,27.26,667320.0,18191143.2,22.0,23.9091,True,True,True,True,Industrial Machinery/Components
@@ -3664,7 +3664,7 @@ SMSI,2.39,9021.0,21560.19,2.67,-10.4869,True,False,False,False,Computer Software
 SMTC,117.24,1997037.0,234132617.88,169.33,-30.7624,True,True,True,False,Semiconductors
 SMTI,33.39,20044.0,669269.16,35.15,-5.0071,True,False,False,False,Industrial Specialties
 SMWB,8.59,1137131.0,9767955.29,8.58,0.1166,True,True,True,False,Computer Software: Programming Data Processing
-SMX,3.06,208679.0,638557.74,26.992,-88.6633,True,False,False,False,Industrial Machinery/Components
+SMX,11.4363,55835.835,638557.74,100.879,-88.6633,True,False,False,False,Industrial Machinery/Components
 SMXT,7.35,413654.0,3040356.9,2.44,201.2295,True,True,False,False,Engineering & Construction
 SN,235.76,3042709.0,717349073.84,168.49,39.9252,True,True,True,True,Consumer Electronics/Appliances
 SNA,346.95,436632.0,151489472.4,370.25,-6.293,True,True,True,False,Industrial Machinery/Components
@@ -3865,6 +3865,7 @@ TDC,32.31,1426270.0,46082783.7,29.21,10.6128,True,True,True,False,Computer Softw
 TDG,1275.79,224577.0,286513090.83,1105.28,15.4269,True,False,False,False,Military/Government/Technical
 TDOC,8.46,4777930.0,40421287.8,6.13,38.0098,True,True,True,True,Medical/Nursing Services
 TDS,34.89,862266.0,30084460.74,36.43,-4.2273,True,True,True,False,Telecommunications Equipment
+TDTH,13.16,1946.05,25610.018,187.0,-92.9626,True,False,False,False,Unclassified
 TDW,71.73,651558.0,46736255.34,85.91,-16.5056,True,True,True,False,Marine Transportation
 TDWD,10.23,16978.0,173684.94,10.13,0.9872,True,False,False,False,Blank Checks
 TDY,675.93,211536.0,142983528.48,621.05,8.8366,True,False,False,False,Industrial Machinery/Components
