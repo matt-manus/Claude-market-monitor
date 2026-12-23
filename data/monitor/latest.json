@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-23 10:49",
- "session": "2026-12-22",
+ "run_utc": "2026-12-23 22:38",
+ "session": "2026-12-23",
  "rules": {
   "breadth_universe": "US common stocks + ADRs (no ETFs/funds/preferreds/warrants/units), close >= $5, volume >= 300,000 shares that day",
   "momentum_universe": "close >= $5, volume >= 300,000 shares, dollar volume >= $5M that day; momentum stock = up >= 20% over 63 trading days",
@@ -9,46 +9,41 @@
   "prefilter": "tickers priced below $2 today are skipped"
  },
  "universe_info": {
-  "source": "massive",
   "screener_ok": false,
-  "symdir_ok": false,
+  "symdir_ok": true,
   "industry_source": "backup",
   "industry_map_as_of": "2026-12-16",
-  "candidates": 4459
+  "candidates": 5568,
+  "source": "yahoo"
  },
  "no_data_tickers": 0,
  "sectors": {
-  "asof": "2026-12-22",
-  "N": 2163,
-  "K": 308,
-  "p": 14.2395,
-  "p_then": 4.6803,
-  "n_groups": 145,
-  "n_ranked": 27,
-  "n_small": 118,
+  "asof": "2026-12-23",
+  "N": 2041,
+  "K": 298,
+  "p": 14.6007,
+  "p_then": 4.6546,
+  "n_groups": 147,
+  "n_ranked": 26,
+  "n_small": 121,
   "unclassified": [
    {
     "industry": "Unclassified",
-    "base": 24,
-    "mom": 1,
-    "share": 4.1667,
-    "lift": 0.2926,
-    "z": -1.4121,
-    "median63": -13.9876,
-    "median21": 1.5154,
-    "pace": 6.1779,
+    "base": 16,
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -1.6539,
+    "median63": -13.2245,
+    "median21": 2.4875,
+    "pace": 6.8956,
     "lift_then": 0.0,
-    "dlift": 0.2926,
-    "mom_list": [
-     [
-      "BEP",
-      25.3783
-     ]
-    ],
+    "dlift": 0.0,
+    "mom_list": [],
     "members": null
    }
   ],
-  "dlift_pace_corr": -0.1078,
+  "dlift_pace_corr": -0.0509,
   "unmapped": [],
   "rows": [
    {
@@ -57,10 +52,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.9111,
-    "median63": -4.3911,
-    "median21": 1.0204,
-    "pace": 2.4841,
+    "z": -0.9246,
+    "median63": -3.6523,
+    "median21": 2.4279,
+    "pace": 3.6453,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -72,10 +67,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.815,
-    "median63": -10.1351,
-    "median21": -6.2628,
-    "pace": -2.8845,
+    "z": -0.827,
+    "median63": -9.2809,
+    "median21": -5.3895,
+    "pace": -2.2959,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -83,56 +78,44 @@
    },
    {
     "industry": "Advertising",
-    "base": 6,
-    "mom": 3,
+    "base": 4,
+    "mom": 2,
     "share": 50.0,
-    "lift": 3.5114,
-    "z": 2.5066,
-    "median63": 22.2545,
-    "median21": 14.3441,
-    "pace": 6.926,
-    "lift_then": 3.5611,
-    "dlift": -0.0497,
+    "lift": 3.4245,
+    "z": 2.005,
+    "median63": 22.3822,
+    "median21": 21.2467,
+    "pace": 13.786,
+    "lift_then": 0.0,
+    "dlift": 3.4245,
     "mom_list": [
      [
-      "EDHL",
-      74.4639
-     ],
-     [
       "CRTO",
-      61.2085
+      60.7251
      ],
      [
       "STGW",
-      26.533
+      26.1792
      ]
     ],
     "members": null
    },
    {
     "industry": "Aerospace",
-    "base": 13,
-    "mom": 3,
-    "share": 23.0769,
-    "lift": 1.6206,
-    "z": 0.9118,
-    "median63": 5.6112,
-    "median21": 9.0704,
-    "pace": 7.2,
+    "base": 10,
+    "mom": 1,
+    "share": 10.0,
+    "lift": 0.6849,
+    "z": -0.412,
+    "median63": 6.6814,
+    "median21": 9.645,
+    "pace": 7.4179,
     "lift_then": 0.0,
-    "dlift": 1.6206,
+    "dlift": 0.6849,
     "mom_list": [
      [
-      "SIF",
-      48.6021
-     ],
-     [
-      "AVEX",
-      28.3455
-     ],
-     [
       "SARO",
-      28.3437
+      28.4765
      ]
     ],
     "members": null
@@ -143,10 +126,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.815,
-    "median63": -9.6529,
-    "median21": 0.1828,
-    "pace": 3.4004,
+    "z": -0.827,
+    "median63": -8.3754,
+    "median21": -0.276,
+    "pace": 2.5158,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -157,21 +140,21 @@
     "base": 13,
     "mom": 2,
     "share": 15.3846,
-    "lift": 1.0804,
-    "z": 0.1182,
-    "median63": 1.0065,
-    "median21": 1.586,
-    "pace": 1.2504,
-    "lift_then": 1.6436,
-    "dlift": -0.5631,
+    "lift": 1.0537,
+    "z": 0.08,
+    "median63": 4.8002,
+    "median21": 4.7832,
+    "pace": 3.1831,
+    "lift_then": 1.6526,
+    "dlift": -0.5989,
     "mom_list": [
      [
       "ULCC",
-      38.1849
+      40.5822
      ],
      [
       "VLRS",
-      21.5453
+      23.6256
      ]
     ],
     "members": null
@@ -182,10 +165,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -24.1829,
-    "median21": 1.7293,
-    "pace": 9.7903,
+    "z": -0.5848,
+    "median63": -23.7131,
+    "median21": 2.3757,
+    "pace": 10.2801,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -193,24 +176,24 @@
    },
    {
     "industry": "Apparel",
-    "base": 13,
+    "base": 12,
     "mom": 2,
-    "share": 15.3846,
-    "lift": 1.0804,
-    "z": 0.1182,
-    "median63": 8.7621,
-    "median21": -9.5816,
-    "pace": -12.5023,
-    "lift_then": 6.5743,
-    "dlift": -5.4938,
+    "share": 16.6667,
+    "lift": 1.1415,
+    "z": 0.2027,
+    "median63": 10.9169,
+    "median21": -6.3968,
+    "pace": -10.0357,
+    "lift_then": 7.1614,
+    "dlift": -6.0199,
     "mom_list": [
      [
       "FIGS",
-      88.8889
+      90.3927
      ],
      [
       "REF",
-      20.6095
+      21.1708
      ]
     ],
     "members": null
@@ -221,10 +204,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -5.0888,
-    "median21": -12.6325,
-    "pace": -10.9362,
+    "z": -0.5848,
+    "median63": -4.5429,
+    "median21": -12.1298,
+    "pace": -10.6155,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -232,14 +215,14 @@
    },
    {
     "industry": "Auto Manufacturing",
-    "base": 12,
+    "base": 11,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.4115,
-    "median63": 2.2332,
-    "median21": 12.5695,
-    "pace": 11.8251,
+    "z": -1.3714,
+    "median63": -2.7048,
+    "median21": 13.9379,
+    "pace": 14.8395,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -247,20 +230,20 @@
    },
    {
     "industry": "Auto Parts:O.E.M.",
-    "base": 17,
+    "base": 16,
     "mom": 1,
-    "share": 5.8824,
-    "lift": 0.4131,
-    "z": -0.986,
-    "median63": -11.2263,
-    "median21": 4.1891,
-    "pace": 7.9312,
+    "share": 6.25,
+    "lift": 0.4281,
+    "z": -0.946,
+    "median63": -11.2888,
+    "median21": 5.3443,
+    "pace": 9.1072,
     "lift_then": 0.0,
-    "dlift": 0.4131,
+    "dlift": 0.4281,
     "mom_list": [
      [
       "MOD",
-      31.1895
+      31.35
      ]
     ],
     "members": null
@@ -271,10 +254,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -9.3896,
-    "median21": -1.5526,
-    "pace": 1.5772,
+    "z": -0.7162,
+    "median63": -8.0149,
+    "median21": -0.0591,
+    "pace": 2.6126,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -286,10 +269,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -11.121,
-    "median21": -7.1285,
-    "pace": -3.4215,
+    "z": -0.7162,
+    "median63": -10.2724,
+    "median21": -4.8193,
+    "pace": -1.3951,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -297,20 +280,20 @@
    },
    {
     "industry": "Beverages (Production/Distribution)",
-    "base": 14,
+    "base": 13,
     "mom": 1,
-    "share": 7.1429,
-    "lift": 0.5016,
-    "z": -0.7598,
-    "median63": 6.4141,
-    "median21": -3.753,
-    "pace": -5.891,
+    "share": 7.6923,
+    "lift": 0.5268,
+    "z": -0.7054,
+    "median63": 7.313,
+    "median21": -3.5055,
+    "pace": -5.9432,
     "lift_then": 0.0,
-    "dlift": 0.5016,
+    "dlift": 0.5268,
     "mom_list": [
      [
       "CELH",
-      20.4935
+      20.6306
      ]
     ],
     "members": null
@@ -318,325 +301,323 @@
    {
     "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
     "base": 47,
-    "mom": 11,
-    "share": 23.4043,
-    "lift": 1.6436,
-    "z": 1.798,
-    "median63": 0.9265,
-    "median21": 8.5879,
-    "pace": 8.279,
-    "lift_then": 2.3224,
-    "dlift": -0.6788,
+    "mom": 10,
+    "share": 21.2766,
+    "lift": 1.4572,
+    "z": 1.2961,
+    "median63": 2.7362,
+    "median21": 8.7779,
+    "pace": 7.8658,
+    "lift_then": 2.2856,
+    "dlift": -0.8283,
     "mom_list": [
      [
       "KOD",
-      249.651
-     ],
-     [
-      "CSBR",
-      125.6972
+      262.2145
      ],
      [
       "REPL",
-      80.8642
+      80.787
      ],
      [
       "FENC",
-      74.7859
+      73.0733
      ],
      [
       "VCEL",
-      59.7061
+      62.4903
      ],
      [
       "RLAY",
-      41.4864
-     ],
-     [
-      "MRNA",
-      36.9008
+      43.9268
      ],
      [
       "ADMA",
-      33.4021
+      40.1031
+     ],
+     [
+      "MRNA",
+      38.4438
      ],
      [
       "COAG",
-      32.1808
+      33.3515
      ],
      [
       "KYMR",
-      31.9131
+      32.9783
      ],
      [
       "BIIB",
-      31.0552
+      32.1276
      ]
     ],
     "members": null
    },
    {
     "industry": "Biotechnology: Commercial Physical & Biological Resarch",
-    "base": 6,
+    "base": 5,
     "mom": 2,
-    "share": 33.3333,
-    "lift": 2.3409,
-    "z": 1.3384,
-    "median63": 5.5409,
-    "median21": 11.6764,
-    "pace": 9.8294,
+    "share": 40.0,
+    "lift": 2.7396,
+    "z": 1.6084,
+    "median63": 1.6651,
+    "median21": 12.22,
+    "pace": 11.665,
     "lift_then": 0.0,
-    "dlift": 2.3409,
+    "dlift": 2.7396,
     "mom_list": [
      [
       "ICLR",
-      31.2874
+      30.9335
      ],
      [
       "CRL",
-      25.6193
+      27.1878
      ]
     ],
     "members": null
    },
    {
     "industry": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
-    "base": 7,
-    "mom": 3,
-    "share": 42.8571,
-    "lift": 3.0097,
-    "z": 2.1667,
-    "median63": 10.8276,
-    "median21": 6.095,
-    "pace": 2.4858,
+    "base": 6,
+    "mom": 2,
+    "share": 33.3333,
+    "lift": 2.283,
+    "z": 1.2995,
+    "median63": 8.9517,
+    "median21": 2.2102,
+    "pace": -0.7737,
     "lift_then": 0.0,
-    "dlift": 3.0097,
+    "dlift": 2.283,
     "mom_list": [
      [
       "AXGN",
-      52.6085
-     ],
-     [
-      "CBLL",
-      32.3455
+      54.7784
      ],
      [
       "LIVN",
-      24.7538
+      25.2462
      ]
     ],
     "members": null
    },
    {
     "industry": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
-    "base": 7,
-    "mom": 2,
-    "share": 28.5714,
-    "lift": 2.0065,
-    "z": 1.0851,
-    "median63": -9.4473,
-    "median21": 2.0853,
-    "pace": 5.2344,
-    "lift_then": 3.0523,
-    "dlift": -1.0458,
+    "base": 8,
+    "mom": 3,
+    "share": 37.5,
+    "lift": 2.5684,
+    "z": 1.8342,
+    "median63": -14.478,
+    "median21": 2.8007,
+    "pace": 7.6267,
+    "lift_then": 5.3711,
+    "dlift": -2.8027,
     "mom_list": [
      [
+      "MYGN",
+      46.384
+     ],
+     [
       "IDXX",
-      38.874
+      38.7744
      ],
      [
       "ORKA",
-      33.8894
+      35.2719
      ]
     ],
     "members": null
    },
    {
     "industry": "Biotechnology: Laboratory Analytical Instruments",
-    "base": 8,
-    "mom": 1,
-    "share": 12.5,
-    "lift": 0.8778,
-    "z": -0.1408,
-    "median63": 9.6676,
-    "median21": 8.7505,
-    "pace": 5.5279,
-    "lift_then": 2.6708,
-    "dlift": -1.793,
-    "mom_list": [
-     [
-      "CTKB",
-      20.2465
-     ]
-    ],
+    "base": 7,
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -1.094,
+    "median63": 8.0896,
+    "median21": 8.6834,
+    "pace": 5.9868,
+    "lift_then": 0.0,
+    "dlift": 0.0,
+    "mom_list": [],
     "members": null
    },
    {
     "industry": "Biotechnology: Pharmaceutical Preparations",
-    "base": 149,
-    "mom": 35,
-    "share": 23.4899,
-    "lift": 1.6496,
-    "z": 3.2312,
-    "median63": 2.5794,
-    "median21": 9.7492,
-    "pace": 8.8894,
-    "lift_then": 1.2993,
-    "dlift": 0.3503,
+    "base": 146,
+    "mom": 33,
+    "share": 22.6027,
+    "lift": 1.5481,
+    "z": 2.7382,
+    "median63": 3.2822,
+    "median21": 10.2372,
+    "pace": 9.1431,
+    "lift_then": 1.4715,
+    "dlift": 0.0765,
     "mom_list": [
      [
       "XERS",
-      141.6859
+      140.6467
      ],
      [
       "VRDN",
-      88.6608
+      91.3672
+     ],
+     [
+      "AVRX",
+      80.4979
      ],
      [
       "SLN",
-      72.98
-     ],
-     [
-      "CBIO",
-      65.9619
-     ],
-     [
-      "BRVE",
-      64.6785
+      72.7194
      ],
      [
       "DMRA",
-      61.7906
+      68.3953
      ],
      [
       "ALKS",
-      55.2338
+      57.3463
+     ],
+     [
+      "BRVE",
+      53.0755
+     ],
+     [
+      "CBIO",
+      52.8541
      ],
      [
       "BHC",
-      54.2907
-     ],
-     [
-      "IRWD",
-      53.3958
+      52.1891
      ],
      [
       "GMAB",
-      51.2518
+      51.8849
      ],
      [
       "XNCR",
-      48.5573
+      48.31
      ],
      [
-      "INSM",
-      43.713
+      "IRWD",
+      46.37
      ],
      [
       "XENE",
-      40.5635
+      44.4201
      ],
      [
-      "SMMT",
-      38.6018
-     ],
-     [
-      "KNSA",
-      37.1188
-     ],
-     [
-      "BBIO",
-      35.1088
-     ],
-     [
-      "TRAX",
-      34.5608
-     ],
-     [
-      "MANE",
-      31.7844
+      "INSM",
+      43.5271
      ],
      [
       "ERAS",
-      30.7279
+      40.839
+     ],
+     [
+      "SMMT",
+      38.1763
+     ],
+     [
+      "KNSA",
+      37.9863
+     ],
+     [
+      "BBIO",
+      35.124
+     ],
+     [
+      "TRAX",
+      34.8609
+     ],
+     [
+      "MANE",
+      32.4408
      ],
      [
       "RYTM",
-      30.171
-     ],
-     [
-      "RARE",
-      29.5699
+      30.2321
      ],
      [
       "REGN",
-      28.7309
-     ],
-     [
-      "ARQT",
-      27.9757
-     ],
-     [
-      "SNY",
-      27.6524
-     ],
-     [
-      "STOK",
-      27.0777
-     ],
-     [
-      "AVLN",
-      25.851
-     ],
-     [
-      "IRON",
-      25.087
+      30.1215
      ],
      [
       "KRSA",
-      24.582
+      29.7833
      ],
      [
-      "ETON",
-      23.8266
+      "SNY",
+      29.1647
      ],
      [
-      "MBX",
-      22.9228
-     ],
-     [
-      "AMPH",
-      22.0753
+      "STOK",
+      28.4182
      ],
      [
       "ANRO",
-      21.6
+      27.8909
+     ],
+     [
+      "ARQT",
+      27.5209
+     ],
+     [
+      "RARE",
+      26.6801
+     ],
+     [
+      "IRON",
+      25.2383
      ],
      [
       "MIRM",
-      21.4398
+      22.8952
      ],
      [
-      "COLL",
-      20.8463
+      "IRD",
+      22.7743
      ],
      [
-      "PRGO",
-      20.0867
+      "ETON",
+      21.8126
+     ],
+     [
+      "AMPH",
+      21.4343
      ]
     ],
     "members": null
    },
    {
-    "industry": "Books",
+    "industry": "Blank Checks",
     "base": 3,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -3.3508,
-    "median21": 0.0434,
-    "pace": 1.1603,
+    "z": -0.7162,
+    "median63": -0.917,
+    "median21": 0.6292,
+    "pace": 0.9349,
+    "lift_then": 0.0,
+    "dlift": 0.0,
+    "mom_list": [],
+    "members": null
+   },
+   {
+    "industry": "Books",
+    "base": 1,
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -0.4135,
+    "median63": 6.6079,
+    "median21": 0.4745,
+    "pace": -1.7281,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -645,79 +626,65 @@
    {
     "industry": "Broadcasting",
     "base": 11,
-    "mom": 8,
-    "share": 72.7273,
-    "lift": 5.1074,
-    "z": 5.551,
-    "median63": 25.6206,
-    "median21": 16.441,
-    "pace": 7.9008,
+    "mom": 7,
+    "share": 63.6364,
+    "lift": 4.3585,
+    "z": 4.6057,
+    "median63": 24.6973,
+    "median21": 16.6106,
+    "pace": 8.3781,
     "lift_then": 0.0,
-    "dlift": 5.1074,
+    "dlift": 4.3585,
     "mom_list": [
      [
       "GTN",
-      74.8908
+      69.6507
      ],
      [
       "SBGI",
-      40.9479
+      38.3838
      ],
      [
       "EVC",
-      29.9492
+      28.1726
      ],
      [
       "TME",
-      27.9805
-     ],
-     [
-      "VSNT",
-      25.6659
-     ],
-     [
-      "NXST",
-      25.6206
+      26.399
      ],
      [
       "SIRI",
-      24.6575
+      26.1416
+     ],
+     [
+      "VSNT",
+      24.6973
      ],
      [
       "SPOT",
-      21.2226
+      20.0509
      ]
     ],
     "members": null
    },
    {
     "industry": "Building Materials",
-    "base": 6,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -0.9981,
-    "median63": -6.0749,
-    "median21": -1.4985,
-    "pace": 0.5265,
+    "base": 5,
+    "mom": 1,
+    "share": 20.0,
+    "lift": 1.3698,
+    "z": 0.3419,
+    "median63": -4.6877,
+    "median21": -1.2931,
+    "pace": 0.2695,
     "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
-    "members": null
-   },
-   {
-    "industry": "Building Products",
-    "base": 1,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -0.4075,
-    "median63": -2.609,
-    "median21": -8.1617,
-    "pace": -7.292,
-    "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
+    "dlift": 1.3698,
+    "mom_list": [
+     [
+      "AMRZ",
+      20.9762
+     ]
+    ],
     "members": null
    },
    {
@@ -726,10 +693,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": 12.4023,
-    "median21": 4.8018,
-    "pace": 0.6677,
+    "z": -0.7162,
+    "median63": 13.1572,
+    "median21": 5.5374,
+    "pace": 1.1517,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -737,136 +704,144 @@
    },
    {
     "industry": "Business Services",
-    "base": 47,
-    "mom": 14,
-    "share": 29.7872,
-    "lift": 2.0919,
-    "z": 3.0502,
-    "median63": 7.4883,
-    "median21": 6.0711,
-    "pace": 3.575,
-    "lift_then": 0.9092,
-    "dlift": 1.1827,
+    "base": 43,
+    "mom": 16,
+    "share": 37.2093,
+    "lift": 2.5485,
+    "z": 4.1985,
+    "median63": 10.1144,
+    "median21": 7.309,
+    "pace": 3.9375,
+    "lift_then": 0.4996,
+    "dlift": 2.0488,
     "mom_list": [
      [
       "RDWR",
-      53.7122
+      55.979
      ],
      [
       "RSKD",
-      52.9412
-     ],
-     [
-      "QNST",
-      49.1597
+      48.5994
      ],
      [
       "MAX",
-      47.0714
+      45.8999
      ],
      [
-      "MBGL",
-      34.6398
-     ],
-     [
-      "CART",
-      31.122
+      "QNST",
+      45.3081
      ],
      [
       "RELY",
-      31.1045
+      35.6612
+     ],
+     [
+      "MBGL",
+      34.7458
+     ],
+     [
+      "CART",
+      30.7495
      ],
      [
       "FLYW",
-      30.3084
+      30.0712
      ],
      [
       "EXLS",
-      28.9693
-     ],
-     [
-      "AMTM",
-      28.7671
+      28.8544
      ],
      [
       "RELX",
-      27.9049
+      27.7243
+     ],
+     [
+      "AMTM",
+      26.0781
      ],
      [
       "ACN",
-      21.9213
+      21.9976
      ],
      [
       "V",
-      21.3543
+      21.9186
      ],
      [
       "BR",
-      20.3548
+      20.52
+     ],
+     [
+      "PAY",
+      20.4007
+     ],
+     [
+      "MA",
+      20.2618
      ]
     ],
     "members": null
    },
    {
     "industry": "Cable & Other Pay Television Services",
-    "base": 8,
-    "mom": 4,
-    "share": 50.0,
-    "lift": 3.5114,
-    "z": 2.8944,
-    "median63": 24.4037,
-    "median21": 21.1454,
-    "pace": 13.0109,
+    "base": 7,
+    "mom": 5,
+    "share": 71.4286,
+    "lift": 4.8921,
+    "z": 4.2579,
+    "median63": 26.7773,
+    "median21": 23.7762,
+    "pace": 14.8505,
     "lift_then": 0.0,
-    "dlift": 3.5114,
+    "dlift": 4.8921,
     "mom_list": [
      [
       "CHTR",
-      50.6646
+      53.6575
      ],
      [
       "LBTYK",
-      31.6017
+      32.5758
      ],
      [
       "LBTYA",
-      29.9578
+      30.6962
      ],
      [
       "LILAK",
-      29.3839
+      26.7773
+     ],
+     [
+      "CMCSA",
+      20.1774
      ]
     ],
     "members": null
    },
    {
     "industry": "Catalog/Specialty Distribution",
-    "base": 10,
-    "mom": 4,
-    "share": 40.0,
-    "lift": 2.8091,
-    "z": 2.3311,
-    "median63": 9.1163,
-    "median21": 13.4007,
-    "pace": 10.3619,
-    "lift_then": 2.1366,
-    "dlift": 0.6725,
+    "base": 9,
+    "mom": 3,
+    "share": 33.3333,
+    "lift": 2.283,
+    "z": 1.5915,
+    "median63": 9.6161,
+    "median21": 14.2725,
+    "pace": 11.0671,
+    "lift_then": 2.3871,
+    "dlift": -0.1041,
     "mom_list": [
      [
       "CHWY",
-      46.5229
-     ],
-     [
-      "GCT",
-      31.7905
+      44.9596
      ],
      [
       "CPNG",
-      28.6415
+      27.0308
      ],
      [
       "CDW",
-      25.3284
+      26.4847
      ]
     ],
     "members": null
@@ -876,21 +851,21 @@
     "base": 10,
     "mom": 2,
     "share": 20.0,
-    "lift": 1.4045,
-    "z": 0.5213,
-    "median63": -6.2368,
-    "median21": -9.7545,
-    "pace": -7.6756,
-    "lift_then": 4.2733,
-    "dlift": -2.8687,
+    "lift": 1.3698,
+    "z": 0.4835,
+    "median63": -5.1537,
+    "median21": -8.9377,
+    "pace": -7.2198,
+    "lift_then": 4.2968,
+    "dlift": -2.927,
     "mom_list": [
      [
       "ANF",
-      37.1418
+      42.4801
      ],
      [
       "AEO",
-      20.9799
+      21.2312
      ]
     ],
     "members": null
@@ -901,10 +876,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.9111,
-    "median63": -13.4889,
-    "median21": 11.3129,
-    "pace": 15.8092,
+    "z": -0.9246,
+    "median63": -12.3603,
+    "median21": 13.5904,
+    "pace": 17.7104,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -912,24 +887,24 @@
    },
    {
     "industry": "Commercial Banks",
-    "base": 15,
+    "base": 17,
     "mom": 2,
-    "share": 13.3333,
-    "lift": 0.9364,
-    "z": -0.1004,
-    "median63": -14.8936,
-    "median21": 1.5302,
-    "pace": 6.4947,
+    "share": 11.7647,
+    "lift": 0.8058,
+    "z": -0.3311,
+    "median63": -13.6682,
+    "median21": 2.3039,
+    "pace": 6.86,
     "lift_then": 0.0,
-    "dlift": 0.9364,
+    "dlift": 0.8058,
     "mom_list": [
      [
       "IBN",
-      31.8882
+      31.924
      ],
      [
       "HDB",
-      24.0456
+      23.8701
      ]
     ],
     "members": null
@@ -939,25 +914,25 @@
     "base": 5,
     "mom": 3,
     "share": 60.0,
-    "lift": 4.2136,
-    "z": 2.9281,
-    "median63": 22.7286,
-    "median21": 44.1086,
-    "pace": 36.5324,
-    "lift_then": 4.2733,
-    "dlift": -0.0596,
+    "lift": 4.1094,
+    "z": 2.8749,
+    "median63": 23.1702,
+    "median21": 44.6271,
+    "pace": 36.9037,
+    "lift_then": 4.2968,
+    "dlift": -0.1874,
     "mom_list": [
      [
       "ATEN",
-      69.3832
+      73.757
      ],
      [
       "EXTR",
-      49.6142
+      50.7036
      ],
      [
       "CSCO",
-      22.7286
+      23.1702
      ]
     ],
     "members": null
@@ -967,213 +942,193 @@
     "base": 6,
     "mom": 1,
     "share": 16.6667,
-    "lift": 1.1705,
-    "z": 0.1701,
-    "median63": -1.3941,
-    "median21": 16.8312,
-    "pace": 17.2959,
+    "lift": 1.1415,
+    "z": 0.1433,
+    "median63": -2.4759,
+    "median21": 19.6557,
+    "pace": 20.481,
     "lift_then": 0.0,
-    "dlift": 1.1705,
+    "dlift": 1.1415,
     "mom_list": [
      [
       "IBM",
-      20.6221
+      20.33
      ]
     ],
     "members": null
    },
    {
     "industry": "Computer Software: Prepackaged Software",
-    "base": 110,
-    "mom": 35,
-    "share": 31.8182,
-    "lift": 2.2345,
-    "z": 5.2758,
-    "median63": 5.7264,
-    "median21": 4.8165,
-    "pace": 2.9078,
-    "lift_then": 3.6905,
-    "dlift": -1.456,
+    "base": 109,
+    "mom": 33,
+    "share": 30.2752,
+    "lift": 2.0735,
+    "z": 4.6344,
+    "median63": 2.8749,
+    "median21": 3.288,
+    "pace": 2.3297,
+    "lift_then": 3.5479,
+    "dlift": -1.4743,
     "mom_list": [
      [
       "NTSK",
-      109.4238
+      110.1239
      ],
      [
       "GDYN",
-      103.2468
+      96.7532
      ],
      [
       "BRZE",
-      80.7112
+      80.1314
      ],
      [
       "NAVN",
-      63.6317
+      64.5982
      ],
      [
       "BB",
-      56.2053
-     ],
-     [
-      "RPD",
-      54.2399
+      56.9212
      ],
      [
       "RBLX",
-      53.9702
+      56.6646
      ],
      [
       "TENB",
-      50.759
+      52.5531
      ],
      [
       "APPN",
-      49.9473
+      50.0527
+     ],
+     [
+      "RPD",
+      46.6005
      ],
      [
       "VERX",
-      49.0614
-     ],
-     [
-      "PCOR",
-      47.6107
+      45.4778
      ],
      [
       "AVPT",
-      46.0366
+      45.122
      ],
      [
-      "YOU",
-      44.6787
-     ],
-     [
-      "VIA",
-      42.8571
+      "PCOR",
+      44.0658
      ],
      [
       "S",
-      41.1618
+      42.4066
      ],
      [
-      "AMPL",
-      41.076
+      "VIA",
+      41.9431
      ],
      [
       "BOX",
-      40.1404
-     ],
-     [
-      "PRCH",
-      39.7953
+      40.3541
      ],
      [
       "PTC",
-      39.7863
+      39.9074
      ],
      [
-      "IQMX",
-      39.2614
+      "PRCH",
+      38.3805
+     ],
+     [
+      "AMPL",
+      37.4773
+     ],
+     [
+      "YOU",
+      36.1182
      ],
      [
       "BILL",
-      34.277
+      34.3206
      ],
      [
-      "SAIL",
-      29.0986
-     ],
-     [
-      "NABL",
-      27.9518
-     ],
-     [
-      "ZETA",
-      27.7274
+      "IQMX",
+      32.3615
      ],
      [
       "CHKP",
-      26.7215
+      31.0995
+     ],
+     [
+      "SAIL",
+      29.659
      ],
      [
       "QLYS",
-      25.6724
+      27.6314
      ],
      [
       "FROG",
-      25.398
-     ],
-     [
-      "CERT",
-      24.537
-     ],
-     [
-      "GEN",
-      23.8658
+      27.2068
      ],
      [
       "SHOP",
-      23.6546
+      25.3899
+     ],
+     [
+      "ZETA",
+      23.5314
      ],
      [
       "PCTY",
-      23.4991
+      23.2762
      ],
      [
-      "TYL",
-      22.819
+      "GEN",
+      22.8746
+     ],
+     [
+      "CERT",
+      22.5694
      ],
      [
       "RBRK",
-      21.4589
+      22.2203
      ],
      [
       "CVLT",
-      20.4577
+      21.8363
      ],
      [
       "ALRM",
-      20.3187
+      20.1312
      ]
     ],
     "members": null
    },
    {
     "industry": "Computer Software: Programming Data Processing",
-    "base": 34,
-    "mom": 6,
-    "share": 17.6471,
-    "lift": 1.2393,
-    "z": 0.5686,
-    "median63": -0.7521,
-    "median21": 12.3294,
-    "pace": 12.5801,
-    "lift_then": 1.2568,
-    "dlift": -0.0175,
+    "base": 29,
+    "mom": 3,
+    "share": 10.3448,
+    "lift": 0.7085,
+    "z": -0.649,
+    "median63": -1.8653,
+    "median21": 12.2571,
+    "pace": 12.8789,
+    "lift_then": 0.7408,
+    "dlift": -0.0323,
     "mom_list": [
      [
       "BMBL",
-      125.3731
-     ],
-     [
-      "ZIP",
-      109.4972
+      124.6269
      ],
      [
       "APP",
-      57.843
-     ],
-     [
-      "PUBM",
-      39.5016
+      57.4909
      ],
      [
       "MGNI",
-      33.2086
-     ],
-     [
-      "TTD",
-      21.6877
+      30.9227
      ]
     ],
     "members": null
@@ -1183,39 +1138,39 @@
     "base": 7,
     "mom": 3,
     "share": 42.8571,
-    "lift": 3.0097,
-    "z": 2.1667,
-    "median63": 10.0649,
-    "median21": 43.5629,
-    "pace": 40.2079,
+    "lift": 2.9353,
+    "z": 2.1172,
+    "median63": 11.5643,
+    "median21": 44.6464,
+    "pace": 40.7916,
     "lift_then": 0.0,
-    "dlift": 3.0097,
+    "dlift": 2.9353,
     "mom_list": [
      [
       "IMMR",
-      27.9512
-     ],
-     [
-      "EVLV",
-      26.2295
+      28.3582
      ],
      [
       "PANW",
-      25.3191
+      26.2649
+     ],
+     [
+      "EVLV",
+      20.9016
      ]
     ],
     "members": null
    },
    {
     "industry": "Construction/Ag Equipment/Trucks",
-    "base": 6,
+    "base": 5,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.9981,
-    "median63": -21.3636,
-    "median21": 12.7014,
-    "pace": 19.8226,
+    "z": -0.9246,
+    "median63": -27.785,
+    "median21": 14.879,
+    "pace": 24.1407,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1224,23 +1179,19 @@
    {
     "industry": "Consumer Electronics/Appliances",
     "base": 10,
-    "mom": 2,
-    "share": 20.0,
-    "lift": 1.4045,
-    "z": 0.5213,
-    "median63": 5.236,
-    "median21": 9.0672,
-    "pace": 7.3219,
+    "mom": 1,
+    "share": 10.0,
+    "lift": 0.6849,
+    "z": -0.412,
+    "median63": 6.2037,
+    "median21": 10.4578,
+    "pace": 8.3899,
     "lift_then": 0.0,
-    "dlift": 1.4045,
+    "dlift": 0.6849,
     "mom_list": [
      [
       "SN",
-      39.9252
-     ],
-     [
-      "SONO",
-      20.2924
+      45.2074
      ]
     ],
     "members": null
@@ -1251,10 +1202,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -4.7648,
-    "median21": 2.9357,
-    "pace": 4.524,
+    "z": -0.5848,
+    "median63": -3.7118,
+    "median21": 4.2712,
+    "pace": 5.5085,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1265,21 +1216,21 @@
     "base": 4,
     "mom": 2,
     "share": 50.0,
-    "lift": 3.5114,
-    "z": 2.0466,
-    "median63": 9.7051,
-    "median21": 8.7488,
-    "pace": 5.5137,
-    "lift_then": 5.3416,
-    "dlift": -1.8302,
+    "lift": 3.4245,
+    "z": 2.005,
+    "median63": 8.838,
+    "median21": 2.4805,
+    "pace": -0.4655,
+    "lift_then": 5.3711,
+    "dlift": -1.9466,
     "mom_list": [
      [
       "FOSL",
-      36.7909
+      23.1767
      ],
      [
       "VSTS",
-      20.9084
+      20.0433
      ]
     ],
     "members": null
@@ -1290,10 +1241,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.3514,
-    "median63": 0.996,
-    "median21": -2.8543,
-    "pace": -3.1863,
+    "z": -1.3714,
+    "median63": 1.642,
+    "median21": -1.6867,
+    "pace": -2.2341,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1302,77 +1253,81 @@
    {
     "industry": "Department/Specialty Retail Stores",
     "base": 12,
-    "mom": 2,
-    "share": 16.6667,
-    "lift": 1.1705,
-    "z": 0.2406,
-    "median63": 9.6784,
-    "median21": -4.428,
-    "pace": -7.6541,
-    "lift_then": 3.5611,
-    "dlift": -2.3906,
+    "mom": 3,
+    "share": 25.0,
+    "lift": 1.7122,
+    "z": 1.0202,
+    "median63": 9.5298,
+    "median21": -4.319,
+    "pace": -7.4956,
+    "lift_then": 3.5807,
+    "dlift": -1.8685,
     "mom_list": [
      [
-      "DLTR",
-      29.9222
+      "KSS",
+      33.216
      ],
      [
-      "KSS",
-      28.7559
+      "DLTR",
+      30.8413
+     ],
+     [
+      "OLLI",
+      20.7602
      ]
     ],
     "members": null
    },
    {
     "industry": "Diversified Commercial Services",
-    "base": 18,
+    "base": 17,
     "mom": 6,
-    "share": 33.3333,
-    "lift": 2.3409,
-    "z": 2.3181,
-    "median63": 13.3325,
-    "median21": 6.7967,
-    "pace": 2.3526,
-    "lift_then": 2.374,
-    "dlift": -0.0331,
+    "share": 35.2941,
+    "lift": 2.4173,
+    "z": 2.4163,
+    "median63": 17.4119,
+    "median21": 7.7718,
+    "pace": 1.9678,
+    "lift_then": 2.5276,
+    "dlift": -0.1103,
     "mom_list": [
      [
       "UPBD",
-      97.9362
+      88.4303
      ],
      [
       "ADT",
-      57.2555
+      57.4132
      ],
      [
       "PRG",
-      41.1218
+      40.564
      ],
      [
       "ABNB",
-      23.4189
+      22.7437
      ],
      [
       "APG",
-      21.3379
+      22.6071
      ],
      [
-      "FTDR",
-      20.8114
+      "AER",
+      20.8759
      ]
     ],
     "members": null
    },
    {
     "industry": "Diversified Financial Services",
-    "base": 2,
+    "base": 1,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -9.501,
-    "median21": 1.4214,
-    "pace": 4.5884,
+    "z": -0.4135,
+    "median63": -4.0183,
+    "median21": -0.8491,
+    "pace": 0.4904,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1384,10 +1339,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": -12.6988,
-    "median21": -7.7132,
-    "pace": -3.4803,
+    "z": -0.4135,
+    "median63": -10.1964,
+    "median21": -5.068,
+    "pace": -1.6692,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1395,16 +1350,16 @@
    },
    {
     "industry": "EDP Services",
-    "base": 55,
-    "mom": 16,
-    "share": 29.0909,
-    "lift": 2.043,
-    "z": 3.1518,
-    "median63": 8.9023,
-    "median21": 13.1204,
-    "pace": 10.153,
-    "lift_then": 1.5827,
-    "dlift": 0.4603,
+    "base": 56,
+    "mom": 17,
+    "share": 30.3571,
+    "lift": 2.0792,
+    "z": 3.3392,
+    "median63": 8.6405,
+    "median21": 12.0565,
+    "pace": 9.1763,
+    "lift_then": 1.5346,
+    "dlift": 0.5446,
     "mom_list": [
      [
       "TLS",
@@ -1412,131 +1367,139 @@
      ],
      [
       "LFTO",
-      112.5544
+      110.752
      ],
      [
       "CARS",
-      63.5749
+      64.2512
      ],
      [
-      "IA",
-      53.9989
+      "BNAI",
+      47.1495
      ],
      [
       "OSPN",
-      48.0289
-     ],
-     [
-      "KD",
-      43.6003
-     ],
-     [
-      "EPAM",
-      42.8403
+      45.8634
      ],
      [
       "HNGE",
-      42.5119
+      42.111
+     ],
+     [
+      "EPAM",
+      41.5864
+     ],
+     [
+      "IA",
+      40.8163
      ],
      [
       "HAWK",
-      40.3032
+      38.6608
      ],
      [
-      "DXC",
-      36.8566
+      "KD",
+      38.5632
      ],
      [
       "ZS",
-      31.8443
+      33.9426
      ],
      [
-      "PSN",
-      29.9635
+      "DXC",
+      29.6875
      ],
      [
       "PERI",
       29.0509
      ],
      [
-      "QNT",
-      25.6436
-     ],
-     [
-      "VRSK",
-      22.6106
+      "PSN",
+      27.3391
      ],
      [
       "PAYS",
-      21.4286
+      25.6511
+     ],
+     [
+      "QNT",
+      24.9052
+     ],
+     [
+      "VRSK",
+      23.6787
      ]
     ],
     "members": null
    },
    {
     "industry": "Electric Utilities: Central",
-    "base": 34,
-    "mom": 3,
-    "share": 8.8235,
-    "lift": 0.6197,
-    "z": -0.9037,
-    "median63": 6.1274,
-    "median21": 0.7756,
-    "pace": -1.2669,
+    "base": 32,
+    "mom": 4,
+    "share": 12.5,
+    "lift": 0.8561,
+    "z": -0.3365,
+    "median63": 7.2965,
+    "median21": 0.5178,
+    "pace": -1.9144,
     "lift_then": 0.0,
-    "dlift": 0.6197,
+    "dlift": 0.8561,
     "mom_list": [
      [
       "TLN",
-      40.3376
+      45.6816
      ],
      [
       "TAC",
-      29.0377
+      30.3766
      ],
      [
       "BEPC",
-      24.846
+      22.7926
+     ],
+     [
+      "EIX",
+      20.2766
      ]
     ],
     "members": null
    },
    {
     "industry": "Electrical Products",
-    "base": 18,
+    "base": 15,
     "mom": 1,
-    "share": 5.5556,
-    "lift": 0.3902,
-    "z": -1.0543,
-    "median63": -17.0915,
-    "median21": 13.8669,
-    "pace": 19.564,
+    "share": 6.6667,
+    "lift": 0.4566,
+    "z": -0.8702,
+    "median63": -19.0184,
+    "median21": 14.1585,
+    "pace": 20.4979,
     "lift_then": 0.0,
-    "dlift": 0.3902,
+    "dlift": 0.4566,
     "mom_list": [
      [
       "VLTO",
-      20.9116
+      21.3183
      ]
     ],
     "members": null
    },
    {
     "industry": "Electronic Components",
-    "base": 14,
+    "base": 13,
     "mom": 1,
-    "share": 7.1429,
-    "lift": 0.5016,
-    "z": -0.7598,
-    "median63": -24.3176,
-    "median21": 17.9714,
-    "pace": 26.0773,
+    "share": 7.6923,
+    "lift": 0.5268,
+    "z": -0.7054,
+    "median63": -23.4478,
+    "median21": 27.6761,
+    "pace": 35.4921,
     "lift_then": 0.0,
-    "dlift": 0.5016,
+    "dlift": 0.5268,
     "mom_list": [
      [
       "P",
-      24.5508
+      26.9403
      ]
     ],
     "members": null
@@ -1547,25 +1510,25 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": -15.124,
-    "median21": -22.9557,
-    "pace": -17.9144,
-    "lift_then": 21.3663,
-    "dlift": -21.3663,
+    "z": -0.4135,
+    "median63": -11.5703,
+    "median21": -19.7299,
+    "pace": -15.8732,
+    "lift_then": 21.4842,
+    "dlift": -21.4842,
     "mom_list": [],
     "members": null
    },
    {
     "industry": "Engineering & Construction",
-    "base": 6,
+    "base": 2,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.9981,
-    "median63": -7.2305,
-    "median21": 15.0507,
-    "pace": 17.4609,
+    "z": -0.5848,
+    "median63": -9.0076,
+    "median21": 22.7422,
+    "pace": 25.7447,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1573,14 +1536,14 @@
    },
    {
     "industry": "Environmental Services",
-    "base": 6,
+    "base": 5,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.9981,
-    "median63": 12.0227,
-    "median21": -1.908,
-    "pace": -5.9156,
+    "z": -0.9246,
+    "median63": 14.434,
+    "median21": -2.2661,
+    "pace": -7.0774,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1592,10 +1555,25 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.1525,
-    "median63": -14.8758,
-    "median21": 5.1914,
-    "pace": 10.15,
+    "z": -1.1695,
+    "median63": -13.5534,
+    "median21": 4.2809,
+    "pace": 8.7987,
+    "lift_then": 0.0,
+    "dlift": 0.0,
+    "mom_list": [],
+    "members": null
+   },
+   {
+    "industry": "Finance Companies",
+    "base": 1,
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -0.4135,
+    "median63": -14.8691,
+    "median21": -9.9668,
+    "pace": -5.0104,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1607,10 +1585,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.9981,
-    "median63": -2.1579,
-    "median21": 0.359,
-    "pace": 1.0783,
+    "z": -1.0128,
+    "median63": -5.0528,
+    "median21": 4.0625,
+    "pace": 5.7467,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1618,36 +1596,36 @@
    },
    {
     "industry": "Finance: Consumer Services",
-    "base": 46,
+    "base": 42,
     "mom": 5,
-    "share": 10.8696,
-    "lift": 0.7633,
-    "z": -0.654,
-    "median63": -10.5737,
-    "median21": 3.6055,
-    "pace": 7.1301,
+    "share": 11.9048,
+    "lift": 0.8154,
+    "z": -0.4948,
+    "median63": -16.0795,
+    "median21": 6.6513,
+    "pace": 12.0111,
     "lift_then": 0.0,
-    "dlift": 0.7633,
+    "dlift": 0.8154,
     "mom_list": [
      [
       "GPGI",
-      43.1063
+      44.103
      ],
      [
       "SEZL",
-      39.246
-     ],
-     [
-      "RKT",
-      29.0535
+      33.7543
      ],
      [
       "WD",
-      28.842
+      29.816
      ],
      [
       "CHYM",
-      25.737
+      28.2124
+     ],
+     [
+      "RKT",
+      26.4198
      ]
     ],
     "members": null
@@ -1658,10 +1636,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.9111,
-    "median63": 0.4311,
-    "median21": 5.0173,
-    "pace": 4.8736,
+    "z": -0.9246,
+    "median63": 0.1916,
+    "median21": 4.7669,
+    "pace": 4.703,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1672,45 +1650,45 @@
     "base": 6,
     "mom": 1,
     "share": 16.6667,
-    "lift": 1.1705,
-    "z": 0.1701,
-    "median63": 6.7432,
-    "median21": -0.2968,
-    "pace": -2.5446,
-    "lift_then": 3.5611,
-    "dlift": -2.3906,
+    "lift": 1.1415,
+    "z": 0.1433,
+    "median63": 6.5314,
+    "median21": -0.0862,
+    "pace": -2.2633,
+    "lift_then": 3.5807,
+    "dlift": -2.4392,
     "mom_list": [
      [
       "TBBB",
-      25.4978
+      25.9037
      ]
     ],
     "members": null
    },
    {
     "industry": "Food Distributors",
-    "base": 6,
+    "base": 5,
     "mom": 3,
-    "share": 50.0,
-    "lift": 3.5114,
-    "z": 2.5066,
-    "median63": 19.7164,
-    "median21": 3.6286,
-    "pace": -2.9436,
+    "share": 60.0,
+    "lift": 4.1094,
+    "z": 2.8749,
+    "median63": 22.9651,
+    "median21": 3.1031,
+    "pace": -4.552,
     "lift_then": 0.0,
-    "dlift": 3.5114,
+    "dlift": 4.1094,
     "mom_list": [
      [
-      "UNFI",
-      24.6914
+      "DPZ",
+      25.544
      ],
      [
-      "DPZ",
-      23.1724
+      "UNFI",
+      25.3315
      ],
      [
       "PFGC",
-      22.2712
+      22.9651
      ]
     ],
     "members": null
@@ -1721,10 +1699,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.815,
-    "median63": 7.5291,
-    "median21": -5.0377,
-    "pace": -7.5474,
+    "z": -0.827,
+    "median63": 8.7772,
+    "median21": -3.9483,
+    "pace": -6.874,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1735,17 +1713,17 @@
     "base": 6,
     "mom": 1,
     "share": 16.6667,
-    "lift": 1.1705,
-    "z": 0.1701,
-    "median63": 14.3278,
-    "median21": -5.6625,
-    "pace": -10.4384,
-    "lift_then": 3.5611,
-    "dlift": -2.3906,
+    "lift": 1.1415,
+    "z": 0.1433,
+    "median63": 14.7977,
+    "median21": -2.5006,
+    "pace": -7.4331,
+    "lift_then": 3.5807,
+    "dlift": -2.4392,
     "mom_list": [
      [
       "VFC",
-      28.6243
+      30.3254
      ]
     ],
     "members": null
@@ -1753,48 +1731,53 @@
    {
     "industry": "General Bldg Contractors - Nonresidential Bldgs",
     "base": 1,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -0.4075,
-    "median63": 19.5353,
-    "median21": 15.8814,
-    "pace": 9.3696,
+    "mom": 1,
+    "share": 100.0,
+    "lift": 6.849,
+    "z": 2.4185,
+    "median63": 20.9341,
+    "median21": 17.2374,
+    "pace": 10.2594,
     "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
+    "dlift": 6.849,
+    "mom_list": [
+     [
+      "TPC",
+      20.9341
+     ]
+    ],
     "members": null
    },
    {
     "industry": "Home Furnishings",
-    "base": 9,
+    "base": 8,
     "mom": 1,
-    "share": 11.1111,
-    "lift": 0.7803,
-    "z": -0.2686,
-    "median63": -18.403,
-    "median21": -4.2967,
-    "pace": 1.8376,
+    "share": 12.5,
+    "lift": 0.8561,
+    "z": -0.1683,
+    "median63": -15.6339,
+    "median21": -6.9345,
+    "pace": -1.7233,
     "lift_then": 0.0,
-    "dlift": 0.7803,
+    "dlift": 0.8561,
     "mom_list": [
      [
       "CODI",
-      20.5286
+      23.8767
      ]
     ],
     "members": null
    },
    {
     "industry": "Homebuilding",
-    "base": 16,
+    "base": 13,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.6299,
-    "median63": -18.7493,
-    "median21": -11.4105,
-    "pace": -5.1607,
+    "z": -1.4908,
+    "median63": -12.6527,
+    "median21": -11.0384,
+    "pace": -6.8209,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1805,145 +1788,149 @@
     "base": 12,
     "mom": 5,
     "share": 41.6667,
-    "lift": 2.9261,
-    "z": 2.7188,
-    "median63": 14.5851,
-    "median21": 10.0891,
-    "pace": 5.2274,
-    "lift_then": 3.5611,
-    "dlift": -0.6349,
+    "lift": 2.8537,
+    "z": 2.6552,
+    "median63": 15.0767,
+    "median21": 10.9182,
+    "pace": 5.8926,
+    "lift_then": 3.5807,
+    "dlift": -0.727,
     "mom_list": [
      [
       "SGRY",
-      85.5082
+      91.2088
      ],
      [
       "ARDT",
-      67.0113
+      68.609
      ],
      [
       "PACS",
-      22.704
-     ],
-     [
-      "HCSG",
-      20.9412
+      25.2862
      ],
      [
       "THC",
-      20.5155
+      21.428
+     ],
+     [
+      "HCSG",
+      21.0353
      ]
     ],
     "members": null
    },
    {
     "industry": "Hotels/Resorts",
-    "base": 23,
+    "base": 22,
     "mom": 4,
-    "share": 17.3913,
-    "lift": 1.2213,
-    "z": 0.4325,
-    "median63": 11.3327,
-    "median21": -0.9204,
-    "pace": -4.698,
+    "share": 18.1818,
+    "lift": 1.2453,
+    "z": 0.4757,
+    "median63": 9.7326,
+    "median21": -1.3845,
+    "pace": -4.6287,
     "lift_then": 0.0,
-    "dlift": 1.2213,
+    "dlift": 1.2453,
     "mom_list": [
      [
       "OSW",
-      37.2866
+      35.9389
      ],
      [
       "PLNT",
-      34.4146
+      34.9024
      ],
      [
       "TNL",
-      24.8692
+      25.6618
      ],
      [
       "HTHT",
-      24.6143
+      24.0299
      ]
     ],
     "members": null
    },
    {
     "industry": "Industrial Machinery/Components",
-    "base": 85,
+    "base": 83,
     "mom": 10,
-    "share": 11.7647,
-    "lift": 0.8262,
-    "z": -0.6529,
-    "median63": -4.5205,
-    "median21": 8.0646,
-    "pace": 9.5715,
-    "lift_then": 1.2568,
-    "dlift": -0.4306,
+    "share": 12.0482,
+    "lift": 0.8252,
+    "z": -0.6586,
+    "median63": -2.5705,
+    "median21": 9.3943,
+    "pace": 10.2511,
+    "lift_then": 1.2942,
+    "dlift": -0.469,
     "mom_list": [
      [
       "CRCT",
-      77.4194
+      80.3056
      ],
      [
       "AZTA",
-      46.2012
+      47.2279
      ],
      [
       "VNT",
-      38.4738
+      40.1341
      ],
      [
       "CHPT",
-      38.3532
+      37.5948
      ],
      [
       "LYNX",
-      27.735
+      26.5023
      ],
      [
       "ALH",
-      26.8154
-     ],
-     [
-      "ENR",
-      23.9091
-     ],
-     [
-      "ROP",
-      23.5997
-     ],
-     [
-      "CAE",
-      21.7534
+      26.0085
      ],
      [
       "MIR",
-      21.7338
+      24.2369
+     ],
+     [
+      "ENR",
+      23.7273
+     ],
+     [
+      "CAE",
+      21.9992
+     ],
+     [
+      "ROP",
+      21.9129
      ]
     ],
     "members": null
    },
    {
     "industry": "Industrial Specialties",
-    "base": 13,
-    "mom": 2,
-    "share": 15.3846,
-    "lift": 1.0804,
-    "z": 0.1182,
-    "median63": 14.1175,
-    "median21": 2.5816,
-    "pace": -2.1242,
+    "base": 12,
+    "mom": 3,
+    "share": 25.0,
+    "lift": 1.7122,
+    "z": 1.0202,
+    "median63": 14.9446,
+    "median21": 4.6003,
+    "pace": -0.3813,
     "lift_then": 0.0,
-    "dlift": 1.0804,
+    "dlift": 1.7122,
     "mom_list": [
      [
       "ENOV",
-      54.2215
+      59.1557
+     ],
+     [
+      "CDRE",
+      21.8727
      ],
      [
       "EW",
-      21.8498
+      21.8268
      ]
     ],
     "members": null
@@ -1953,31 +1940,31 @@
     "base": 4,
     "mom": 1,
     "share": 25.0,
-    "lift": 1.7557,
-    "z": 0.6158,
-    "median63": 1.9121,
-    "median21": 6.3365,
-    "pace": 5.6992,
+    "lift": 1.7122,
+    "z": 0.589,
+    "median63": 2.7736,
+    "median21": 7.2712,
+    "pace": 6.3467,
     "lift_then": 0.0,
-    "dlift": 1.7557,
+    "dlift": 1.7122,
     "mom_list": [
      [
       "BCO",
-      20.0171
+      23.3232
      ]
     ],
     "members": null
    },
    {
     "industry": "Integrated oil Companies",
-    "base": 15,
+    "base": 14,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.5782,
-    "median63": -5.4431,
-    "median21": 0.0136,
-    "pace": 1.828,
+    "z": -1.5471,
+    "median63": -4.6855,
+    "median21": -0.2219,
+    "pace": 1.3399,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -1988,35 +1975,35 @@
     "base": 30,
     "mom": 2,
     "share": 6.6667,
-    "lift": 0.4682,
-    "z": -1.1869,
-    "median63": -11.7559,
-    "median21": 2.0573,
-    "pace": 5.976,
+    "lift": 0.4566,
+    "z": -1.2307,
+    "median63": -11.0587,
+    "median21": 2.8466,
+    "pace": 6.5328,
     "lift_then": 0.0,
-    "dlift": 0.4682,
+    "dlift": 0.4566,
     "mom_list": [
      [
       "CBOE",
-      38.3494
+      38.766
      ],
      [
       "TW",
-      24.8927
+      24.9327
      ]
     ],
     "members": null
    },
    {
     "industry": "Investment Managers",
-    "base": 29,
+    "base": 26,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -2.1943,
-    "median63": -7.3818,
-    "median21": 1.3722,
-    "pace": 3.8328,
+    "z": -2.1084,
+    "median63": -7.2554,
+    "median21": -0.1759,
+    "pace": 2.2425,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2024,14 +2011,14 @@
    },
    {
     "industry": "Life Insurance",
-    "base": 14,
+    "base": 13,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.5246,
-    "median63": -8.3135,
-    "median21": -5.7383,
-    "pace": -2.9671,
+    "z": -1.4908,
+    "median63": -6.766,
+    "median21": -6.2005,
+    "pace": -3.9452,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2039,14 +2026,14 @@
    },
    {
     "industry": "Major Banks",
-    "base": 79,
+    "base": 73,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -3.6217,
-    "median63": -13.2948,
-    "median21": -10.4762,
-    "pace": -6.0446,
+    "z": -3.5328,
+    "median63": -12.9389,
+    "median21": -9.1781,
+    "pace": -4.8651,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2054,56 +2041,56 @@
    },
    {
     "industry": "Major Chemicals",
-    "base": 24,
+    "base": 25,
     "mom": 2,
-    "share": 8.3333,
-    "lift": 0.5852,
-    "z": -0.828,
-    "median63": -8.9532,
-    "median21": -0.1903,
-    "pace": 2.7941,
+    "share": 8.0,
+    "lift": 0.5479,
+    "z": -0.9346,
+    "median63": -10.192,
+    "median21": 0.3719,
+    "pace": 3.7692,
     "lift_then": 0.0,
-    "dlift": 0.5852,
+    "dlift": 0.5479,
     "mom_list": [
      [
       "VVV",
-      29.0783
+      29.7739
      ],
      [
       "SOLS",
-      24.129
+      23.8358
      ]
     ],
     "members": null
    },
    {
     "industry": "Marine Transportation",
-    "base": 26,
+    "base": 27,
     "mom": 4,
-    "share": 15.3846,
-    "lift": 1.0804,
-    "z": 0.1671,
-    "median63": 5.6177,
-    "median21": 11.1846,
-    "pace": 9.3121,
-    "lift_then": 0.8218,
-    "dlift": 0.2586,
+    "share": 14.8148,
+    "lift": 1.0147,
+    "z": 0.0315,
+    "median63": 2.4408,
+    "median21": 12.0549,
+    "pace": 11.2412,
+    "lift_then": 0.0,
+    "dlift": 1.0147,
     "mom_list": [
      [
+      "NCT",
+      62.9834
+     ],
+     [
       "CCL",
-      40.0917
+      39.4495
      ],
      [
       "RCL",
-      34.0903
+      34.4377
      ],
      [
       "NCLH",
-      29.7602
-     ],
-     [
-      "VIK",
-      20.1993
+      30.3244
      ]
     ],
     "members": null
@@ -2113,17 +2100,17 @@
     "base": 5,
     "mom": 1,
     "share": 20.0,
-    "lift": 1.4045,
-    "z": 0.3686,
-    "median63": 8.3243,
-    "median21": -3.816,
-    "pace": -6.5908,
+    "lift": 1.3698,
+    "z": 0.3419,
+    "median63": 7.9624,
+    "median21": -2.0387,
+    "pace": -4.6928,
     "lift_then": 0.0,
-    "dlift": 1.4045,
+    "dlift": 1.3698,
     "mom_list": [
      [
       "TSN",
-      21.2033
+      22.8583
      ]
     ],
     "members": null
@@ -2134,10 +2121,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": 17.7096,
-    "median21": 0.5942,
-    "pace": -5.309,
+    "z": -0.7162,
+    "median63": 18.2413,
+    "median21": 1.0486,
+    "pace": -5.0319,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2146,35 +2133,31 @@
    {
     "industry": "Medical Specialities",
     "base": 25,
-    "mom": 5,
-    "share": 20.0,
-    "lift": 1.4045,
-    "z": 0.8242,
-    "median63": -2.49,
-    "median21": 6.9073,
-    "pace": 7.7373,
-    "lift_then": 1.7093,
-    "dlift": -0.3048,
+    "mom": 4,
+    "share": 16.0,
+    "lift": 1.0958,
+    "z": 0.1981,
+    "median63": -2.0539,
+    "median21": 5.459,
+    "pace": 6.1436,
+    "lift_then": 2.5781,
+    "dlift": -1.4823,
     "mom_list": [
      [
-      "TRUP",
-      71.6783
-     ],
-     [
       "CDNA",
-      58.6448
+      52.2187
      ],
      [
       "CON",
-      28.5714
+      30.756
      ],
      [
       "ACHC",
-      25.2192
+      27.5342
      ],
      [
       "LH",
-      24.6628
+      24.9128
      ]
     ],
     "members": null
@@ -2184,77 +2167,77 @@
     "base": 39,
     "mom": 10,
     "share": 25.641,
-    "lift": 1.8007,
-    "z": 2.0375,
-    "median63": 2.7566,
-    "median21": 4.1751,
-    "pace": 3.2562,
-    "lift_then": 2.7393,
-    "dlift": -0.9386,
+    "lift": 1.7562,
+    "z": 1.9525,
+    "median63": 4.2806,
+    "median21": 7.0375,
+    "pace": 5.6106,
+    "lift_then": 2.7544,
+    "dlift": -0.9982,
     "mom_list": [
      [
       "GKOS",
-      79.1387
+      82.064
      ],
      [
       "RCEL",
-      74.2466
+      76.7123
      ],
      [
       "SGHT",
-      71.1765
+      73.1765
      ],
      [
       "PRCT",
-      65.5058
-     ],
-     [
-      "EMBC",
-      35.8423
-     ],
-     [
-      "TFX",
-      34.9487
+      71.6971
      ],
      [
       "SIBN",
-      32.3656
+      36.5591
+     ],
+     [
+      "TFX",
+      35.0883
+     ],
+     [
+      "EMBC",
+      33.6918
      ],
      [
       "DCTH",
-      28.5088
+      26.1905
      ],
      [
       "HAE",
-      25.014
+      25.3511
      ],
      [
       "MDLN",
-      20.5248
+      21.4869
      ]
     ],
     "members": null
    },
    {
     "industry": "Medical/Nursing Services",
-    "base": 11,
+    "base": 10,
     "mom": 6,
-    "share": 54.5455,
-    "lift": 3.8306,
-    "z": 3.8254,
-    "median63": 21.2083,
-    "median21": 7.3806,
-    "pace": 0.3112,
-    "lift_then": 5.8272,
-    "dlift": -1.9966,
+    "share": 60.0,
+    "lift": 4.1094,
+    "z": 4.0657,
+    "median63": 24.0216,
+    "median21": 8.1522,
+    "pace": 0.145,
+    "lift_then": 6.4453,
+    "dlift": -2.3359,
     "mom_list": [
      [
       "PRVA",
-      40.1047
+      38.5864
      ],
      [
       "TDOC",
-      38.0098
+      37.3573
      ],
      [
       "AHCO",
@@ -2262,44 +2245,49 @@
      ],
      [
       "OPCH",
-      34.8329
-     ],
-     [
-      "LFST",
-      22.8477
+      34.8757
      ],
      [
       "BTSG",
-      21.2083
+      24.2022
+     ],
+     [
+      "LFST",
+      23.8411
      ]
     ],
     "members": null
    },
    {
     "industry": "Metal Fabrications",
-    "base": 16,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -1.6299,
-    "median63": -5.5214,
-    "median21": 11.1891,
-    "pace": 13.0296,
+    "base": 14,
+    "mom": 1,
+    "share": 7.1429,
+    "lift": 0.4892,
+    "z": -0.7902,
+    "median63": -9.9292,
+    "median21": 12.5645,
+    "pace": 15.8742,
     "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
+    "dlift": 0.4892,
+    "mom_list": [
+     [
+      "ELMT",
+      20.3596
+     ]
+    ],
     "members": null
    },
    {
     "industry": "Metal Mining",
-    "base": 13,
+    "base": 12,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.4692,
-    "median63": -29.8842,
-    "median21": 6.641,
-    "pace": 16.6024,
+    "z": -1.4324,
+    "median63": -29.7843,
+    "median21": 7.4163,
+    "pace": 17.3444,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2310,21 +2298,21 @@
     "base": 20,
     "mom": 2,
     "share": 10.0,
-    "lift": 0.7023,
-    "z": -0.5425,
-    "median63": 1.2484,
-    "median21": 15.6899,
-    "pace": 15.2738,
-    "lift_then": 1.0683,
-    "dlift": -0.366,
+    "lift": 0.6849,
+    "z": -0.5827,
+    "median63": -1.2778,
+    "median21": 17.5904,
+    "pace": 18.0163,
+    "lift_then": 1.0742,
+    "dlift": -0.3893,
     "mom_list": [
      [
       "ACM",
-      32.7095
+      32.3678
      ],
      [
       "LOAR",
-      27.1799
+      26.7243
      ]
     ],
     "members": null
@@ -2335,10 +2323,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.4115,
-    "median63": -28.2665,
-    "median21": 4.2289,
-    "pace": 13.6511,
+    "z": -1.4324,
+    "median63": -26.6815,
+    "median21": 4.936,
+    "pace": 13.8298,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2346,14 +2334,14 @@
    },
    {
     "industry": "Misc Corporate Leasing Services",
-    "base": 4,
+    "base": 2,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.815,
-    "median63": -0.914,
-    "median21": 9.1833,
-    "pace": 9.488,
+    "z": -0.5848,
+    "median63": 2.9295,
+    "median21": 21.1746,
+    "pace": 20.1981,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2364,17 +2352,17 @@
     "base": 4,
     "mom": 1,
     "share": 25.0,
-    "lift": 1.7557,
-    "z": 0.6158,
-    "median63": -6.0326,
-    "median21": 5.4398,
-    "pace": 7.4507,
-    "lift_then": 5.3416,
-    "dlift": -3.5859,
+    "lift": 1.7122,
+    "z": 0.589,
+    "median63": -3.877,
+    "median21": 5.6627,
+    "pace": 6.955,
+    "lift_then": 5.3711,
+    "dlift": -3.6588,
     "mom_list": [
      [
       "PGNY",
-      47.8126
+      46.535
      ]
     ],
     "members": null
@@ -2385,10 +2373,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": 7.4332,
-    "median21": -1.2509,
-    "pace": -3.7287,
+    "z": -0.4135,
+    "median63": 9.1242,
+    "median21": 0.3034,
+    "pace": -2.738,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2400,10 +2388,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -11.8502,
-    "median21": -12.402,
-    "pace": -8.4519,
+    "z": -0.5848,
+    "median63": -11.3829,
+    "median21": -11.9297,
+    "pace": -8.1354,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2415,10 +2403,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -12.7546,
-    "median21": 1.3699,
-    "pace": 5.6214,
+    "z": -0.7162,
+    "median63": -13.0761,
+    "median21": 0.9963,
+    "pace": 5.355,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2430,10 +2418,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.815,
-    "median63": 9.5259,
-    "median21": 1.9608,
-    "pace": -1.2146,
+    "z": -0.827,
+    "median63": 10.1946,
+    "median21": 2.0086,
+    "pace": -1.3896,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2445,10 +2433,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -19.2844,
-    "median21": 19.4039,
-    "pace": 25.8321,
+    "z": -0.5848,
+    "median63": -21.3437,
+    "median21": 15.7858,
+    "pace": 22.9004,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2460,10 +2448,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.6299,
-    "median63": 0.4874,
-    "median21": 9.4195,
-    "pace": 9.257,
+    "z": -1.6539,
+    "median63": 1.4251,
+    "median21": 10.3328,
+    "pace": 9.8578,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2474,65 +2462,65 @@
     "base": 4,
     "mom": 1,
     "share": 25.0,
-    "lift": 1.7557,
-    "z": 0.6158,
-    "median63": -2.6457,
-    "median21": 6.68,
-    "pace": 7.5619,
+    "lift": 1.7122,
+    "z": 0.589,
+    "median63": -2.5121,
+    "median21": 7.2861,
+    "pace": 8.1234,
     "lift_then": 0.0,
-    "dlift": 1.7557,
+    "dlift": 1.7122,
     "mom_list": [
      [
       "NYT",
-      25.6423
+      26.6764
      ]
     ],
     "members": null
    },
    {
     "industry": "Office Equipment/Supplies/Services",
-    "base": 6,
+    "base": 7,
     "mom": 1,
-    "share": 16.6667,
-    "lift": 1.1705,
-    "z": 0.1701,
-    "median63": 7.0289,
-    "median21": 2.1623,
-    "pace": -0.1806,
+    "share": 14.2857,
+    "lift": 0.9784,
+    "z": -0.0236,
+    "median63": 9.8318,
+    "median21": 3.0096,
+    "pace": -0.2677,
     "lift_then": 0.0,
-    "dlift": 1.1705,
+    "dlift": 0.9784,
     "mom_list": [
      [
       "PAR",
-      41.2125
+      41.485
      ]
     ],
     "members": null
    },
    {
     "industry": "Oil & Gas Production",
-    "base": 55,
+    "base": 51,
     "mom": 3,
-    "share": 5.4545,
-    "lift": 0.3831,
-    "z": -1.8644,
-    "median63": -6.787,
-    "median21": -0.9624,
-    "pace": 1.2999,
+    "share": 5.8824,
+    "lift": 0.4029,
+    "z": -1.7632,
+    "median63": -8.0942,
+    "median21": -1.0847,
+    "pace": 1.6134,
     "lift_then": 0.0,
-    "dlift": 0.3831,
+    "dlift": 0.4029,
     "mom_list": [
      [
       "BIP",
-      38.0182
+      43.0437
      ],
      [
       "CTRI",
-      25.3842
+      26.7724
      ],
      [
       "RRC",
-      22.7495
+      22.3111
      ]
     ],
     "members": null
@@ -2543,10 +2531,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": -1.7203,
-    "median21": -2.8258,
-    "pace": -2.2524,
+    "z": -0.4135,
+    "median63": -1.97,
+    "median21": -3.0727,
+    "pace": -2.416,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2554,14 +2542,14 @@
    },
    {
     "industry": "Oil and Gas Field Machinery",
-    "base": 10,
+    "base": 8,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.2886,
-    "median63": -13.8251,
-    "median21": 5.5374,
-    "pace": 10.1457,
+    "z": -1.1695,
+    "median63": -12.9541,
+    "median21": 6.7079,
+    "pace": 11.0259,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2573,10 +2561,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.1525,
-    "median63": 0.4276,
-    "median21": -2.6777,
-    "pace": -2.8202,
+    "z": -1.1695,
+    "median63": 0.739,
+    "median21": -3.0328,
+    "pace": -3.2792,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2588,10 +2576,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.4115,
-    "median63": -25.5924,
-    "median21": 6.2252,
-    "pace": 14.756,
+    "z": -1.4324,
+    "median63": -26.3673,
+    "median21": 9.1849,
+    "pace": 17.974,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2599,26 +2587,17 @@
    },
    {
     "industry": "Ophthalmic Goods",
-    "base": 7,
-    "mom": 2,
-    "share": 28.5714,
-    "lift": 2.0065,
-    "z": 1.0851,
-    "median63": 14.7922,
-    "median21": 4.1288,
-    "pace": -0.8019,
+    "base": 5,
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -0.9246,
+    "median63": 15.5425,
+    "median21": 1.6512,
+    "pace": -3.5296,
     "lift_then": 0.0,
-    "dlift": 2.0065,
-    "mom_list": [
-     [
-      "RXST",
-      50.5155
-     ],
-     [
-      "STAA",
-      27.3737
-     ]
-    ],
+    "dlift": 0.0,
+    "mom_list": [],
     "members": null
    },
    {
@@ -2627,10 +2606,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": 7.4117,
-    "median21": 28.5713,
-    "pace": 26.1008,
+    "z": -0.5848,
+    "median63": 6.875,
+    "median21": 27.5141,
+    "pace": 25.2225,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2638,20 +2617,20 @@
    },
    {
     "industry": "Other Consumer Services",
-    "base": 16,
+    "base": 12,
     "mom": 1,
-    "share": 6.25,
-    "lift": 0.4389,
-    "z": -0.9145,
-    "median63": -0.8537,
-    "median21": 3.7094,
-    "pace": 3.994,
-    "lift_then": 1.3354,
-    "dlift": -0.8965,
+    "share": 8.3333,
+    "lift": 0.5707,
+    "z": -0.6148,
+    "median63": -3.7675,
+    "median21": 4.2976,
+    "pace": 5.5535,
+    "lift_then": 0.0,
+    "dlift": 0.5707,
     "mom_list": [
      [
       "UTI",
-      31.8805
+      29.334
      ]
     ],
     "members": null
@@ -2662,10 +2641,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -26.5529,
-    "median21": 14.6875,
-    "pace": 23.5385,
+    "z": -0.7162,
+    "median63": -25.4405,
+    "median21": 16.0937,
+    "pace": 24.5739,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2676,53 +2655,53 @@
     "base": 4,
     "mom": 3,
     "share": 75.0,
-    "lift": 5.267,
-    "z": 3.4774,
-    "median63": 23.5724,
-    "median21": 3.5076,
-    "pace": -4.3498,
-    "lift_then": 10.6832,
-    "dlift": -5.4161,
+    "lift": 5.1367,
+    "z": 3.421,
+    "median63": 24.5408,
+    "median21": 4.1859,
+    "pace": -3.9944,
+    "lift_then": 10.7421,
+    "dlift": -5.6054,
     "mom_list": [
      [
       "HLF",
-      50.6255
+      51.3761
      ],
      [
       "CAH",
-      24.4633
+      25.6881
      ],
      [
       "MCK",
-      22.6814
+      23.3935
      ]
     ],
     "members": null
    },
    {
     "industry": "Other Specialty Stores",
-    "base": 15,
+    "base": 14,
     "mom": 3,
-    "share": 20.0,
-    "lift": 1.4045,
-    "z": 0.6384,
-    "median63": 0.7164,
-    "median21": -2.3365,
-    "pace": -2.5753,
-    "lift_then": 2.8488,
-    "dlift": -1.4443,
+    "share": 21.4286,
+    "lift": 1.4676,
+    "z": 0.7235,
+    "median63": 6.9875,
+    "median21": -3.8933,
+    "pace": -6.2225,
+    "lift_then": 3.0692,
+    "dlift": -1.6015,
     "mom_list": [
      [
       "BNED",
-      49.6878
+      51.6503
      ],
      [
       "REAL",
-      49.5358
+      48.225
      ],
      [
       "BOBS",
-      38.6146
+      40.3832
      ]
     ],
     "members": null
@@ -2733,10 +2712,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.2886,
-    "median63": 4.4752,
-    "median21": 0.2153,
-    "pace": -1.2764,
+    "z": -1.3076,
+    "median63": 5.6914,
+    "median21": 0.929,
+    "pace": -0.9682,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2747,21 +2726,21 @@
     "base": 20,
     "mom": 2,
     "share": 10.0,
-    "lift": 0.7023,
-    "z": -0.5425,
-    "median63": -4.3823,
-    "median21": -4.0054,
-    "pace": -2.5446,
-    "lift_then": 1.0683,
-    "dlift": -0.366,
+    "lift": 0.6849,
+    "z": -0.5827,
+    "median63": -3.8385,
+    "median21": -3.6992,
+    "pace": -2.4197,
+    "lift_then": 1.0742,
+    "dlift": -0.3893,
     "mom_list": [
      [
       "BRBR",
-      108.8863
+      109.2417
      ],
      [
       "SMPL",
-      36.1835
+      34.5151
      ]
     ],
     "members": null
@@ -2772,10 +2751,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": 7.8825,
-    "median21": -1.2551,
-    "pace": -3.8826,
+    "z": -0.7162,
+    "median63": 8.2463,
+    "median21": -0.7509,
+    "pace": -3.4997,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2787,10 +2766,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -9.0119,
-    "median21": -4.7431,
-    "pace": -1.7391,
+    "z": -0.7162,
+    "median63": -7.6004,
+    "median21": -2.668,
+    "pace": -0.1345,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2798,14 +2777,14 @@
    },
    {
     "industry": "Plastic Products",
-    "base": 3,
+    "base": 2,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -4.1145,
-    "median21": -2.6415,
-    "pace": -1.27,
+    "z": -0.5848,
+    "median63": -4.5533,
+    "median21": 9.0861,
+    "pace": 10.6039,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2817,10 +2796,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": 4.4076,
-    "median21": 16.0874,
-    "pace": 14.6182,
+    "z": -0.5848,
+    "median63": 4.4528,
+    "median21": 16.0945,
+    "pace": 14.6102,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2832,10 +2811,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.4692,
-    "median63": 10.3551,
-    "median21": -2.2346,
-    "pace": -5.6862,
+    "z": -1.4908,
+    "median63": 11.1164,
+    "median21": -1.7034,
+    "pace": -5.4089,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2847,10 +2826,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -2.3408,
-    "median63": -23.9834,
-    "median21": 12.6932,
-    "pace": 20.6877,
+    "z": -2.3753,
+    "median63": -22.9876,
+    "median21": 13.8572,
+    "pace": 21.5197,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2861,61 +2840,49 @@
     "base": 2,
     "mom": 1,
     "share": 50.0,
-    "lift": 3.5114,
-    "z": 1.4472,
-    "median63": 12.9123,
-    "median21": 19.0846,
-    "pace": 14.7805,
+    "lift": 3.4245,
+    "z": 1.4177,
+    "median63": 11.353,
+    "median21": 17.0905,
+    "pace": 13.3062,
     "lift_then": 0.0,
-    "dlift": 3.5114,
+    "dlift": 3.4245,
     "mom_list": [
      [
       "ULS",
-      22.7745
+      23.1416
      ]
     ],
     "members": null
    },
    {
     "industry": "Professional Services",
-    "base": 12,
-    "mom": 7,
-    "share": 58.3333,
-    "lift": 4.0966,
-    "z": 4.371,
-    "median63": 24.2872,
-    "median21": 2.1191,
-    "pace": -5.9766,
-    "lift_then": 7.1221,
-    "dlift": -3.0255,
+    "base": 8,
+    "mom": 4,
+    "share": 50.0,
+    "lift": 3.4245,
+    "z": 2.8355,
+    "median63": 18.1256,
+    "median21": 2.7036,
+    "pace": -3.3383,
+    "lift_then": 5.3711,
+    "dlift": -1.9466,
     "mom_list": [
      [
       "EGG",
-      374.1697
-     ],
-     [
-      "FCN",
-      54.7007
-     ],
-     [
-      "EXPO",
-      44.9014
+      373.8007
      ],
      [
       "BAH",
-      42.4455
-     ],
-     [
-      "G",
-      27.2378
+      40.542
      ],
      [
       "ONT",
-      26.6157
+      29.2009
      ],
      [
-      "GIB",
-      21.9586
+      "G",
+      27.5332
      ]
     ],
     "members": null
@@ -2926,10 +2893,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": 16.5725,
-    "median21": 1.476,
-    "pace": -4.0481,
+    "z": -0.4135,
+    "median63": 17.8949,
+    "median21": 2.6272,
+    "pace": -3.3378,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2937,14 +2904,14 @@
    },
    {
     "industry": "Property-Casualty Insurers",
-    "base": 31,
+    "base": 28,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -2.2687,
-    "median63": 1.8476,
-    "median21": -3.9305,
-    "pace": -4.5464,
+    "z": -2.188,
+    "median63": 3.6498,
+    "median21": -3.6469,
+    "pace": -4.8636,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2952,14 +2919,14 @@
    },
    {
     "industry": "Publishing",
-    "base": 2,
+    "base": 1,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -3.7301,
-    "median21": -7.5583,
-    "pace": -6.3149,
+    "z": -0.4135,
+    "median63": 2.4479,
+    "median21": -0.6892,
+    "pace": -1.5052,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2967,14 +2934,14 @@
    },
    {
     "industry": "RETAIL: Building Materials",
-    "base": 9,
+    "base": 8,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.2224,
-    "median63": 0.4511,
-    "median21": -2.5366,
-    "pace": -2.6869,
+    "z": -1.1695,
+    "median63": 3.78,
+    "median21": -1.7365,
+    "pace": -2.9966,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -2985,17 +2952,17 @@
     "base": 8,
     "mom": 1,
     "share": 12.5,
-    "lift": 0.8778,
-    "z": -0.1408,
-    "median63": -16.627,
-    "median21": 16.8772,
-    "pace": 22.4195,
+    "lift": 0.8561,
+    "z": -0.1683,
+    "median63": -17.9287,
+    "median21": 14.8617,
+    "pace": 20.8379,
     "lift_then": 0.0,
-    "dlift": 0.8778,
+    "dlift": 0.8561,
     "mom_list": [
      [
       "MSI",
-      23.0019
+      22.6175
      ]
     ],
     "members": null
@@ -3006,10 +2973,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.1525,
-    "median63": 1.7892,
-    "median21": -1.0886,
-    "pace": -1.685,
+    "z": -1.1695,
+    "median63": 3.3354,
+    "median21": 0.3823,
+    "pace": -0.7295,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3017,108 +2984,104 @@
    },
    {
     "industry": "Real Estate",
-    "base": 23,
+    "base": 17,
     "mom": 1,
-    "share": 4.3478,
-    "lift": 0.3053,
-    "z": -1.3575,
-    "median63": -2.3521,
-    "median21": 4.1611,
-    "pace": 4.9451,
+    "share": 5.8824,
+    "lift": 0.4029,
+    "z": -1.018,
+    "median63": 0.6572,
+    "median21": 5.7047,
+    "pace": 5.4856,
     "lift_then": 0.0,
-    "dlift": 0.3053,
+    "dlift": 0.4029,
     "mom_list": [
      [
       "VAC",
-      22.469
+      22.2905
      ]
     ],
     "members": null
    },
    {
     "industry": "Real Estate Investment Trusts",
-    "base": 109,
+    "base": 103,
     "mom": 7,
-    "share": 6.422,
-    "lift": 0.451,
-    "z": -2.3355,
-    "median63": 1.4333,
-    "median21": 2.4167,
-    "pace": 1.939,
+    "share": 6.7961,
+    "lift": 0.4655,
+    "z": -2.2431,
+    "median63": 2.1993,
+    "median21": 3.6921,
+    "pace": 2.959,
     "lift_then": 0.0,
-    "dlift": 0.451,
+    "dlift": 0.4655,
     "mom_list": [
      [
       "ESRT",
-      30.0242
+      33.8983
      ],
      [
       "CCI",
-      28.6772
+      28.8765
      ],
      [
       "AHR",
-      24.4487
+      25.8027
      ],
      [
       "SMA",
-      23.8952
-     ],
-     [
-      "INN",
-      23.2804
+      24.3371
      ],
      [
       "JAN",
-      21.7862
+      22.8011
+     ],
+     [
+      "INN",
+      21.6931
      ],
      [
       "OUT",
-      20.4892
+      21.4109
      ]
     ],
     "members": null
    },
    {
     "industry": "Recreational Games/Products/Toys",
-    "base": 7,
-    "mom": 2,
-    "share": 28.5714,
-    "lift": 2.0065,
-    "z": 1.0851,
-    "median63": 16.244,
-    "median21": 1.3858,
-    "pace": -4.0288,
+    "base": 6,
+    "mom": 1,
+    "share": 16.6667,
+    "lift": 1.1415,
+    "z": 0.1433,
+    "median63": 10.3985,
+    "median21": -1.8415,
+    "pace": -5.3077,
     "lift_then": 0.0,
-    "dlift": 2.0065,
+    "dlift": 1.1415,
     "mom_list": [
      [
-      "FNKO",
-      30.8271
-     ],
-     [
       "HAS",
-      24.3065
+      24.1909
      ]
     ],
     "members": null
    },
    {
     "industry": "Rental/Leasing Companies",
-    "base": 2,
+    "base": 1,
     "mom": 1,
-    "share": 50.0,
-    "lift": 3.5114,
-    "z": 1.4472,
-    "median63": 8.4898,
-    "median21": 5.6772,
-    "pace": 2.8473,
+    "share": 100.0,
+    "lift": 6.849,
+    "z": 2.4185,
+    "median63": 33.633,
+    "median21": 13.5129,
+    "pace": 2.3019,
     "lift_then": 0.0,
-    "dlift": 3.5114,
+    "dlift": 6.849,
     "mom_list": [
      [
       "CAR",
-      32.1283
+      33.633
      ]
     ],
     "members": null
@@ -3126,75 +3089,79 @@
    {
     "industry": "Restaurants",
     "base": 30,
-    "mom": 9,
-    "share": 30.0,
-    "lift": 2.1068,
-    "z": 2.4702,
-    "median63": 11.306,
-    "median21": 3.9262,
-    "pace": 0.1575,
-    "lift_then": 3.5611,
-    "dlift": -1.4542,
+    "mom": 10,
+    "share": 33.3333,
+    "lift": 2.283,
+    "z": 2.9057,
+    "median63": 12.4795,
+    "median21": 4.2183,
+    "pace": 0.0585,
+    "lift_then": 3.5807,
+    "dlift": -1.2977,
     "mom_list": [
      [
-      "SG",
-      63.9429
-     ],
-     [
       "WING",
-      53.9436
+      64.9571
      ],
      [
-      "WEN",
-      43.5364
+      "SG",
+      62.6459
      ],
      [
       "PTLO",
-      41.3699
+      48.0822
+     ],
+     [
+      "WEN",
+      44.1308
      ],
      [
       "FWRG",
-      36.3725
+      35.4902
      ],
      [
       "CBRL",
-      31.0396
+      31.8813
      ],
      [
       "YUMC",
-      29.1554
+      28.6414
+     ],
+     [
+      "PLAY",
+      28.4875
      ],
      [
       "CHA",
-      26.2411
+      24.9114
      ],
      [
       "BLMN",
-      23.5088
+      21.4035
      ]
     ],
     "members": null
    },
    {
     "industry": "Retail-Auto Dealers and Gas Stations",
-    "base": 8,
+    "base": 6,
     "mom": 2,
-    "share": 25.0,
-    "lift": 1.7557,
-    "z": 0.8709,
-    "median63": 4.7851,
-    "median21": 7.9974,
-    "pace": 6.4024,
+    "share": 33.3333,
+    "lift": 2.283,
+    "z": 1.2995,
+    "median63": 11.7198,
+    "median21": 11.73,
+    "pace": 7.8234,
     "lift_then": 0.0,
-    "dlift": 1.7557,
+    "dlift": 2.283,
     "mom_list": [
      [
       "CASY",
-      28.6869
+      32.6564
      ],
      [
       "CVNA",
-      26.6927
+      27.4277
      ]
     ],
     "members": null
@@ -3202,21 +3169,16 @@
    {
     "industry": "Retail-Drug Stores and Proprietary Stores",
     "base": 2,
-    "mom": 1,
-    "share": 50.0,
-    "lift": 3.5114,
-    "z": 1.4472,
-    "median63": 7.4425,
-    "median21": 5.4967,
-    "pace": 3.0159,
-    "lift_then": 10.6832,
-    "dlift": -7.1718,
-    "mom_list": [
-     [
-      "GRDN",
-      22.6768
-     ]
-    ],
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -0.5848,
+    "median63": 5.4958,
+    "median21": 3.7165,
+    "pace": 1.8845,
+    "lift_then": 10.7421,
+    "dlift": -10.7421,
+    "mom_list": [],
     "members": null
    },
    {
@@ -3225,10 +3187,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -17.1871,
-    "median21": 9.988,
-    "pace": 15.717,
+    "z": -0.7162,
+    "median63": -15.7317,
+    "median21": 11.921,
+    "pace": 17.1649,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3240,10 +3202,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.1525,
-    "median63": -14.4944,
-    "median21": -9.3873,
-    "pace": -4.5558,
+    "z": -1.1695,
+    "median63": -13.9016,
+    "median21": -8.8317,
+    "pace": -4.1978,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3251,44 +3213,44 @@
    },
    {
     "industry": "Semiconductors",
-    "base": 64,
+    "base": 63,
     "mom": 1,
-    "share": 1.5625,
-    "lift": 0.1097,
-    "z": -2.9021,
-    "median63": -24.0476,
-    "median21": 12.8405,
-    "pace": 20.8564,
-    "lift_then": 0.3338,
-    "dlift": -0.2241,
+    "share": 1.5873,
+    "lift": 0.1087,
+    "z": -2.9251,
+    "median63": -24.9258,
+    "median21": 14.7098,
+    "pace": 23.0183,
+    "lift_then": 0.341,
+    "dlift": -0.2323,
     "mom_list": [
      [
       "LSCC",
-      54.0194
+      51.159
      ]
     ],
     "members": null
    },
    {
     "industry": "Services-Misc. Amusement & Recreation",
-    "base": 17,
+    "base": 15,
     "mom": 2,
-    "share": 11.7647,
-    "lift": 0.8262,
-    "z": -0.292,
-    "median63": 1.8346,
-    "median21": 10.2439,
-    "pace": 9.6324,
+    "share": 13.3333,
+    "lift": 0.9132,
+    "z": -0.139,
+    "median63": -1.2584,
+    "median21": 11.9627,
+    "pace": 12.3822,
     "lift_then": 0.0,
-    "dlift": 0.8262,
+    "dlift": 0.9132,
     "mom_list": [
      [
       "DIS",
-      27.7305
+      30.4272
      ],
      [
       "WMG",
-      23.9691
+      24.9264
      ]
     ],
     "members": null
@@ -3296,52 +3258,53 @@
    {
     "industry": "Shoe Manufacturing",
     "base": 8,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -1.1525,
-    "median63": -8.5869,
-    "median21": -8.044,
-    "pace": -5.1817,
-    "lift_then": 2.6708,
-    "dlift": -2.6708,
-    "mom_list": [],
+    "mom": 1,
+    "share": 12.5,
+    "lift": 0.8561,
+    "z": -0.1683,
+    "median63": -7.532,
+    "median21": -7.6532,
+    "pace": -5.1425,
+    "lift_then": 2.6855,
+    "dlift": -1.8294,
+    "mom_list": [
+     [
+      "WWW",
+      20.4605
+     ]
+    ],
     "members": null
    },
    {
     "industry": "Specialty Chemicals",
-    "base": 3,
-    "mom": 2,
-    "share": 66.6667,
-    "lift": 4.6818,
-    "z": 2.5985,
-    "median63": 21.9533,
-    "median21": -0.0573,
-    "pace": -7.3751,
+    "base": 2,
+    "mom": 1,
+    "share": 50.0,
+    "lift": 3.4245,
+    "z": 1.4177,
+    "median63": 13.77,
+    "median21": -0.9268,
+    "pace": -5.5168,
     "lift_then": 0.0,
-    "dlift": 4.6818,
+    "dlift": 3.4245,
     "mom_list": [
      [
       "CLX",
-      24.6962
-     ],
-     [
-      "CSL",
-      21.9533
+      23.5406
      ]
     ],
     "members": null
    },
    {
     "industry": "Specialty Foods",
-    "base": 3,
+    "base": 2,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": 0.8964,
-    "median21": -3.1457,
-    "pace": -3.4445,
+    "z": -0.5848,
+    "median63": 4.2804,
+    "median21": 2.291,
+    "pace": 0.8642,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3349,64 +3312,78 @@
    },
    {
     "industry": "Specialty Insurers",
-    "base": 17,
+    "base": 15,
     "mom": 4,
-    "share": 23.5294,
-    "lift": 1.6524,
-    "z": 1.0961,
-    "median63": 6.232,
-    "median21": 0.5228,
-    "pace": -1.5545,
-    "lift_then": 1.3354,
-    "dlift": 0.317,
+    "share": 26.6667,
+    "lift": 1.8264,
+    "z": 1.3234,
+    "median63": 13.5037,
+    "median21": -0.0137,
+    "pace": -4.5149,
+    "lift_then": 1.4323,
+    "dlift": 0.3941,
     "mom_list": [
      [
       "LIFE",
-      35.3583
+      35.3288
      ],
      [
       "RYAN",
-      26.7902
+      28.5319
      ],
      [
       "MRSH",
-      22.7198
+      24.2693
      ],
      [
       "AJG",
-      22.2435
+      23.097
      ]
     ],
     "members": null
    },
    {
     "industry": "Steel/Iron Ore",
-    "base": 10,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -1.2886,
-    "median63": -6.2242,
-    "median21": 11.939,
-    "pace": 14.0137,
+    "base": 8,
+    "mom": 1,
+    "share": 12.5,
+    "lift": 0.8561,
+    "z": -0.1683,
+    "median63": 2.385,
+    "median21": 13.4802,
+    "pace": 12.6852,
     "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
+    "dlift": 0.8561,
+    "mom_list": [
+     [
+      "ATI",
+      20.4365
+     ]
+    ],
     "members": null
    },
    {
     "industry": "Telecommunications Equipment",
-    "base": 30,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -2.2318,
-    "median63": -4.7816,
-    "median21": 11.5435,
-    "pace": 13.1374,
+    "base": 27,
+    "mom": 2,
+    "share": 7.4074,
+    "lift": 0.5073,
+    "z": -1.0585,
+    "median63": -3.7214,
+    "median21": 13.2222,
+    "pace": 14.4627,
     "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
+    "dlift": 0.5073,
+    "mom_list": [
+     [
+      "CLRO",
+      28.91
+     ],
+     [
+      "TBCH",
+      20.1253
+     ]
+    ],
     "members": null
    },
    {
@@ -3415,10 +3392,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": -0.2592,
-    "median21": 3.2186,
-    "pace": 3.305,
+    "z": -0.4135,
+    "median63": -0.5184,
+    "median21": 2.9504,
+    "pace": 3.1232,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3430,10 +3407,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": -5.2806,
-    "median21": -9.264,
-    "pace": -7.5038,
+    "z": -0.4135,
+    "median63": -5.498,
+    "median21": -9.4723,
+    "pace": -7.6397,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3444,25 +3421,25 @@
     "base": 10,
     "mom": 3,
     "share": 30.0,
-    "lift": 2.1068,
-    "z": 1.4262,
-    "median63": 6.0422,
-    "median21": 7.4306,
-    "pace": 5.4165,
-    "lift_then": 2.1366,
-    "dlift": -0.0298,
+    "lift": 2.0547,
+    "z": 1.3791,
+    "median63": 8.344,
+    "median21": 8.6622,
+    "pace": 5.8809,
+    "lift_then": 2.1484,
+    "dlift": -0.0937,
     "mom_list": [
      [
       "RXO",
-      49.0946
+      49.6479
      ],
      [
       "LIND",
-      48.2923
+      48.2189
      ],
      [
       "GXO",
-      25.8015
+      27.5923
      ]
     ],
     "members": null
@@ -3473,10 +3450,25 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.1525,
-    "median63": -9.1349,
-    "median21": 0.4222,
-    "pace": 3.4672,
+    "z": -1.1695,
+    "median63": -7.3258,
+    "median21": 2.2719,
+    "pace": 4.7139,
+    "lift_then": 0.0,
+    "dlift": 0.0,
+    "mom_list": [],
+    "members": null
+   },
+   {
+    "industry": "Trusts Except Educational Religious and Charitable",
+    "base": 2,
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -0.5848,
+    "median63": -6.7527,
+    "median21": -2.0611,
+    "pace": 0.1898,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3488,10 +3480,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.7058,
-    "median63": -15.9388,
-    "median21": 26.3562,
-    "pace": 31.6691,
+    "z": -0.7162,
+    "median63": -13.9757,
+    "median21": 29.3069,
+    "pace": 33.9655,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3499,14 +3491,14 @@
    },
    {
     "industry": "Water Supply",
-    "base": 4,
+    "base": 3,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.815,
-    "median63": 9.9273,
-    "median21": 0.3046,
-    "pace": -3.0045,
+    "z": -0.7162,
+    "median63": 14.4446,
+    "median21": 1.8391,
+    "pace": -2.9758,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3518,10 +3510,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.5763,
-    "median63": -22.1715,
-    "median21": 3.8504,
-    "pace": 11.2409,
+    "z": -0.5848,
+    "median63": -21.4634,
+    "median21": 5.038,
+    "pace": 12.1925,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -3530,76 +3522,63 @@
   ]
  },
  "groups": {
-  "asof": "2026-12-22",
-  "N": 2163,
-  "K": 308,
-  "p": 14.2395,
-  "p_then": 4.6803,
+  "asof": "2026-12-23",
+  "N": 2041,
+  "K": 298,
+  "p": 14.6007,
+  "p_then": 4.6546,
   "n_groups": 36,
   "n_ranked": 35,
   "n_small": 1,
   "unclassified": [
    {
     "industry": "Unclassified",
-    "base": 24,
-    "mom": 1,
-    "share": 4.1667,
-    "lift": 0.2926,
-    "z": -1.4121,
-    "median63": -13.9876,
-    "median21": 1.5154,
-    "pace": 6.1779,
+    "base": 16,
+    "mom": 0,
+    "share": 0.0,
+    "lift": 0.0,
+    "z": -1.6539,
+    "median63": -13.2245,
+    "median21": 2.4875,
+    "pace": 6.8956,
     "lift_then": 0.0,
-    "dlift": 0.2926,
-    "mom_list": [
-     [
-      "BEP",
-      25.3783
-     ]
-    ],
+    "dlift": 0.0,
+    "mom_list": [],
     "members": [
      [
       "Unclassified",
-      24
+      16
      ]
     ]
    }
   ],
-  "dlift_pace_corr": 0.1851,
+  "dlift_pace_corr": 0.2797,
   "unmapped": [],
   "rows": [
    {
     "industry": "Aerospace & Defense",
-    "base": 35,
-    "mom": 5,
-    "share": 14.2857,
-    "lift": 1.0032,
-    "z": 0.0078,
-    "median63": 4.892,
-    "median21": 12.9204,
-    "pace": 11.2897,
-    "lift_then": 0.6105,
-    "dlift": 0.3928,
+    "base": 32,
+    "mom": 3,
+    "share": 9.375,
+    "lift": 0.6421,
+    "z": -0.8372,
+    "median63": 0.6358,
+    "median21": 15.3205,
+    "pace": 15.1086,
+    "lift_then": 0.6714,
+    "dlift": -0.0293,
     "mom_list": [
      [
-      "SIF",
-      48.6021
-     ],
-     [
       "ACM",
-      32.7095
-     ],
-     [
-      "AVEX",
-      28.3455
+      32.3678
      ],
      [
       "SARO",
-      28.3437
+      28.4765
      ],
      [
       "LOAR",
-      27.1799
+      26.7243
      ]
     ],
     "members": [
@@ -3609,7 +3588,7 @@
      ],
      [
       "Aerospace",
-      13
+      10
      ],
      [
       "Ordnance And Accessories",
@@ -3619,34 +3598,38 @@
    },
    {
     "industry": "Apparel & Footwear",
-    "base": 28,
-    "mom": 3,
-    "share": 10.7143,
-    "lift": 0.7524,
-    "z": -0.5338,
-    "median63": 3.6077,
-    "median21": -8.044,
-    "pace": -9.2466,
-    "lift_then": 4.5785,
-    "dlift": -3.8261,
+    "base": 27,
+    "mom": 4,
+    "share": 14.8148,
+    "lift": 1.0147,
+    "z": 0.0315,
+    "median63": 8.875,
+    "median21": -6.0394,
+    "pace": -8.9977,
+    "lift_then": 4.7743,
+    "dlift": -3.7596,
     "mom_list": [
      [
       "FIGS",
-      88.8889
+      90.3927
      ],
      [
       "VFC",
-      28.6243
+      30.3254
      ],
      [
       "REF",
-      20.6095
+      21.1708
+     ],
+     [
+      "WWW",
+      20.4605
      ]
     ],
     "members": [
      [
       "Apparel",
-      13
+      12
      ],
      [
       "Shoe Manufacturing",
@@ -3664,42 +3647,42 @@
    },
    {
     "industry": "Autos",
-    "base": 45,
+    "base": 41,
     "mom": 3,
-    "share": 6.6667,
-    "lift": 0.4682,
-    "z": -1.4537,
-    "median63": -3.7901,
-    "median21": 5.0133,
-    "pace": 6.2767,
+    "share": 7.3171,
+    "lift": 0.5011,
+    "z": -1.3208,
+    "median63": -7.9689,
+    "median21": 6.3685,
+    "pace": 9.0248,
     "lift_then": 0.0,
-    "dlift": 0.4682,
+    "dlift": 0.5011,
     "mom_list": [
      [
-      "MOD",
-      31.1895
+      "CASY",
+      32.6564
      ],
      [
-      "CASY",
-      28.6869
+      "MOD",
+      31.35
      ],
      [
       "CVNA",
-      26.6927
+      27.4277
      ]
     ],
     "members": [
      [
       "Auto Parts:O.E.M.",
-      17
+      16
      ],
      [
       "Auto Manufacturing",
-      12
+      11
      ],
      [
       "Retail-Auto Dealers and Gas Stations",
-      8
+      6
      ],
      [
       "Automotive Aftermarket",
@@ -3717,34 +3700,34 @@
    },
    {
     "industry": "Banks",
-    "base": 105,
+    "base": 101,
     "mom": 2,
-    "share": 1.9048,
-    "lift": 0.1338,
-    "z": -3.6169,
-    "median63": -13.7181,
-    "median21": -9.1353,
-    "pace": -4.5626,
+    "share": 1.9802,
+    "lift": 0.1356,
+    "z": -3.5919,
+    "median63": -13.1302,
+    "median21": -8.2295,
+    "pace": -3.8528,
     "lift_then": 0.0,
-    "dlift": 0.1338,
+    "dlift": 0.1356,
     "mom_list": [
      [
       "IBN",
-      31.8882
+      31.924
      ],
      [
       "HDB",
-      24.0456
+      23.8701
      ]
     ],
     "members": [
      [
       "Major Banks",
-      79
+      73
      ],
      [
       "Commercial Banks",
-      15
+      17
      ],
      [
       "Savings Institutions",
@@ -3759,59 +3742,55 @@
    {
     "industry": "Biotech – Biologics",
     "base": 47,
-    "mom": 11,
-    "share": 23.4043,
-    "lift": 1.6436,
-    "z": 1.798,
-    "median63": 0.9265,
-    "median21": 8.5879,
-    "pace": 8.279,
-    "lift_then": 2.3224,
-    "dlift": -0.6788,
+    "mom": 10,
+    "share": 21.2766,
+    "lift": 1.4572,
+    "z": 1.2961,
+    "median63": 2.7362,
+    "median21": 8.7779,
+    "pace": 7.8658,
+    "lift_then": 2.2856,
+    "dlift": -0.8283,
     "mom_list": [
      [
       "KOD",
-      249.651
-     ],
-     [
-      "CSBR",
-      125.6972
+      262.2145
      ],
      [
       "REPL",
-      80.8642
+      80.787
      ],
      [
       "FENC",
-      74.7859
+      73.0733
      ],
      [
       "VCEL",
-      59.7061
+      62.4903
      ],
      [
       "RLAY",
-      41.4864
-     ],
-     [
-      "MRNA",
-      36.9008
+      43.9268
      ],
      [
       "ADMA",
-      33.4021
+      40.1031
+     ],
+     [
+      "MRNA",
+      38.4438
      ],
      [
       "COAG",
-      32.1808
+      33.3515
      ],
      [
       "KYMR",
-      31.9131
+      32.9783
      ],
      [
       "BIIB",
-      31.0552
+      32.1276
      ]
     ],
     "members": [
@@ -3823,174 +3802,166 @@
    },
    {
     "industry": "Biotech – Drugs",
-    "base": 158,
-    "mom": 38,
-    "share": 24.0506,
-    "lift": 1.689,
-    "z": 3.529,
-    "median63": 3.0653,
-    "median21": 9.5477,
-    "pace": 8.5259,
-    "lift_then": 1.497,
-    "dlift": 0.192,
+    "base": 155,
+    "mom": 36,
+    "share": 23.2258,
+    "lift": 1.5907,
+    "z": 3.041,
+    "median63": 3.9477,
+    "median21": 9.141,
+    "pace": 7.8251,
+    "lift_then": 1.6633,
+    "dlift": -0.0726,
     "mom_list": [
      [
       "XERS",
-      141.6859
+      140.6467
      ],
      [
       "VRDN",
-      88.6608
+      91.3672
+     ],
+     [
+      "AVRX",
+      80.4979
      ],
      [
       "SLN",
-      72.98
-     ],
-     [
-      "CBIO",
-      65.9619
-     ],
-     [
-      "BRVE",
-      64.6785
+      72.7194
      ],
      [
       "DMRA",
-      61.7906
+      68.3953
      ],
      [
       "ALKS",
-      55.2338
+      57.3463
+     ],
+     [
+      "BRVE",
+      53.0755
+     ],
+     [
+      "CBIO",
+      52.8541
      ],
      [
       "BHC",
-      54.2907
-     ],
-     [
-      "IRWD",
-      53.3958
+      52.1891
      ],
      [
       "GMAB",
-      51.2518
+      51.8849
      ],
      [
       "HLF",
-      50.6255
+      51.3761
      ],
      [
       "XNCR",
-      48.5573
+      48.31
      ],
      [
-      "INSM",
-      43.713
+      "IRWD",
+      46.37
      ],
      [
       "XENE",
-      40.5635
+      44.4201
      ],
      [
-      "SMMT",
-      38.6018
-     ],
-     [
-      "KNSA",
-      37.1188
-     ],
-     [
-      "BBIO",
-      35.1088
-     ],
-     [
-      "TRAX",
-      34.5608
-     ],
-     [
-      "MANE",
-      31.7844
+      "INSM",
+      43.5271
      ],
      [
       "ERAS",
-      30.7279
+      40.839
+     ],
+     [
+      "SMMT",
+      38.1763
+     ],
+     [
+      "KNSA",
+      37.9863
+     ],
+     [
+      "BBIO",
+      35.124
+     ],
+     [
+      "TRAX",
+      34.8609
+     ],
+     [
+      "MANE",
+      32.4408
      ],
      [
       "RYTM",
-      30.171
-     ],
-     [
-      "RARE",
-      29.5699
+      30.2321
      ],
      [
       "REGN",
-      28.7309
-     ],
-     [
-      "ARQT",
-      27.9757
-     ],
-     [
-      "SNY",
-      27.6524
-     ],
-     [
-      "STOK",
-      27.0777
-     ],
-     [
-      "AVLN",
-      25.851
-     ],
-     [
-      "IRON",
-      25.087
+      30.1215
      ],
      [
       "KRSA",
-      24.582
+      29.7833
      ],
      [
-      "CAH",
-      24.4633
+      "SNY",
+      29.1647
      ],
      [
-      "ETON",
-      23.8266
-     ],
-     [
-      "MBX",
-      22.9228
-     ],
-     [
-      "MCK",
-      22.6814
-     ],
-     [
-      "AMPH",
-      22.0753
+      "STOK",
+      28.4182
      ],
      [
       "ANRO",
-      21.6
+      27.8909
+     ],
+     [
+      "ARQT",
+      27.5209
+     ],
+     [
+      "RARE",
+      26.6801
+     ],
+     [
+      "CAH",
+      25.6881
+     ],
+     [
+      "IRON",
+      25.2383
+     ],
+     [
+      "MCK",
+      23.3935
      ],
      [
       "MIRM",
-      21.4398
+      22.8952
      ],
      [
-      "COLL",
-      20.8463
+      "IRD",
+      22.7743
      ],
      [
-      "PRGO",
-      20.0867
+      "ETON",
+      21.8126
+     ],
+     [
+      "AMPH",
+      21.4343
      ]
     ],
     "members": [
      [
       "Biotechnology: Pharmaceutical Preparations",
-      149
+      146
      ],
      [
       "Medicinal Chemicals and Botanical Products",
@@ -4004,201 +3975,193 @@
    },
    {
     "industry": "Business Services",
-    "base": 101,
-    "mom": 32,
-    "share": 31.6832,
-    "lift": 2.225,
-    "z": 5.0166,
-    "median63": 9.9214,
-    "median21": 4.5551,
-    "pace": 1.2479,
-    "lift_then": 1.9039,
-    "dlift": 0.3211,
+    "base": 87,
+    "mom": 30,
+    "share": 34.4828,
+    "lift": 2.3617,
+    "z": 5.2518,
+    "median63": 12.2518,
+    "median21": 5.0951,
+    "pace": 1.0112,
+    "lift_then": 1.2347,
+    "dlift": 1.127,
     "mom_list": [
      [
       "EGG",
-      374.1697
+      373.8007
      ],
      [
       "UPBD",
-      97.9362
-     ],
-     [
-      "EDHL",
-      74.4639
+      88.4303
      ],
      [
       "CRTO",
-      61.2085
+      60.7251
      ],
      [
       "ADT",
-      57.2555
-     ],
-     [
-      "FCN",
-      54.7007
+      57.4132
      ],
      [
       "RDWR",
-      53.7122
+      55.979
      ],
      [
       "RSKD",
-      52.9412
-     ],
-     [
-      "QNST",
-      49.1597
+      48.5994
      ],
      [
       "MAX",
-      47.0714
+      45.8999
      ],
      [
-      "EXPO",
-      44.9014
-     ],
-     [
-      "BAH",
-      42.4455
+      "QNST",
+      45.3081
      ],
      [
       "PAR",
-      41.2125
+      41.485
      ],
      [
       "PRG",
-      41.1218
+      40.564
      ],
      [
-      "MBGL",
-      34.6398
-     ],
-     [
-      "CAR",
-      32.1283
-     ],
-     [
-      "CART",
-      31.122
+      "BAH",
+      40.542
      ],
      [
       "RELY",
-      31.1045
+      35.6612
+     ],
+     [
+      "MBGL",
+      34.7458
+     ],
+     [
+      "CAR",
+      33.633
+     ],
+     [
+      "CART",
+      30.7495
      ],
      [
       "FLYW",
-      30.3084
-     ],
-     [
-      "EXLS",
-      28.9693
-     ],
-     [
-      "AMTM",
-      28.7671
-     ],
-     [
-      "RELX",
-      27.9049
-     ],
-     [
-      "G",
-      27.2378
+      30.0712
      ],
      [
       "ONT",
-      26.6157
+      29.2009
+     ],
+     [
+      "EXLS",
+      28.8544
+     ],
+     [
+      "RELX",
+      27.7243
+     ],
+     [
+      "G",
+      27.5332
      ],
      [
       "STGW",
-      26.533
+      26.1792
+     ],
+     [
+      "AMTM",
+      26.0781
      ],
      [
       "ABNB",
-      23.4189
-     ],
-     [
-      "GIB",
-      21.9586
-     ],
-     [
-      "ACN",
-      21.9213
-     ],
-     [
-      "V",
-      21.3543
+      22.7437
      ],
      [
       "APG",
-      21.3379
+      22.6071
      ],
      [
-      "FTDR",
-      20.8114
+      "ACN",
+      21.9976
+     ],
+     [
+      "V",
+      21.9186
+     ],
+     [
+      "AER",
+      20.8759
      ],
      [
       "BR",
-      20.3548
+      20.52
+     ],
+     [
+      "PAY",
+      20.4007
+     ],
+     [
+      "MA",
+      20.2618
      ]
     ],
     "members": [
      [
       "Business Services",
-      47
+      43
      ],
      [
       "Diversified Commercial Services",
-      18
+      17
      ],
      [
       "Professional Services",
-      12
-     ],
-     [
-      "Environmental Services",
-      6
-     ],
-     [
-      "Advertising",
-      6
+      8
      ],
      [
       "Office Equipment/Supplies/Services",
-      6
+      7
      ],
      [
-      "Misc Corporate Leasing Services",
+      "Environmental Services",
+      5
+     ],
+     [
+      "Advertising",
       4
      ],
      [
-      "Rental/Leasing Companies",
+      "Misc Corporate Leasing Services",
       2
+     ],
+     [
+      "Rental/Leasing Companies",
+      1
      ]
     ]
    },
    {
     "industry": "Capital Markets",
-    "base": 67,
+    "base": 65,
     "mom": 2,
-    "share": 2.9851,
-    "lift": 0.2096,
-    "z": -2.6361,
-    "median63": -7.991,
-    "median21": 1.3722,
-    "pace": 4.0359,
+    "share": 3.0769,
+    "lift": 0.2107,
+    "z": -2.6311,
+    "median63": -8.5922,
+    "median21": 1.2374,
+    "pace": 4.1015,
     "lift_then": 0.0,
-    "dlift": 0.2096,
+    "dlift": 0.2107,
     "mom_list": [
      [
       "CBOE",
-      38.3494
+      38.766
      ],
      [
       "TW",
-      24.8927
+      24.9327
      ]
     ],
     "members": [
@@ -4208,72 +4171,64 @@
      ],
      [
       "Investment Managers",
-      29
+      26
      ],
      [
       "Finance/Investors Services",
       6
      ],
      [
-      "Diversified Financial Services",
+      "Trusts Except Educational Religious and Charitable",
       2
+     ],
+     [
+      "Diversified Financial Services",
+      1
      ]
     ]
    },
    {
     "industry": "Chemicals & Materials",
-    "base": 55,
-    "mom": 4,
-    "share": 7.2727,
-    "lift": 0.5107,
-    "z": -1.4785,
-    "median63": -3.7975,
-    "median21": -1.2551,
-    "pace": 0.0107,
+    "base": 54,
+    "mom": 3,
+    "share": 5.5556,
+    "lift": 0.3805,
+    "z": -1.8823,
+    "median63": -4.7909,
+    "median21": -0.8106,
+    "pace": 0.7864,
     "lift_then": 0.0,
-    "dlift": 0.5107,
+    "dlift": 0.3805,
     "mom_list": [
      [
       "VVV",
-      29.0783
-     ],
-     [
-      "CLX",
-      24.6962
+      29.7739
      ],
      [
       "SOLS",
-      24.129
+      23.8358
      ],
      [
-      "CSL",
-      21.9533
+      "CLX",
+      23.5406
      ]
     ],
     "members": [
      [
       "Major Chemicals",
-      24
+      25
      ],
      [
       "Containers/Packaging",
       11
      ],
      [
-      "Agricultural Chemicals",
-      4
-     ],
-     [
       "Forest Products",
       4
      ],
      [
-      "Specialty Chemicals",
-      3
-     ],
-     [
-      "Plastic Products",
-      3
+      "Agricultural Chemicals",
+      4
      ],
      [
       "Paints/Coatings",
@@ -4282,98 +4237,110 @@
      [
       "Paper",
       3
+     ],
+     [
+      "Plastic Products",
+      2
+     ],
+     [
+      "Specialty Chemicals",
+      2
      ]
     ]
    },
    {
     "industry": "Consumer Finance",
-    "base": 46,
+    "base": 43,
     "mom": 5,
-    "share": 10.8696,
-    "lift": 0.7633,
-    "z": -0.654,
-    "median63": -10.5737,
-    "median21": 3.6055,
-    "pace": 7.1301,
+    "share": 11.6279,
+    "lift": 0.7964,
+    "z": -0.5521,
+    "median63": -14.8691,
+    "median21": 6.6406,
+    "pace": 11.597,
     "lift_then": 0.0,
-    "dlift": 0.7633,
+    "dlift": 0.7964,
     "mom_list": [
      [
       "GPGI",
-      43.1063
+      44.103
      ],
      [
       "SEZL",
-      39.246
-     ],
-     [
-      "RKT",
-      29.0535
+      33.7543
      ],
      [
       "WD",
-      28.842
+      29.816
      ],
      [
       "CHYM",
-      25.737
+      28.2124
+     ],
+     [
+      "RKT",
+      26.4198
      ]
     ],
     "members": [
      [
       "Finance: Consumer Services",
-      46
+      42
+     ],
+     [
+      "Finance Companies",
+      1
      ]
     ]
    },
    {
     "industry": "Consumer Staples",
-    "base": 72,
+    "base": 69,
     "mom": 9,
-    "share": 12.5,
-    "lift": 0.8778,
-    "z": -0.4224,
-    "median63": 1.7028,
-    "median21": -0.6593,
-    "pace": -1.2269,
-    "lift_then": 0.5935,
-    "dlift": 0.2843,
+    "share": 13.0435,
+    "lift": 0.8933,
+    "z": -0.3663,
+    "median63": 2.7442,
+    "median21": 0.1535,
+    "pace": -0.7612,
+    "lift_then": 0.6227,
+    "dlift": 0.2706,
     "mom_list": [
      [
       "BRBR",
-      108.8863
-     ],
-     [
-      "FOSL",
-      36.7909
+      109.2417
      ],
      [
       "SMPL",
-      36.1835
-     ],
-     [
-      "UNFI",
-      24.6914
+      34.5151
      ],
      [
       "DPZ",
-      23.1724
+      25.544
+     ],
+     [
+      "UNFI",
+      25.3315
+     ],
+     [
+      "FOSL",
+      23.1767
      ],
      [
       "PFGC",
-      22.2712
+      22.9651
      ],
      [
       "TSN",
-      21.2033
-     ],
-     [
-      "VSTS",
-      20.9084
+      22.8583
      ],
      [
       "CELH",
-      20.4935
+      20.6306
+     ],
+     [
+      "VSTS",
+      20.0433
      ]
     ],
     "members": [
@@ -4383,7 +4350,7 @@
      ],
      [
       "Beverages (Production/Distribution)",
-      14
+      13
      ],
      [
       "Package Goods/Cosmetics",
@@ -4395,7 +4362,7 @@
      ],
      [
       "Food Distributors",
-      6
+      5
      ],
      [
       "Meat/Poultry/Fish",
@@ -4406,65 +4373,65 @@
       4
      ],
      [
-      "Specialty Foods",
-      3
+      "Wholesale Distributors",
+      2
      ],
      [
-      "Wholesale Distributors",
+      "Specialty Foods",
       2
      ]
     ]
    },
    {
     "industry": "Diagnostics & Research Tools",
-    "base": 25,
+    "base": 24,
     "mom": 6,
-    "share": 24.0,
-    "lift": 1.6855,
-    "z": 1.3965,
-    "median63": 1.4784,
-    "median21": 7.2078,
-    "pace": 6.715,
-    "lift_then": 2.564,
-    "dlift": -0.8785,
+    "share": 25.0,
+    "lift": 1.7122,
+    "z": 1.4428,
+    "median63": -2.9946,
+    "median21": 7.32,
+    "pace": 8.3182,
+    "lift_then": 2.6855,
+    "dlift": -0.9733,
     "mom_list": [
      [
       "PGNY",
-      47.8126
+      46.535
+     ],
+     [
+      "MYGN",
+      46.384
      ],
      [
       "IDXX",
-      38.874
+      38.7744
      ],
      [
       "ORKA",
-      33.8894
+      35.2719
      ],
      [
       "ICLR",
-      31.2874
+      30.9335
      ],
      [
       "CRL",
-      25.6193
-     ],
-     [
-      "CTKB",
-      20.2465
+      27.1878
      ]
     ],
     "members": [
      [
-      "Biotechnology: Laboratory Analytical Instruments",
+      "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
       8
      ],
      [
-      "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
+      "Biotechnology: Laboratory Analytical Instruments",
       7
      ],
      [
       "Biotechnology: Commercial Physical & Biological Resarch",
-      6
+      5
      ],
      [
       "Misc Health and Biotechnology Services",
@@ -4474,34 +4441,38 @@
    },
    {
     "industry": "Electrical & Infrastructure",
-    "base": 28,
-    "mom": 1,
-    "share": 3.5714,
-    "lift": 0.2508,
-    "z": -1.6154,
-    "median63": -11.9099,
-    "median21": 15.6777,
-    "pace": 19.6477,
+    "base": 21,
+    "mom": 2,
+    "share": 9.5238,
+    "lift": 0.6523,
+    "z": -0.6589,
+    "median63": -13.9757,
+    "median21": 18.0629,
+    "pace": 22.7215,
     "lift_then": 0.0,
-    "dlift": 0.2508,
+    "dlift": 0.6523,
     "mom_list": [
      [
       "VLTO",
-      20.9116
+      21.3183
+     ],
+     [
+      "TPC",
+      20.9341
      ]
     ],
     "members": [
      [
       "Electrical Products",
-      18
-     ],
-     [
-      "Engineering & Construction",
-      6
+      15
      ],
      [
       "Water Sewer Pipeline Comm & Power Line Construction",
       3
+     ],
+     [
+      "Engineering & Construction",
+      2
      ],
      [
       "General Bldg Contractors - Nonresidential Bldgs",
@@ -4511,58 +4482,66 @@
    },
    {
     "industry": "Hardware & Networking",
-    "base": 59,
-    "mom": 9,
-    "share": 15.2542,
-    "lift": 1.0713,
-    "z": 0.223,
-    "median63": -1.6065,
-    "median21": 14.9588,
-    "pace": 15.4943,
-    "lift_then": 0.3621,
-    "dlift": 0.7091,
+    "base": 56,
+    "mom": 11,
+    "share": 19.6429,
+    "lift": 1.3453,
+    "z": 1.0686,
+    "median63": -0.7072,
+    "median21": 15.0701,
+    "pace": 15.3058,
+    "lift_then": 0.3836,
+    "dlift": 0.9617,
     "mom_list": [
      [
       "ATEN",
-      69.3832
+      73.757
      ],
      [
       "EXTR",
-      49.6142
+      50.7036
+     ],
+     [
+      "CLRO",
+      28.91
      ],
      [
       "IMMR",
-      27.9512
-     ],
-     [
-      "EVLV",
-      26.2295
+      28.3582
      ],
      [
       "PANW",
-      25.3191
-     ],
-     [
-      "MSI",
-      23.0019
-     ],
-     [
-      "ULS",
-      22.7745
+      26.2649
      ],
      [
       "CSCO",
-      22.7286
+      23.1702
+     ],
+     [
+      "ULS",
+      23.1416
+     ],
+     [
+      "MSI",
+      22.6175
+     ],
+     [
+      "EVLV",
+      20.9016
      ],
      [
       "IBM",
-      20.6221
+      20.33
+     ],
+     [
+      "TBCH",
+      20.1253
      ]
     ],
     "members": [
      [
       "Telecommunications Equipment",
-      30
+      27
      ],
      [
       "Radio And Television Broadcasting And Communications Equipment",
@@ -4592,32 +4571,32 @@
    },
    {
     "industry": "Healthcare Services",
-    "base": 25,
-    "mom": 12,
-    "share": 48.0,
-    "lift": 3.3709,
-    "z": 4.8305,
-    "median63": 15.8908,
-    "median21": 7.4514,
-    "pace": 2.1545,
-    "lift_then": 5.1279,
-    "dlift": -1.757,
+    "base": 24,
+    "mom": 11,
+    "share": 45.8333,
+    "lift": 3.1391,
+    "z": 4.3331,
+    "median63": 17.647,
+    "median21": 8.597,
+    "pace": 2.7146,
+    "lift_then": 5.3711,
+    "dlift": -2.2319,
     "mom_list": [
      [
       "SGRY",
-      85.5082
+      91.2088
      ],
      [
       "ARDT",
-      67.0113
+      68.609
      ],
      [
       "PRVA",
-      40.1047
+      38.5864
      ],
      [
       "TDOC",
-      38.0098
+      37.3573
      ],
      [
       "AHCO",
@@ -4625,31 +4604,27 @@
      ],
      [
       "OPCH",
-      34.8329
-     ],
-     [
-      "LFST",
-      22.8477
+      34.8757
      ],
      [
       "PACS",
-      22.704
-     ],
-     [
-      "GRDN",
-      22.6768
+      25.2862
      ],
      [
       "BTSG",
-      21.2083
+      24.2022
      ],
      [
-      "HCSG",
-      20.9412
+      "LFST",
+      23.8411
      ],
      [
       "THC",
-      20.5155
+      21.428
+     ],
+     [
+      "HCSG",
+      21.0353
      ]
     ],
     "members": [
@@ -4659,7 +4634,7 @@
      ],
      [
       "Medical/Nursing Services",
-      11
+      10
      ],
      [
       "Retail-Drug Stores and Proprietary Stores",
@@ -4669,36 +4644,28 @@
    },
    {
     "industry": "Home & Leisure Goods",
-    "base": 26,
-    "mom": 5,
-    "share": 19.2308,
-    "lift": 1.3505,
-    "z": 0.7283,
-    "median63": 4.1102,
-    "median21": -2.2145,
-    "pace": -3.5846,
+    "base": 24,
+    "mom": 3,
+    "share": 12.5,
+    "lift": 0.8561,
+    "z": -0.2914,
+    "median63": 4.8324,
+    "median21": -2.2517,
+    "pace": -3.8625,
     "lift_then": 0.0,
-    "dlift": 1.3505,
+    "dlift": 0.8561,
     "mom_list": [
      [
       "SN",
-      39.9252
-     ],
-     [
-      "FNKO",
-      30.8271
+      45.2074
      ],
      [
       "HAS",
-      24.3065
+      24.1909
      ],
      [
       "CODI",
-      20.5286
-     ],
-     [
-      "SONO",
-      20.2924
+      23.8767
      ]
     ],
     "members": [
@@ -4708,58 +4675,59 @@
      ],
      [
       "Home Furnishings",
-      9
+      8
      ],
      [
       "Recreational Games/Products/Toys",
-      7
+      6
      ]
     ]
    },
    {
     "industry": "Homebuilding & Building Products",
-    "base": 32,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -2.305,
-    "median63": -9.3438,
-    "median21": -8.2349,
-    "pace": -5.1203,
+    "base": 26,
+    "mom": 1,
+    "share": 3.8462,
+    "lift": 0.2634,
+    "z": -1.553,
+    "median63": -6.2592,
+    "median21": -8.072,
+    "pace": -5.9856,
     "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
+    "dlift": 0.2634,
+    "mom_list": [
+     [
+      "AMRZ",
+      20.9762
+     ]
+    ],
     "members": [
      [
       "Homebuilding",
-      16
+      13
      ],
      [
       "RETAIL: Building Materials",
-      9
+      8
      ],
      [
       "Building Materials",
-      6
-     ],
-     [
-      "Building Products",
-      1
+      5
      ]
     ]
    },
    {
     "industry": "IT Services",
-    "base": 55,
-    "mom": 16,
-    "share": 29.0909,
-    "lift": 2.043,
-    "z": 3.1518,
-    "median63": 8.9023,
-    "median21": 13.1204,
-    "pace": 10.153,
-    "lift_then": 1.5827,
-    "dlift": 0.4603,
+    "base": 56,
+    "mom": 17,
+    "share": 30.3571,
+    "lift": 2.0792,
+    "z": 3.3392,
+    "median63": 8.6405,
+    "median21": 12.0565,
+    "pace": 9.1763,
+    "lift_then": 1.5346,
+    "dlift": 0.5446,
     "mom_list": [
      [
       "TLS",
@@ -4767,161 +4735,173 @@
      ],
      [
       "LFTO",
-      112.5544
+      110.752
      ],
      [
       "CARS",
-      63.5749
+      64.2512
      ],
      [
-      "IA",
-      53.9989
+      "BNAI",
+      47.1495
      ],
      [
       "OSPN",
-      48.0289
-     ],
-     [
-      "KD",
-      43.6003
-     ],
-     [
-      "EPAM",
-      42.8403
+      45.8634
      ],
      [
       "HNGE",
-      42.5119
+      42.111
+     ],
+     [
+      "EPAM",
+      41.5864
+     ],
+     [
+      "IA",
+      40.8163
      ],
      [
       "HAWK",
-      40.3032
+      38.6608
      ],
      [
-      "DXC",
-      36.8566
+      "KD",
+      38.5632
      ],
      [
       "ZS",
-      31.8443
+      33.9426
      ],
      [
-      "PSN",
-      29.9635
+      "DXC",
+      29.6875
      ],
      [
       "PERI",
       29.0509
      ],
      [
-      "QNT",
-      25.6436
-     ],
-     [
-      "VRSK",
-      22.6106
+      "PSN",
+      27.3391
      ],
      [
       "PAYS",
-      21.4286
+      25.6511
+     ],
+     [
+      "QNT",
+      24.9052
+     ],
+     [
+      "VRSK",
+      23.6787
      ]
     ],
     "members": [
      [
       "EDP Services",
-      55
+      56
      ]
     ]
    },
    {
     "industry": "Industrial Machinery",
-    "base": 133,
-    "mom": 12,
-    "share": 9.0226,
-    "lift": 0.6336,
-    "z": -1.7217,
-    "median63": -4.1196,
-    "median21": 7.7033,
-    "pace": 9.0766,
-    "lift_then": 0.8032,
-    "dlift": -0.1696,
+    "base": 127,
+    "mom": 14,
+    "share": 11.0236,
+    "lift": 0.755,
+    "z": -1.1416,
+    "median63": -2.2207,
+    "median21": 9.112,
+    "pace": 9.8523,
+    "lift_then": 0.8458,
+    "dlift": -0.0908,
     "mom_list": [
      [
       "CRCT",
-      77.4194
+      80.3056
      ],
      [
       "ENOV",
-      54.2215
+      59.1557
      ],
      [
       "AZTA",
-      46.2012
+      47.2279
      ],
      [
       "VNT",
-      38.4738
+      40.1341
      ],
      [
       "CHPT",
-      38.3532
+      37.5948
      ],
      [
       "LYNX",
-      27.735
+      26.5023
      ],
      [
       "ALH",
-      26.8154
-     ],
-     [
-      "ENR",
-      23.9091
-     ],
-     [
-      "ROP",
-      23.5997
-     ],
-     [
-      "EW",
-      21.8498
-     ],
-     [
-      "CAE",
-      21.7534
+      26.0085
      ],
      [
       "MIR",
-      21.7338
+      24.2369
+     ],
+     [
+      "ENR",
+      23.7273
+     ],
+     [
+      "CAE",
+      21.9992
+     ],
+     [
+      "ROP",
+      21.9129
+     ],
+     [
+      "CDRE",
+      21.8727
+     ],
+     [
+      "EW",
+      21.8268
+     ],
+     [
+      "ELMT",
+      20.3596
      ]
     ],
     "members": [
      [
       "Industrial Machinery/Components",
-      85
+      83
      ],
      [
       "Metal Fabrications",
-      16
+      14
      ],
      [
       "Industrial Specialties",
-      13
+      12
      ],
      [
       "Construction/Ag Equipment/Trucks",
-      6
+      5
      ],
      [
       "Fluid Controls",
       5
      ],
      [
-      "Miscellaneous manufacturing industries",
+      "Multi-Sector Companies",
       2
      ],
      [
-      "Multi-Sector Companies",
+      "Miscellaneous manufacturing industries",
       2
      ],
      [
@@ -4940,46 +4920,46 @@
    },
    {
     "industry": "Insurance",
-    "base": 66,
+    "base": 60,
     "mom": 4,
-    "share": 6.0606,
-    "lift": 0.4256,
-    "z": -1.9014,
-    "median63": 0.1859,
-    "median21": -3.2033,
-    "pace": -3.2653,
-    "lift_then": 0.3287,
-    "dlift": 0.0969,
+    "share": 6.6667,
+    "lift": 0.4566,
+    "z": -1.7404,
+    "median63": 0.4304,
+    "median21": -3.2195,
+    "pace": -3.363,
+    "lift_then": 0.3581,
+    "dlift": 0.0985,
     "mom_list": [
      [
       "LIFE",
-      35.3583
+      35.3288
      ],
      [
       "RYAN",
-      26.7902
+      28.5319
      ],
      [
       "MRSH",
-      22.7198
+      24.2693
      ],
      [
       "AJG",
-      22.2435
+      23.097
      ]
     ],
     "members": [
      [
       "Property-Casualty Insurers",
-      31
+      28
      ],
      [
       "Specialty Insurers",
-      17
+      15
      ],
      [
       "Life Insurance",
-      14
+      13
      ],
      [
       "Accident &Health Insurance",
@@ -4989,68 +4969,68 @@
    },
    {
     "industry": "Media",
-    "base": 29,
+    "base": 27,
     "mom": 13,
-    "share": 44.8276,
-    "lift": 3.1481,
-    "z": 4.7137,
-    "median63": 19.1743,
-    "median21": 8.1526,
-    "pace": 1.7612,
+    "share": 48.1481,
+    "lift": 3.2977,
+    "z": 4.9366,
+    "median63": 19.8391,
+    "median21": 15.6891,
+    "pace": 9.076,
     "lift_then": 0.0,
-    "dlift": 3.1481,
+    "dlift": 3.2977,
     "mom_list": [
      [
       "GTN",
-      74.8908
+      69.6507
      ],
      [
       "CHTR",
-      50.6646
+      53.6575
      ],
      [
       "SBGI",
-      40.9479
+      38.3838
      ],
      [
       "LBTYK",
-      31.6017
+      32.5758
      ],
      [
       "LBTYA",
-      29.9578
+      30.6962
      ],
      [
       "EVC",
-      29.9492
+      28.1726
      ],
      [
       "LILAK",
-      29.3839
-     ],
-     [
-      "TME",
-      27.9805
-     ],
-     [
-      "VSNT",
-      25.6659
+      26.7773
      ],
      [
       "NYT",
-      25.6423
+      26.6764
      ],
      [
-      "NXST",
-      25.6206
+      "TME",
+      26.399
      ],
      [
       "SIRI",
-      24.6575
+      26.1416
+     ],
+     [
+      "VSNT",
+      24.6973
+     ],
+     [
+      "CMCSA",
+      20.1774
      ],
      [
       "SPOT",
-      21.2226
+      20.0509
      ]
     ],
     "members": [
@@ -5060,114 +5040,98 @@
      ],
      [
       "Cable & Other Pay Television Services",
-      8
-     ],
-     [
-      "Movies/Entertainment",
-      4
+      7
      ],
      [
       "Newspapers/Magazines",
       4
      ],
      [
+      "Movies/Entertainment",
+      4
+     ],
+     [
       "Publishing",
-      2
+      1
      ]
     ]
    },
    {
     "industry": "Medical Devices",
-    "base": 81,
-    "mom": 20,
-    "share": 24.6914,
-    "lift": 1.734,
-    "z": 2.6918,
-    "median63": 4.2553,
-    "median21": 4.5207,
-    "pace": 3.1023,
-    "lift_then": 1.8465,
-    "dlift": -0.1125,
+    "base": 78,
+    "mom": 16,
+    "share": 20.5128,
+    "lift": 1.4049,
+    "z": 1.4787,
+    "median63": 3.4535,
+    "median21": 5.181,
+    "pace": 4.0298,
+    "lift_then": 2.2035,
+    "dlift": -0.7986,
     "mom_list": [
      [
       "GKOS",
-      79.1387
+      82.064
      ],
      [
       "RCEL",
-      74.2466
-     ],
-     [
-      "TRUP",
-      71.6783
+      76.7123
      ],
      [
       "SGHT",
-      71.1765
+      73.1765
      ],
      [
       "PRCT",
-      65.5058
-     ],
-     [
-      "CDNA",
-      58.6448
+      71.6971
      ],
      [
       "AXGN",
-      52.6085
+      54.7784
      ],
      [
-      "RXST",
-      50.5155
-     ],
-     [
-      "EMBC",
-      35.8423
-     ],
-     [
-      "TFX",
-      34.9487
+      "CDNA",
+      52.2187
      ],
      [
       "SIBN",
-      32.3656
+      36.5591
      ],
      [
-      "CBLL",
-      32.3455
+      "TFX",
+      35.0883
+     ],
+     [
+      "EMBC",
+      33.6918
      ],
      [
       "CON",
-      28.5714
-     ],
-     [
-      "DCTH",
-      28.5088
-     ],
-     [
-      "STAA",
-      27.3737
+      30.756
      ],
      [
       "ACHC",
-      25.2192
+      27.5342
+     ],
+     [
+      "DCTH",
+      26.1905
      ],
      [
       "HAE",
-      25.014
+      25.3511
      ],
      [
       "LIVN",
-      24.7538
+      25.2462
      ],
      [
       "LH",
-      24.6628
+      24.9128
      ],
      [
       "MDLN",
-      20.5248
+      21.4869
      ]
     ],
     "members": [
@@ -5180,12 +5144,12 @@
       25
      ],
      [
-      "Ophthalmic Goods",
-      7
+      "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
+      6
      ],
      [
-      "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
-      7
+      "Ophthalmic Goods",
+      5
      ],
      [
       "Medical Electronics",
@@ -5195,21 +5159,26 @@
    },
    {
     "industry": "Metals & Mining",
-    "base": 45,
-    "mom": 0,
-    "share": 0.0,
-    "lift": 0.0,
-    "z": -2.7334,
-    "median63": -22.6917,
-    "median21": 8.572,
-    "pace": 16.1359,
+    "base": 42,
+    "mom": 1,
+    "share": 2.381,
+    "lift": 0.1631,
+    "z": -2.2427,
+    "median63": -24.1429,
+    "median21": 9.5682,
+    "pace": 17.6159,
     "lift_then": 0.0,
-    "dlift": 0.0,
-    "mom_list": [],
+    "dlift": 0.1631,
+    "mom_list": [
+     [
+      "ATI",
+      20.4365
+     ]
+    ],
     "members": [
      [
       "Metal Mining",
-      13
+      12
      ],
      [
       "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
@@ -5217,7 +5186,7 @@
      ],
      [
       "Steel/Iron Ore",
-      10
+      8
      ],
      [
       "Coal Mining",
@@ -5235,38 +5204,38 @@
    },
    {
     "industry": "Oil & Gas",
-    "base": 79,
+    "base": 74,
     "mom": 3,
-    "share": 3.7975,
-    "lift": 0.2667,
-    "z": -2.6559,
-    "median63": -5.5276,
-    "median21": -0.7301,
-    "pace": 1.1125,
+    "share": 4.0541,
+    "lift": 0.2777,
+    "z": -2.5693,
+    "median63": -6.5633,
+    "median21": -0.7533,
+    "pace": 1.4344,
     "lift_then": 0.0,
-    "dlift": 0.2667,
+    "dlift": 0.2777,
     "mom_list": [
      [
       "BIP",
-      38.0182
+      43.0437
      ],
      [
       "CTRI",
-      25.3842
+      26.7724
      ],
      [
       "RRC",
-      22.7495
+      22.3111
      ]
     ],
     "members": [
      [
       "Oil & Gas Production",
-      55
+      51
      ],
      [
       "Integrated oil Companies",
-      15
+      14
      ],
      [
       "Oil/Gas Transmission",
@@ -5280,14 +5249,14 @@
    },
    {
     "industry": "Oil Services",
-    "base": 22,
+    "base": 20,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -1.9112,
-    "median63": -15.6583,
-    "median21": 5.9487,
-    "pace": 11.1681,
+    "z": -1.8492,
+    "median63": -14.4115,
+    "median21": 8.1239,
+    "pace": 12.9277,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -5298,24 +5267,28 @@
      ],
      [
       "Oil and Gas Field Machinery",
-      10
+      8
      ]
     ]
    },
    {
     "industry": "Other",
-    "base": 1,
+    "base": 4,
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -0.4075,
-    "median63": 7.4332,
-    "median21": -1.2509,
-    "pace": -3.7287,
+    "z": -0.827,
+    "median63": 0.1009,
+    "median21": 0.4663,
+    "pace": 0.4327,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
     "members": [
+     [
+      "Blank Checks",
+      3
+     ],
      [
       "Miscellaneous",
       1
@@ -5328,10 +5301,10 @@
     "mom": 0,
     "share": 0.0,
     "lift": 0.0,
-    "z": -2.3408,
-    "median63": -23.9834,
-    "median21": 12.6932,
-    "pace": 20.6877,
+    "z": -2.3753,
+    "median63": -22.9876,
+    "median21": 13.8572,
+    "pace": 21.5197,
     "lift_then": 0.0,
     "dlift": 0.0,
     "mom_list": [],
@@ -5344,58 +5317,58 @@
    },
    {
     "industry": "Real Estate",
-    "base": 135,
+    "base": 123,
     "mom": 8,
-    "share": 5.9259,
-    "lift": 0.4162,
-    "z": -2.7642,
-    "median63": 1.3002,
-    "median21": 2.945,
-    "pace": 2.5116,
+    "share": 6.5041,
+    "lift": 0.4455,
+    "z": -2.543,
+    "median63": 2.1993,
+    "median21": 4.2099,
+    "pace": 3.4768,
     "lift_then": 0.0,
-    "dlift": 0.4162,
+    "dlift": 0.4455,
     "mom_list": [
      [
       "ESRT",
-      30.0242
+      33.8983
      ],
      [
       "CCI",
-      28.6772
+      28.8765
      ],
      [
       "AHR",
-      24.4487
+      25.8027
      ],
      [
       "SMA",
-      23.8952
-     ],
-     [
-      "INN",
-      23.2804
-     ],
-     [
-      "VAC",
-      22.469
+      24.3371
      ],
      [
       "JAN",
-      21.7862
+      22.8011
+     ],
+     [
+      "VAC",
+      22.2905
+     ],
+     [
+      "INN",
+      21.6931
      ],
      [
       "OUT",
-      20.4892
+      21.4109
      ]
     ],
     "members": [
      [
       "Real Estate Investment Trusts",
-      109
+      103
      ],
      [
       "Real Estate",
-      23
+      17
      ],
      [
       "Building operators",
@@ -5406,51 +5379,55 @@
    {
     "industry": "Restaurants",
     "base": 30,
-    "mom": 9,
-    "share": 30.0,
-    "lift": 2.1068,
-    "z": 2.4702,
-    "median63": 11.306,
-    "median21": 3.9262,
-    "pace": 0.1575,
-    "lift_then": 3.5611,
-    "dlift": -1.4542,
+    "mom": 10,
+    "share": 33.3333,
+    "lift": 2.283,
+    "z": 2.9057,
+    "median63": 12.4795,
+    "median21": 4.2183,
+    "pace": 0.0585,
+    "lift_then": 3.5807,
+    "dlift": -1.2977,
     "mom_list": [
      [
-      "SG",
-      63.9429
-     ],
-     [
       "WING",
-      53.9436
+      64.9571
      ],
      [
-      "WEN",
-      43.5364
+      "SG",
+      62.6459
      ],
      [
       "PTLO",
-      41.3699
+      48.0822
+     ],
+     [
+      "WEN",
+      44.1308
      ],
      [
       "FWRG",
-      36.3725
+      35.4902
      ],
      [
       "CBRL",
-      31.0396
+      31.8813
      ],
      [
       "YUMC",
-      29.1554
+      28.6414
+     ],
+     [
+      "PLAY",
+      28.4875
      ],
      [
       "CHA",
-      26.2411
+      24.9114
      ],
      [
       "BLMN",
-      23.5088
+      21.4035
      ]
     ],
     "members": [
@@ -5462,70 +5439,70 @@
    },
    {
     "industry": "Retail",
-    "base": 58,
+    "base": 54,
     "mom": 12,
-    "share": 20.6897,
-    "lift": 1.453,
-    "z": 1.4057,
-    "median63": 5.3331,
-    "median21": -1.9239,
-    "pace": -3.7016,
-    "lift_then": 2.9471,
-    "dlift": -1.4941,
+    "share": 22.2222,
+    "lift": 1.522,
+    "z": 1.5861,
+    "median63": 6.0967,
+    "median21": -3.4378,
+    "pace": -5.4701,
+    "lift_then": 3.1828,
+    "dlift": -1.6608,
     "mom_list": [
      [
       "BNED",
-      49.6878
+      51.6503
      ],
      [
       "REAL",
-      49.5358
+      48.225
      ],
      [
       "CHWY",
-      46.5229
-     ],
-     [
-      "BOBS",
-      38.6146
+      44.9596
      ],
      [
       "ANF",
-      37.1418
+      42.4801
      ],
      [
-      "GCT",
-      31.7905
-     ],
-     [
-      "DLTR",
-      29.9222
+      "BOBS",
+      40.3832
      ],
      [
       "KSS",
-      28.7559
+      33.216
+     ],
+     [
+      "DLTR",
+      30.8413
      ],
      [
       "CPNG",
-      28.6415
-     ],
-     [
-      "TBBB",
-      25.4978
+      27.0308
      ],
      [
       "CDW",
-      25.3284
+      26.4847
+     ],
+     [
+      "TBBB",
+      25.9037
      ],
      [
       "AEO",
-      20.9799
+      21.2312
+     ],
+     [
+      "OLLI",
+      20.7602
      ]
     ],
     "members": [
      [
       "Other Specialty Stores",
-      15
+      14
      ],
      [
       "Department/Specialty Retail Stores",
@@ -5537,52 +5514,52 @@
      ],
      [
       "Catalog/Specialty Distribution",
-      10
+      9
      ],
      [
       "Food Chains",
       6
      ],
      [
-      "Books",
-      3
-     ],
-     [
       "Consumer Electronics/Video Chains",
       2
+     ],
+     [
+      "Books",
+      1
      ]
     ]
    },
    {
     "industry": "Semiconductors",
-    "base": 79,
+    "base": 77,
     "mom": 2,
-    "share": 2.5316,
-    "lift": 0.1778,
-    "z": -2.9778,
-    "median63": -23.781,
-    "median21": 12.711,
-    "pace": 20.638,
-    "lift_then": 0.5409,
-    "dlift": -0.3631,
+    "share": 2.5974,
+    "lift": 0.1779,
+    "z": -2.9829,
+    "median63": -23.4478,
+    "median21": 14.7098,
+    "pace": 22.5257,
+    "lift_then": 0.558,
+    "dlift": -0.3801,
     "mom_list": [
      [
       "LSCC",
-      54.0194
+      51.159
      ],
      [
       "P",
-      24.5508
+      26.9403
      ]
     ],
     "members": [
      [
       "Semiconductors",
-      64
+      63
      ],
      [
       "Electronic Components",
-      14
+      13
      ],
      [
       "Electronics Distribution",
@@ -5592,227 +5569,207 @@
    },
    {
     "industry": "Shipping",
-    "base": 26,
+    "base": 27,
     "mom": 4,
-    "share": 15.3846,
-    "lift": 1.0804,
-    "z": 0.1671,
-    "median63": 5.6177,
-    "median21": 11.1846,
-    "pace": 9.3121,
-    "lift_then": 0.8218,
-    "dlift": 0.2586,
+    "share": 14.8148,
+    "lift": 1.0147,
+    "z": 0.0315,
+    "median63": 2.4408,
+    "median21": 12.0549,
+    "pace": 11.2412,
+    "lift_then": 0.0,
+    "dlift": 1.0147,
     "mom_list": [
      [
+      "NCT",
+      62.9834
+     ],
+     [
       "CCL",
-      40.0917
+      39.4495
      ],
      [
       "RCL",
-      34.0903
+      34.4377
      ],
      [
       "NCLH",
-      29.7602
-     ],
-     [
-      "VIK",
-      20.1993
+      30.3244
      ]
     ],
     "members": [
      [
       "Marine Transportation",
-      26
+      27
      ]
     ]
    },
    {
     "industry": "Software",
-    "base": 147,
-    "mom": 41,
-    "share": 27.8912,
-    "lift": 1.9587,
-    "z": 4.7365,
-    "median63": 2.6474,
-    "median21": 7.8043,
-    "pace": 6.9218,
-    "lift_then": 3.0523,
-    "dlift": -1.0936,
+    "base": 141,
+    "mom": 36,
+    "share": 25.5319,
+    "lift": 1.7487,
+    "z": 3.6759,
+    "median63": 1.9876,
+    "median21": 6.6234,
+    "pace": 5.9609,
+    "lift_then": 2.895,
+    "dlift": -1.1464,
     "mom_list": [
      [
       "BMBL",
-      125.3731
-     ],
-     [
-      "ZIP",
-      109.4972
+      124.6269
      ],
      [
       "NTSK",
-      109.4238
+      110.1239
      ],
      [
       "GDYN",
-      103.2468
+      96.7532
      ],
      [
       "BRZE",
-      80.7112
+      80.1314
      ],
      [
       "NAVN",
-      63.6317
+      64.5982
      ],
      [
       "APP",
-      57.843
+      57.4909
      ],
      [
       "BB",
-      56.2053
-     ],
-     [
-      "RPD",
-      54.2399
+      56.9212
      ],
      [
       "RBLX",
-      53.9702
+      56.6646
      ],
      [
       "TENB",
-      50.759
+      52.5531
      ],
      [
       "APPN",
-      49.9473
+      50.0527
+     ],
+     [
+      "RPD",
+      46.6005
      ],
      [
       "VERX",
-      49.0614
-     ],
-     [
-      "PCOR",
-      47.6107
+      45.4778
      ],
      [
       "AVPT",
-      46.0366
+      45.122
      ],
      [
-      "YOU",
-      44.6787
-     ],
-     [
-      "VIA",
-      42.8571
+      "PCOR",
+      44.0658
      ],
      [
       "S",
-      41.1618
+      42.4066
      ],
      [
-      "AMPL",
-      41.076
+      "VIA",
+      41.9431
      ],
      [
       "BOX",
-      40.1404
-     ],
-     [
-      "PRCH",
-      39.7953
+      40.3541
      ],
      [
       "PTC",
-      39.7863
+      39.9074
      ],
      [
-      "PUBM",
-      39.5016
+      "PRCH",
+      38.3805
      ],
      [
-      "IQMX",
-      39.2614
+      "AMPL",
+      37.4773
+     ],
+     [
+      "YOU",
+      36.1182
      ],
      [
       "BILL",
-      34.277
+      34.3206
      ],
      [
-      "MGNI",
-      33.2086
-     ],
-     [
-      "SAIL",
-      29.0986
-     ],
-     [
-      "NABL",
-      27.9518
-     ],
-     [
-      "ZETA",
-      27.7274
+      "IQMX",
+      32.3615
      ],
      [
       "CHKP",
-      26.7215
+      31.0995
+     ],
+     [
+      "MGNI",
+      30.9227
+     ],
+     [
+      "SAIL",
+      29.659
      ],
      [
       "QLYS",
-      25.6724
+      27.6314
      ],
      [
       "FROG",
-      25.398
-     ],
-     [
-      "CERT",
-      24.537
-     ],
-     [
-      "GEN",
-      23.8658
+      27.2068
      ],
      [
       "SHOP",
-      23.6546
+      25.3899
+     ],
+     [
+      "ZETA",
+      23.5314
      ],
      [
       "PCTY",
-      23.4991
+      23.2762
      ],
      [
-      "TYL",
-      22.819
+      "GEN",
+      22.8746
      ],
      [
-      "TTD",
-      21.6877
+      "CERT",
+      22.5694
      ],
      [
       "RBRK",
-      21.4589
+      22.2203
      ],
      [
       "CVLT",
-      20.4577
+      21.8363
      ],
      [
       "ALRM",
-      20.3187
+      20.1312
      ]
     ],
     "members": [
      [
       "Computer Software: Prepackaged Software",
-      110
+      109
      ],
      [
       "Computer Software: Programming Data Processing",
-      34
+      29
      ],
      [
       "Retail: Computer Software & Peripheral Equipment",
@@ -5825,37 +5782,37 @@
     "base": 43,
     "mom": 6,
     "share": 13.9535,
-    "lift": 0.9799,
-    "z": -0.0537,
-    "median63": 0.999,
-    "median21": 1.7918,
-    "pace": 1.4588,
-    "lift_then": 0.9938,
-    "dlift": -0.0139,
+    "lift": 0.9557,
+    "z": -0.1202,
+    "median63": 4.0263,
+    "median21": 4.4869,
+    "pace": 3.1448,
+    "lift_then": 0.9993,
+    "dlift": -0.0436,
     "mom_list": [
      [
       "RXO",
-      49.0946
+      49.6479
      ],
      [
       "LIND",
-      48.2923
+      48.2189
      ],
      [
       "ULCC",
-      38.1849
+      40.5822
      ],
      [
       "GXO",
-      25.8015
+      27.5923
      ],
      [
       "VLRS",
-      21.5453
+      23.6256
      ],
      [
       "BCO",
-      20.0171
+      23.3232
      ]
     ],
     "members": [
@@ -5883,91 +5840,95 @@
    },
    {
     "industry": "Travel & Leisure",
-    "base": 56,
+    "base": 49,
     "mom": 7,
-    "share": 12.5,
-    "lift": 0.8778,
-    "z": -0.3725,
-    "median63": 7.8401,
-    "median21": 1.7684,
-    "pace": -0.8449,
-    "lift_then": 0.3815,
-    "dlift": 0.4963,
+    "share": 14.2857,
+    "lift": 0.9784,
+    "z": -0.0624,
+    "median63": 6.882,
+    "median21": 2.0459,
+    "pace": -0.2481,
+    "lift_then": 0.0,
+    "dlift": 0.9784,
     "mom_list": [
      [
       "OSW",
-      37.2866
+      35.9389
      ],
      [
       "PLNT",
-      34.4146
-     ],
-     [
-      "UTI",
-      31.8805
+      34.9024
      ],
      [
       "DIS",
-      27.7305
+      30.4272
+     ],
+     [
+      "UTI",
+      29.334
      ],
      [
       "TNL",
-      24.8692
-     ],
-     [
-      "HTHT",
-      24.6143
+      25.6618
      ],
      [
       "WMG",
-      23.9691
+      24.9264
+     ],
+     [
+      "HTHT",
+      24.0299
      ]
     ],
     "members": [
      [
       "Hotels/Resorts",
-      23
+      22
      ],
      [
       "Services-Misc. Amusement & Recreation",
-      17
+      15
      ],
      [
       "Other Consumer Services",
-      16
+      12
      ]
     ]
    },
    {
     "industry": "Utilities & Power",
-    "base": 67,
-    "mom": 3,
-    "share": 4.4776,
-    "lift": 0.3145,
-    "z": -2.2865,
-    "median63": 6.2179,
-    "median21": 1.0649,
-    "pace": -1.0078,
+    "base": 64,
+    "mom": 4,
+    "share": 6.25,
+    "lift": 0.4281,
+    "z": -1.8919,
+    "median63": 7.3608,
+    "median21": 1.0995,
+    "pace": -1.3541,
     "lift_then": 0.0,
-    "dlift": 0.3145,
+    "dlift": 0.4281,
     "mom_list": [
      [
       "TLN",
-      40.3376
+      45.6816
      ],
      [
       "TAC",
-      29.0377
+      30.3766
      ],
      [
       "BEPC",
-      24.846
+      22.7926
+     ],
+     [
+      "EIX",
+      20.2766
      ]
     ],
     "members": [
      [
       "Electric Utilities: Central",
-      34
+      32
      ],
      [
       "Natural Gas Distribution",
@@ -5979,62 +5940,3208 @@
      ],
      [
       "Water Supply",
-      4
+      3
      ]
     ]
    }
   ]
  },
  "coverage": {
-  "session": "2026-12-22",
-  "liquid_priced": 2388,
-  "liquid_total": 2389,
-  "missing_liquid": [
-   "RAC"
-  ]
+  "session": "2026-12-23",
+  "liquid_priced": 5,
+  "liquid_total": 5,
+  "missing_liquid": []
  },
- "themes": null,
+ "themes": {
+  "rel_closes": {
+   "SPY": [
+    [
+     "2026-08-28",
+     764.9503
+    ],
+    [
+     "2026-08-31",
+     762.6635
+    ],
+    [
+     "2026-09-01",
+     757.4236
+    ],
+    [
+     "2026-09-02",
+     760.7842
+    ],
+    [
+     "2026-09-03",
+     768.7485
+    ],
+    [
+     "2026-09-04",
+     765.7855
+    ],
+    [
+     "2026-09-08",
+     761.5797
+    ],
+    [
+     "2026-09-09",
+     758.04
+    ],
+    [
+     "2026-09-10",
+     753.4962
+    ],
+    [
+     "2026-09-11",
+     759.9193
+    ],
+    [
+     "2026-09-14",
+     756.5287
+    ],
+    [
+     "2026-09-15",
+     753.0587
+    ],
+    [
+     "2026-09-16",
+     749.7378
+    ],
+    [
+     "2026-09-17",
+     758.2389
+    ],
+    [
+     "2026-09-18",
+     759.2147
+    ],
+    [
+     "2026-09-21",
+     770.9863
+    ],
+    [
+     "2026-09-22",
+     770.8668
+    ],
+    [
+     "2026-09-23",
+     765.3148
+    ],
+    [
+     "2026-09-24",
+     764.6869
+    ],
+    [
+     "2026-09-25",
+     768.8433
+    ],
+    [
+     "2026-09-28",
+     763.122
+    ],
+    [
+     "2026-09-29",
+     761.7166
+    ],
+    [
+     "2026-09-30",
+     760.1517
+    ],
+    [
+     "2026-10-01",
+     761.5073
+    ],
+    [
+     "2026-10-02",
+     767.1389
+    ],
+    [
+     "2026-10-05",
+     772.3121
+    ],
+    [
+     "2026-10-06",
+     776.5582
+    ],
+    [
+     "2026-10-07",
+     774.6942
+    ],
+    [
+     "2026-10-08",
+     771.415
+    ],
+    [
+     "2026-10-09",
+     776.0399
+    ],
+    [
+     "2026-10-12",
+     775.5714
+    ],
+    [
+     "2026-10-13",
+     775.4817
+    ],
+    [
+     "2026-10-14",
+     767.099
+    ],
+    [
+     "2026-10-15",
+     769.2819
+    ],
+    [
+     "2026-10-16",
+     760.7697
+    ],
+    [
+     "2026-10-19",
+     763.9891
+    ],
+    [
+     "2026-10-20",
+     766.5508
+    ],
+    [
+     "2026-10-21",
+     770.5777
+    ],
+    [
+     "2026-10-22",
+     761.4774
+    ],
+    [
+     "2026-10-23",
+     757.5003
+    ],
+    [
+     "2026-10-26",
+     762.8828
+    ],
+    [
+     "2026-10-27",
+     767.1588
+    ],
+    [
+     "2026-10-28",
+     769.8002
+    ],
+    [
+     "2026-10-29",
+     766.8598
+    ],
+    [
+     "2026-10-30",
+     753.2641
+    ],
+    [
+     "2026-11-02",
+     749.6559
+    ],
+    [
+     "2026-11-03",
+     751.8986
+    ],
+    [
+     "2026-11-04",
+     764.3181
+    ],
+    [
+     "2026-11-05",
+     730.618
+    ],
+    [
+     "2026-11-06",
+     732.9005
+    ],
+    [
+     "2026-11-09",
+     750.244
+    ],
+    [
+     "2026-11-10",
+     747.483
+    ],
+    [
+     "2026-11-11",
+     757.3408
+    ],
+    [
+     "2026-11-12",
+     754.6596
+    ],
+    [
+     "2026-11-13",
+     751.9185
+    ],
+    [
+     "2026-11-16",
+     737.5454
+    ],
+    [
+     "2026-11-17",
+     730.0598
+    ],
+    [
+     "2026-11-18",
+     727.8271
+    ],
+    [
+     "2026-11-19",
+     713.5436
+    ],
+    [
+     "2026-11-20",
+     687.5683
+    ],
+    [
+     "2026-11-23",
+     719.9427
+    ],
+    [
+     "2026-11-24",
+     716.4442
+    ],
+    [
+     "2026-11-25",
+     714.371
+    ],
+    [
+     "2026-11-27",
+     725.9532
+    ],
+    [
+     "2026-11-30",
+     730.5382
+    ],
+    [
+     "2026-12-01",
+     736.6483
+    ],
+    [
+     "2026-12-02",
+     736.4589
+    ],
+    [
+     "2026-12-03",
+     736.7779
+    ],
+    [
+     "2026-12-04",
+     725.714
+    ],
+    [
+     "2026-12-07",
+     718.7965
+    ],
+    [
+     "2026-12-08",
+     722.006
+    ],
+    [
+     "2026-12-09",
+     722.3948
+    ],
+    [
+     "2026-12-10",
+     701.2138
+    ],
+    [
+     "2026-12-11",
+     702.998
+    ],
+    [
+     "2026-12-14",
+     695.1636
+    ],
+    [
+     "2026-12-15",
+     686.3323
+    ],
+    [
+     "2026-12-16",
+     693.8878
+    ],
+    [
+     "2026-12-17",
+     716.803
+    ],
+    [
+     "2026-12-18",
+     727.39
+    ],
+    [
+     "2026-12-21",
+     731.48
+    ],
+    [
+     "2026-12-23",
+     734.44
+    ]
+   ],
+   "RSP": [
+    [
+     "2026-08-28",
+     219.0384
+    ],
+    [
+     "2026-08-31",
+     217.7482
+    ],
+    [
+     "2026-09-01",
+     215.9616
+    ],
+    [
+     "2026-09-02",
+     216.9641
+    ],
+    [
+     "2026-09-03",
+     218.4032
+    ],
+    [
+     "2026-09-04",
+     217.3611
+    ],
+    [
+     "2026-09-08",
+     215.1081
+    ],
+    [
+     "2026-09-09",
+     213.0337
+    ],
+    [
+     "2026-09-10",
+     211.5747
+    ],
+    [
+     "2026-09-11",
+     213.262
+    ],
+    [
+     "2026-09-14",
+     213.4009
+    ],
+    [
+     "2026-09-15",
+     212.3588
+    ],
+    [
+     "2026-09-16",
+     210.6914
+    ],
+    [
+     "2026-09-17",
+     211.7137
+    ],
+    [
+     "2026-09-18",
+     210.7013
+    ],
+    [
+     "2026-09-21",
+     211.8819
+    ],
+    [
+     "2026-09-22",
+     212.0014
+    ],
+    [
+     "2026-09-23",
+     210.517
+    ],
+    [
+     "2026-09-24",
+     209.4709
+    ],
+    [
+     "2026-09-25",
+     210.3177
+    ],
+    [
+     "2026-09-28",
+     208.9529
+    ],
+    [
+     "2026-09-29",
+     208.7138
+    ],
+    [
+     "2026-09-30",
+     207.2393
+    ],
+    [
+     "2026-10-01",
+     208.2157
+    ],
+    [
+     "2026-10-02",
+     208.9429
+    ],
+    [
+     "2026-10-05",
+     210.3277
+    ],
+    [
+     "2026-10-06",
+     211.5332
+    ],
+    [
+     "2026-10-07",
+     209.8097
+    ],
+    [
+     "2026-10-08",
+     211.0749
+    ],
+    [
+     "2026-10-09",
+     212.2405
+    ],
+    [
+     "2026-10-12",
+     212.39
+    ],
+    [
+     "2026-10-13",
+     212.4995
+    ],
+    [
+     "2026-10-14",
+     211.2941
+    ],
+    [
+     "2026-10-15",
+     214.1932
+    ],
+    [
+     "2026-10-16",
+     213.2866
+    ],
+    [
+     "2026-10-19",
+     212.5992
+    ],
+    [
+     "2026-10-20",
+     215.0499
+    ],
+    [
+     "2026-10-21",
+     215.827
+    ],
+    [
+     "2026-10-22",
+     217.4011
+    ],
+    [
+     "2026-10-23",
+     215.7274
+    ],
+    [
+     "2026-10-26",
+     216.4745
+    ],
+    [
+     "2026-10-27",
+     216.7037
+    ],
+    [
+     "2026-10-28",
+     216.614
+    ],
+    [
+     "2026-10-29",
+     219.2142
+    ],
+    [
+     "2026-10-30",
+     217.4907
+    ],
+    [
+     "2026-11-02",
+     219.1545
+    ],
+    [
+     "2026-11-03",
+     218.4372
+    ],
+    [
+     "2026-11-04",
+     222.4919
+    ],
+    [
+     "2026-11-05",
+     216.0561
+    ],
+    [
+     "2026-11-06",
+     215.2392
+    ],
+    [
+     "2026-11-09",
+     220.1208
+    ],
+    [
+     "2026-11-10",
+     220.0511
+    ],
+    [
+     "2026-11-11",
+     221.8144
+    ],
+    [
+     "2026-11-12",
+     219.8917
+    ],
+    [
+     "2026-11-13",
+     220.33
+    ],
+    [
+     "2026-11-16",
+     218.1084
+    ],
+    [
+     "2026-11-17",
+     214.9503
+    ],
+    [
+     "2026-11-18",
+     214.6215
+    ],
+    [
+     "2026-11-19",
+     210.8358
+    ],
+    [
+     "2026-11-20",
+     206.6615
+    ],
+    [
+     "2026-11-23",
+     212.0213
+    ],
+    [
+     "2026-11-24",
+     213.1571
+    ],
+    [
+     "2026-11-25",
+     214.9304
+    ],
+    [
+     "2026-11-27",
+     217.5605
+    ],
+    [
+     "2026-11-30",
+     216.883
+    ],
+    [
+     "2026-12-01",
+     217.7697
+    ],
+    [
+     "2026-12-02",
+     218.7958
+    ],
+    [
+     "2026-12-03",
+     219.1146
+    ],
+    [
+     "2026-12-04",
+     218.9552
+    ],
+    [
+     "2026-12-07",
+     216.9627
+    ],
+    [
+     "2026-12-08",
+     216.9627
+    ],
+    [
+     "2026-12-09",
+     217.4409
+    ],
+    [
+     "2026-12-10",
+     211.4535
+    ],
+    [
+     "2026-12-11",
+     211.1148
+    ],
+    [
+     "2026-12-14",
+     209.4411
+    ],
+    [
+     "2026-12-15",
+     206.6615
+    ],
+    [
+     "2026-12-16",
+     208.1758
+    ],
+    [
+     "2026-12-17",
+     211.7723
+    ],
+    [
+     "2026-12-18",
+     214.233
+    ],
+    [
+     "2026-12-21",
+     214.79
+    ],
+    [
+     "2026-12-23",
+     216.06
+    ]
+   ],
+   "IWM": [
+    [
+     "2026-08-28",
+     293.788
+    ],
+    [
+     "2026-08-31",
+     291.9801
+    ],
+    [
+     "2026-09-01",
+     288.6424
+    ],
+    [
+     "2026-09-02",
+     292.0595
+    ],
+    [
+     "2026-09-03",
+     293.2317
+    ],
+    [
+     "2026-09-04",
+     294.0463
+    ],
+    [
+     "2026-09-08",
+     292.7152
+    ],
+    [
+     "2026-09-09",
+     288.7119
+    ],
+    [
+     "2026-09-10",
+     285.7914
+    ],
+    [
+     "2026-09-11",
+     286.9735
+    ],
+    [
+     "2026-09-14",
+     286.0
+    ],
+    [
+     "2026-09-15",
+     283.9882
+    ],
+    [
+     "2026-09-16",
+     282.7731
+    ],
+    [
+     "2026-09-17",
+     284.277
+    ],
+    [
+     "2026-09-18",
+     282.9524
+    ],
+    [
+     "2026-09-21",
+     284.4264
+    ],
+    [
+     "2026-09-22",
+     286.0498
+    ],
+    [
+     "2026-09-23",
+     280.7812
+    ],
+    [
+     "2026-09-24",
+     280.5222
+    ],
+    [
+     "2026-09-25",
+     280.831
+    ],
+    [
+     "2026-09-28",
+     278.8889
+    ],
+    [
+     "2026-09-29",
+     277.8829
+    ],
+    [
+     "2026-09-30",
+     276.7675
+    ],
+    [
+     "2026-10-01",
+     277.8929
+    ],
+    [
+     "2026-10-02",
+     280.3828
+    ],
+    [
+     "2026-10-05",
+     282.2353
+    ],
+    [
+     "2026-10-06",
+     280.2035
+    ],
+    [
+     "2026-10-07",
+     276.5782
+    ],
+    [
+     "2026-10-08",
+     276.4488
+    ],
+    [
+     "2026-10-09",
+     277.8132
+    ],
+    [
+     "2026-10-12",
+     276.7774
+    ],
+    [
+     "2026-10-13",
+     275.5823
+    ],
+    [
+     "2026-10-14",
+     270.2738
+    ],
+    [
+     "2026-10-15",
+     273.9688
+    ],
+    [
+     "2026-10-16",
+     269.3476
+    ],
+    [
+     "2026-10-19",
+     270.1841
+    ],
+    [
+     "2026-10-20",
+     274.666
+    ],
+    [
+     "2026-10-21",
+     275.3632
+    ],
+    [
+     "2026-10-22",
+     275.5524
+    ],
+    [
+     "2026-10-23",
+     274.6361
+    ],
+    [
+     "2026-10-26",
+     275.8711
+    ],
+    [
+     "2026-10-27",
+     279.0482
+    ],
+    [
+     "2026-10-28",
+     280.1537
+    ],
+    [
+     "2026-10-29",
+     282.8627
+    ],
+    [
+     "2026-10-30",
+     278.2016
+    ],
+    [
+     "2026-11-02",
+     278.0124
+    ],
+    [
+     "2026-11-03",
+     278.6598
+    ],
+    [
+     "2026-11-04",
+     282.8727
+    ],
+    [
+     "2026-11-05",
+     269.8854
+    ],
+    [
+     "2026-11-06",
+     272.5645
+    ],
+    [
+     "2026-11-09",
+     281.3688
+    ],
+    [
+     "2026-11-10",
+     279.4466
+    ],
+    [
+     "2026-11-11",
+     281.9464
+    ],
+    [
+     "2026-11-12",
+     277.3152
+    ],
+    [
+     "2026-11-13",
+     276.4189
+    ],
+    [
+     "2026-11-16",
+     271.8375
+    ],
+    [
+     "2026-11-17",
+     267.9632
+    ],
+    [
+     "2026-11-18",
+     269.0288
+    ],
+    [
+     "2026-11-19",
+     263.1527
+    ],
+    [
+     "2026-11-20",
+     255.5734
+    ],
+    [
+     "2026-11-23",
+     264.6665
+    ],
+    [
+     "2026-11-24",
+     266.0609
+    ],
+    [
+     "2026-11-25",
+     267.7839
+    ],
+    [
+     "2026-11-27",
+     272.684
+    ],
+    [
+     "2026-11-30",
+     272.4948
+    ],
+    [
+     "2026-12-01",
+     274.407
+    ],
+    [
+     "2026-12-02",
+     275.8512
+    ],
+    [
+     "2026-12-03",
+     275.5922
+    ],
+    [
+     "2026-12-04",
+     274.6859
+    ],
+    [
+     "2026-12-07",
+     270.3435
+    ],
+    [
+     "2026-12-08",
+     269.3973
+    ],
+    [
+     "2026-12-09",
+     271.3395
+    ],
+    [
+     "2026-12-10",
+     263.063
+    ],
+    [
+     "2026-12-11",
+     262.1866
+    ],
+    [
+     "2026-12-14",
+     259.866
+    ],
+    [
+     "2026-12-15",
+     256.57
+    ],
+    [
+     "2026-12-16",
+     258.54
+    ],
+    [
+     "2026-12-17",
+     264.92
+    ],
+    [
+     "2026-12-18",
+     266.81
+    ],
+    [
+     "2026-12-21",
+     267.59
+    ],
+    [
+     "2026-12-23",
+     266.77
+    ]
+   ]
+  },
+  "extra_ex": {
+   "BOAT": {
+    "ex5": 3.7706,
+    "ex21": 3.6725,
+    "ex63": 4.6873,
+    "ex5_then": -4.5753,
+    "ex21_then": 3.2153,
+    "ex63_then": -3.3649,
+    "above50": true
+   },
+   "GDX": {
+    "ex5": -5.0116,
+    "ex21": 7.2147,
+    "ex63": -12.5992,
+    "ex5_then": -1.2193,
+    "ex21_then": 2.3898,
+    "ex63_then": -9.14,
+    "above50": false
+   },
+   "IAI": {
+    "ex5": -1.733,
+    "ex21": -2.6546,
+    "ex63": -1.5341,
+    "ex5_then": -1.0245,
+    "ex21_then": -1.7061,
+    "ex63_then": -1.0173,
+    "above50": false
+   },
+   "IBB": {
+    "ex5": -4.0049,
+    "ex21": 4.2463,
+    "ex63": 11.3023,
+    "ex5_then": 0.7938,
+    "ex21_then": 9.9703,
+    "ex63_then": 14.7572,
+    "above50": true
+   },
+   "IGV": {
+    "ex5": 0.2163,
+    "ex21": 6.1876,
+    "ex63": -0.147,
+    "ex5_then": -0.9529,
+    "ex21_then": 4.1865,
+    "ex63_then": 0.4921,
+    "above50": true
+   },
+   "IHF": {
+    "ex5": -2.6454,
+    "ex21": -3.3153,
+    "ex63": 6.632,
+    "ex5_then": 0.2821,
+    "ex21_then": -1.8389,
+    "ex63_then": 3.7982,
+    "above50": false
+   },
+   "IHI": {
+    "ex5": -3.7912,
+    "ex21": -3.4641,
+    "ex63": 14.5728,
+    "ex5_then": 2.2256,
+    "ex21_then": 4.2969,
+    "ex63_then": 15.3015,
+    "above50": true
+   },
+   "ITA": {
+    "ex5": -1.2518,
+    "ex21": 7.1541,
+    "ex63": 9.7953,
+    "ex5_then": 3.2982,
+    "ex21_then": 8.4414,
+    "ex63_then": 7.8331,
+    "above50": true
+   },
+   "IWM": {
+    "ex5": -3.0339,
+    "ex21": -2.4361,
+    "ex63": -0.9558,
+    "ex5_then": 0.1794,
+    "ex21_then": 1.5418,
+    "ex63_then": -0.8095,
+    "above50": false
+   },
+   "IYT": {
+    "ex5": -2.5504,
+    "ex21": -4.666,
+    "ex63": 4.7253,
+    "ex5_then": -0.2121,
+    "ex21_then": 0.567,
+    "ex63_then": 4.3689,
+    "above50": false
+   },
+   "KBE": {
+    "ex5": -4.0334,
+    "ex21": -14.6789,
+    "ex63": -6.9412,
+    "ex5_then": -3.1507,
+    "ex21_then": -7.3497,
+    "ex63_then": -7.5572,
+    "above50": false
+   },
+   "KIE": {
+    "ex5": -3.3313,
+    "ex21": -10.5018,
+    "ex63": 6.7288,
+    "ex5_then": -2.3777,
+    "ex21_then": -0.6287,
+    "ex63_then": 3.7897,
+    "above50": false
+   },
+   "OIH": {
+    "ex5": 4.1372,
+    "ex21": 1.0598,
+    "ex63": -6.0647,
+    "ex5_then": -5.4424,
+    "ex21_then": -6.0611,
+    "ex63_then": -11.5055,
+    "above50": false
+   },
+   "PAVE": {
+    "ex5": -0.6119,
+    "ex21": 1.7066,
+    "ex63": 3.7159,
+    "ex5_then": 0.0541,
+    "ex21_then": 2.8689,
+    "ex63_then": 3.2817,
+    "above50": true
+   },
+   "PEJ": {
+    "ex5": -4.9799,
+    "ex21": -0.0232,
+    "ex63": 15.9863,
+    "ex5_then": 2.23,
+    "ex21_then": 9.0646,
+    "ex63_then": 16.8017,
+    "above50": true
+   },
+   "RSP": {
+    "ex5": -2.4616,
+    "ex21": -2.2693,
+    "ex63": 6.6673,
+    "ex5_then": 0.193,
+    "ex21_then": 2.5189,
+    "ex63_then": 6.5443,
+    "above50": true
+   },
+   "SMH": {
+    "ex5": 3.5613,
+    "ex21": 6.3848,
+    "ex63": -20.6635,
+    "ex5_then": 1.7889,
+    "ex21_then": -7.1316,
+    "ex63_then": -16.4678,
+    "above50": false
+   },
+   "XBI": {
+    "ex5": -5.6353,
+    "ex21": 5.2817,
+    "ex63": 5.2843,
+    "ex5_then": 3.3162,
+    "ex21_then": 11.685,
+    "ex63_then": 8.9954,
+    "above50": true
+   },
+   "XHB": {
+    "ex5": -7.1519,
+    "ex21": -7.7761,
+    "ex63": 2.5753,
+    "ex5_then": -0.2259,
+    "ex21_then": 2.5895,
+    "ex63_then": 7.9878,
+    "above50": false
+   },
+   "XLB": {
+    "ex5": -3.4319,
+    "ex21": -3.968,
+    "ex63": 2.9149,
+    "ex5_then": -1.1807,
+    "ex21_then": 0.6237,
+    "ex63_then": 4.2094,
+    "above50": false
+   },
+   "XLC": {
+    "ex5": 1.3128,
+    "ex21": 10.1466,
+    "ex63": 7.9777,
+    "ex5_then": 1.5769,
+    "ex21_then": 8.0969,
+    "ex63_then": 4.3561,
+    "above50": true
+   },
+   "XLE": {
+    "ex5": 1.7522,
+    "ex21": -4.4363,
+    "ex63": 3.3618,
+    "ex5_then": -4.1558,
+    "ex21_then": -3.5928,
+    "ex63_then": -2.0559,
+    "above50": false
+   },
+   "XLF": {
+    "ex5": -1.4684,
+    "ex21": -4.6799,
+    "ex63": 6.2275,
+    "ex5_then": -1.3745,
+    "ex21_then": -1.2809,
+    "ex63_then": 3.2128,
+    "above50": false
+   },
+   "XLI": {
+    "ex5": -0.7682,
+    "ex21": 1.3401,
+    "ex63": 3.4613,
+    "ex5_then": 0.3957,
+    "ex21_then": 3.0406,
+    "ex63_then": 3.0678,
+    "above50": true
+   },
+   "XLK": {
+    "ex5": 2.9012,
+    "ex21": 5.2991,
+    "ex63": -10.4409,
+    "ex5_then": 0.2089,
+    "ex21_then": -2.0128,
+    "ex63_then": -8.8064,
+    "above50": false
+   },
+   "XLP": {
+    "ex5": -5.4596,
+    "ex21": -8.1411,
+    "ex63": 12.3228,
+    "ex5_then": 0.5052,
+    "ex21_then": 3.9039,
+    "ex63_then": 14.635,
+    "above50": false
+   },
+   "XLRE": {
+    "ex5": -3.4137,
+    "ex21": -0.6595,
+    "ex63": 11.7648,
+    "ex5_then": 3.6702,
+    "ex21_then": 6.7843,
+    "ex63_then": 10.9476,
+    "above50": true
+   },
+   "XLU": {
+    "ex5": -2.6742,
+    "ex21": -4.4371,
+    "ex63": 13.9864,
+    "ex5_then": 0.7552,
+    "ex21_then": 3.8406,
+    "ex63_then": 10.5819,
+    "above50": true
+   },
+   "XLV": {
+    "ex5": -4.3976,
+    "ex21": -4.9869,
+    "ex63": 10.9559,
+    "ex5_then": -0.0348,
+    "ex21_then": 1.8599,
+    "ex63_then": 13.6982,
+    "above50": false
+   },
+   "XLY": {
+    "ex5": -2.6065,
+    "ex21": -1.3001,
+    "ex63": 11.2772,
+    "ex5_then": 1.9287,
+    "ex21_then": 3.455,
+    "ex63_then": 11.8427,
+    "above50": true
+   },
+   "XME": {
+    "ex5": 3.1265,
+    "ex21": 4.759,
+    "ex63": -14.2031,
+    "ex5_then": -2.2574,
+    "ex21_then": -4.4949,
+    "ex63_then": -16.7019,
+    "above50": false
+   },
+   "XOP": {
+    "ex5": 1.2073,
+    "ex21": -8.8966,
+    "ex63": -5.8672,
+    "ex5_then": -5.4269,
+    "ex21_then": -8.9885,
+    "ex63_then": -11.9411,
+    "above50": false
+   },
+   "XRT": {
+    "ex5": -4.5298,
+    "ex21": -8.3068,
+    "ex63": 7.812,
+    "ex5_then": 1.5367,
+    "ex21_then": 0.035,
+    "ex63_then": 9.165,
+    "above50": false
+   }
+  },
+  "asof": "2026-12-23",
+  "then": "2026-12-15",
+  "etf_rows": [
+   {
+    "etf": "BUG",
+    "group": "TECH",
+    "ex5": 4.2771,
+    "ex21": 27.8488,
+    "ex63": 32.727,
+    "above50": true,
+    "score": 100.0,
+    "rank": 1,
+    "status": "領先",
+    "rank_then": 1,
+    "status_then": "領先"
+   },
+   {
+    "etf": "HACK",
+    "group": "TECH",
+    "ex5": 3.6365,
+    "ex21": 24.5186,
+    "ex63": 26.0863,
+    "above50": true,
+    "score": 98.7342,
+    "rank": 2,
+    "status": "領先",
+    "rank_then": 2,
+    "status_then": "領先"
+   },
+   {
+    "etf": "CIBR",
+    "group": "TECH",
+    "ex5": 3.7052,
+    "ex21": 22.5487,
+    "ex63": 17.7565,
+    "above50": true,
+    "score": 97.4684,
+    "rank": 3,
+    "status": "領先",
+    "rank_then": 3,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLC",
+    "group": "SECTOR",
+    "ex5": 1.3128,
+    "ex21": 10.1466,
+    "ex63": 7.9777,
+    "above50": true,
+    "score": 81.6456,
+    "rank": 4,
+    "status": "領先",
+    "rank_then": 14,
+    "status_then": "領先"
+   },
+   {
+    "etf": "ITA",
+    "group": "INDUSTRIAL",
+    "ex5": -1.2518,
+    "ex21": 7.1541,
+    "ex63": 9.7953,
+    "above50": true,
+    "score": 76.5823,
+    "rank": 5,
+    "status": "領先",
+    "rank_then": 11,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XAR",
+    "group": "INDUSTRIAL",
+    "ex5": -1.1724,
+    "ex21": 10.0371,
+    "ex63": 4.393,
+    "above50": true,
+    "score": 73.4177,
+    "rank": 6,
+    "status": "領先",
+    "rank_then": 18,
+    "status_then": "領先"
+   },
+   {
+    "etf": "SKYY",
+    "group": "TECH",
+    "ex5": 3.112,
+    "ex21": 11.4514,
+    "ex63": 0.4053,
+    "above50": true,
+    "score": 70.8861,
+    "rank": 7,
+    "status": "領先",
+    "rank_then": 26,
+    "status_then": "其他"
+   },
+   {
+    "etf": "IBB",
+    "group": "CONSUMER HEALTH",
+    "ex5": -4.0049,
+    "ex21": 4.2463,
+    "ex63": 11.3023,
+    "above50": true,
+    "score": 70.2532,
+    "rank": 8,
+    "status": "領先",
+    "rank_then": 5,
+    "status_then": "領先"
+   },
+   {
+    "etf": "FDN",
+    "group": "TECH",
+    "ex5": 1.3736,
+    "ex21": 10.8549,
+    "ex63": 1.7402,
+    "above50": true,
+    "score": 69.6203,
+    "rank": 9,
+    "status": "領先",
+    "rank_then": 24,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "ARKW",
+    "group": "ARK",
+    "ex5": 3.8924,
+    "ex21": 13.4457,
+    "ex63": -5.4771,
+    "above50": true,
+    "score": 68.3544,
+    "rank": 10,
+    "status": "冒起",
+    "rank_then": 42,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XPH",
+    "group": "CONSUMER HEALTH",
+    "ex5": -5.0022,
+    "ex21": 4.4963,
+    "ex63": 8.4903,
+    "above50": true,
+    "score": 67.7215,
+    "rank": 11,
+    "status": "領先",
+    "rank_then": 6,
+    "status_then": "領先"
+   },
+   {
+    "etf": "ARKG",
+    "group": "ARK",
+    "ex5": 3.1908,
+    "ex21": 13.4461,
+    "ex63": -6.2171,
+    "above50": false,
+    "score": 65.8228,
+    "rank": 12,
+    "status": "冒起",
+    "rank_then": 32,
+    "status_then": "其他"
+   },
+   {
+    "etf": "PEJ",
+    "group": "CONSUMER HEALTH",
+    "ex5": -4.9799,
+    "ex21": -0.0232,
+    "ex63": 15.9863,
+    "above50": true,
+    "score": 65.1899,
+    "rank": 13,
+    "status": "轉弱",
+    "rank_then": 4,
+    "status_then": "領先"
+   },
+   {
+    "etf": "UFO",
+    "group": "SPACE",
+    "ex5": -0.4671,
+    "ex21": 9.4082,
+    "ex63": 0.3917,
+    "above50": true,
+    "score": 65.1899,
+    "rank": 14,
+    "status": "領先",
+    "rank_then": 25,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XBI",
+    "group": "CONSUMER HEALTH",
+    "ex5": -5.6353,
+    "ex21": 5.2817,
+    "ex63": 5.2843,
+    "above50": true,
+    "score": 64.557,
+    "rank": 15,
+    "status": "領先",
+    "rank_then": 7,
+    "status_then": "領先"
+   },
+   {
+    "etf": "ARKX",
+    "group": "SPACE",
+    "ex5": 0.0165,
+    "ex21": 11.3977,
+    "ex63": -5.9749,
+    "above50": true,
+    "score": 63.9241,
+    "rank": 16,
+    "status": "冒起",
+    "rank_then": 41,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "ONLN",
+    "group": "CONSUMER HEALTH",
+    "ex5": -1.9329,
+    "ex21": 1.6016,
+    "ex63": 8.2124,
+    "above50": true,
+    "score": 62.0253,
+    "rank": 17,
+    "status": "領先",
+    "rank_then": 30,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XHE",
+    "group": "CONSUMER HEALTH",
+    "ex5": -4.3231,
+    "ex21": 0.7995,
+    "ex63": 9.41,
+    "above50": true,
+    "score": 61.3924,
+    "rank": 18,
+    "status": "領先",
+    "rank_then": 7,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLRE",
+    "group": "SECTOR",
+    "ex5": -3.4137,
+    "ex21": -0.6595,
+    "ex63": 11.7648,
+    "above50": true,
+    "score": 61.3924,
+    "rank": 18,
+    "status": "轉弱",
+    "rank_then": 9,
+    "status_then": "領先"
+   },
+   {
+    "etf": "AIQ",
+    "group": "TECH",
+    "ex5": 1.5845,
+    "ex21": 9.5883,
+    "ex63": -5.9672,
+    "above50": true,
+    "score": 60.7595,
+    "rank": 20,
+    "status": "冒起",
+    "rank_then": 46,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "WCLD",
+    "group": "TECH",
+    "ex5": -1.6234,
+    "ex21": 3.0975,
+    "ex63": 6.1261,
+    "above50": true,
+    "score": 60.7595,
+    "rank": 20,
+    "status": "領先",
+    "rank_then": 16,
+    "status_then": "領先"
+   },
+   {
+    "etf": "IHI",
+    "group": "CONSUMER HEALTH",
+    "ex5": -3.7912,
+    "ex21": -3.4641,
+    "ex63": 14.5728,
+    "above50": true,
+    "score": 59.4937,
+    "rank": 22,
+    "status": "轉弱",
+    "rank_then": 9,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLY",
+    "group": "SECTOR",
+    "ex5": -2.6065,
+    "ex21": -1.3001,
+    "ex63": 11.2772,
+    "above50": true,
+    "score": 59.4937,
+    "rank": 22,
+    "status": "轉弱",
+    "rank_then": 15,
+    "status_then": "領先"
+   },
+   {
+    "etf": "BOAT",
+    "group": "INDUSTRIAL",
+    "ex5": 3.7706,
+    "ex21": 3.6725,
+    "ex63": 4.6873,
+    "above50": true,
+    "score": 58.8608,
+    "rank": 24,
+    "status": "領先",
+    "rank_then": 34,
+    "status_then": "其他"
+   },
+   {
+    "etf": "ARKK",
+    "group": "ARK",
+    "ex5": 3.5033,
+    "ex21": 12.6785,
+    "ex63": -10.4806,
+    "above50": true,
+    "score": 57.5949,
+    "rank": 25,
+    "status": "冒起",
+    "rank_then": 56,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "IGV",
+    "group": "TECH",
+    "ex5": 0.2163,
+    "ex21": 6.1876,
+    "ex63": -0.147,
+    "above50": true,
+    "score": 56.3291,
+    "rank": 26,
+    "status": "冒起",
+    "rank_then": 26,
+    "status_then": "領先"
+   },
+   {
+    "etf": "ARKQ",
+    "group": "ARK",
+    "ex5": 0.6211,
+    "ex21": 10.9478,
+    "ex63": -10.1255,
+    "above50": true,
+    "score": 56.3291,
+    "rank": 26,
+    "status": "冒起",
+    "rank_then": 57,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "CLOU",
+    "group": "TECH",
+    "ex5": -2.4023,
+    "ex21": 6.5695,
+    "ex63": -3.241,
+    "above50": false,
+    "score": 55.0633,
+    "rank": 28,
+    "status": "其他",
+    "rank_then": 21,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLU",
+    "group": "SECTOR",
+    "ex5": -2.6742,
+    "ex21": -4.4371,
+    "ex63": 13.9864,
+    "above50": true,
+    "score": 55.0633,
+    "rank": 28,
+    "status": "轉弱",
+    "rank_then": 17,
+    "status_then": "領先"
+   },
+   {
+    "etf": "ROBO",
+    "group": "TECH",
+    "ex5": 2.4484,
+    "ex21": 8.0647,
+    "ex63": -6.3634,
+    "above50": true,
+    "score": 54.4304,
+    "rank": 30,
+    "status": "冒起",
+    "rank_then": 60,
+    "status_then": "落後"
+   },
+   {
+    "etf": "PAVE",
+    "group": "INDUSTRIAL",
+    "ex5": -0.6119,
+    "ex21": 1.7066,
+    "ex63": 3.7159,
+    "above50": true,
+    "score": 53.7975,
+    "rank": 31,
+    "status": "領先",
+    "rank_then": 28,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XSD",
+    "group": "TECH",
+    "ex5": 3.5612,
+    "ex21": 11.744,
+    "ex63": -13.3187,
+    "above50": true,
+    "score": 53.7975,
+    "rank": 31,
+    "status": "冒起",
+    "rank_then": 63,
+    "status_then": "落後"
+   },
+   {
+    "etf": "IBUY",
+    "group": "CONSUMER HEALTH",
+    "ex5": -3.2824,
+    "ex21": -1.3357,
+    "ex63": 6.4688,
+    "above50": false,
+    "score": 53.1646,
+    "rank": 33,
+    "status": "轉弱",
+    "rank_then": 34,
+    "status_then": "領先"
+   },
+   {
+    "etf": "ARKF",
+    "group": "ARK",
+    "ex5": 1.2607,
+    "ex21": 8.8709,
+    "ex63": -7.8882,
+    "above50": false,
+    "score": 53.1646,
+    "rank": 33,
+    "status": "冒起",
+    "rank_then": 50,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "SOCL",
+    "group": "TECH",
+    "ex5": -2.1144,
+    "ex21": 5.341,
+    "ex63": -3.1832,
+    "above50": true,
+    "score": 53.1646,
+    "rank": 35,
+    "status": "其他",
+    "rank_then": 31,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XSW",
+    "group": "TECH",
+    "ex5": -3.2846,
+    "ex21": 0.0596,
+    "ex63": 4.5571,
+    "above50": false,
+    "score": 51.2658,
+    "rank": 36,
+    "status": "領先",
+    "rank_then": 21,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLI",
+    "group": "SECTOR",
+    "ex5": -0.7682,
+    "ex21": 1.3401,
+    "ex63": 3.4613,
+    "above50": true,
+    "score": 51.2658,
+    "rank": 36,
+    "status": "領先",
+    "rank_then": 29,
+    "status_then": "領先"
+   },
+   {
+    "etf": "BOTZ",
+    "group": "TECH",
+    "ex5": -0.2609,
+    "ex21": 7.7404,
+    "ex63": -7.2154,
+    "above50": false,
+    "score": 51.2658,
+    "rank": 36,
+    "status": "其他",
+    "rank_then": 44,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "KBWP",
+    "group": "FINANCIAL",
+    "ex5": -4.061,
+    "ex21": -9.5238,
+    "ex63": 14.9636,
+    "above50": false,
+    "score": 51.2658,
+    "rank": 39,
+    "status": "轉弱",
+    "rank_then": 19,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLP",
+    "group": "SECTOR",
+    "ex5": -5.4596,
+    "ex21": -8.1411,
+    "ex63": 12.3228,
+    "above50": false,
+    "score": 51.2658,
+    "rank": 39,
+    "status": "轉弱",
+    "rank_then": 12,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLV",
+    "group": "SECTOR",
+    "ex5": -4.3976,
+    "ex21": -4.9869,
+    "ex63": 10.9559,
+    "above50": false,
+    "score": 50.0,
+    "rank": 41,
+    "status": "轉弱",
+    "rank_then": 20,
+    "status_then": "領先"
+   },
+   {
+    "etf": "DRAM",
+    "group": "TECH",
+    "ex5": -0.8016,
+    "ex21": 15.7549,
+    "ex63": -29.9076,
+    "above50": false,
+    "score": 50.0,
+    "rank": 41,
+    "status": "其他",
+    "rank_then": 64,
+    "status_then": "落後"
+   },
+   {
+    "etf": "LYTE",
+    "group": "TECH",
+    "ex5": -4.3707,
+    "ex21": 17.9363,
+    "ex63": -36.8925,
+    "above50": false,
+    "score": 50.0,
+    "rank": 41,
+    "status": "其他",
+    "rank_then": 46,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "IPAY",
+    "group": "TECH",
+    "ex5": -1.0049,
+    "ex21": -2.3056,
+    "ex63": 5.0553,
+    "above50": false,
+    "score": 49.3671,
+    "rank": 44,
+    "status": "轉弱",
+    "rank_then": 54,
+    "status_then": "轉弱"
+   },
+   {
+    "etf": "MAGS",
+    "group": "TECH",
+    "ex5": 2.2598,
+    "ex21": 2.5407,
+    "ex63": -2.4169,
+    "above50": false,
+    "score": 47.4684,
+    "rank": 45,
+    "status": "冒起",
+    "rank_then": 55,
+    "status_then": "落後"
+   },
+   {
+    "etf": "SIL",
+    "group": "ENERGY MATERIAL",
+    "ex5": -4.6516,
+    "ex21": 9.8358,
+    "ex63": -19.7025,
+    "above50": false,
+    "score": 47.4684,
+    "rank": 45,
+    "status": "其他",
+    "rank_then": 58,
+    "status_then": "其他"
+   },
+   {
+    "etf": "QTUM",
+    "group": "TECH",
+    "ex5": -1.6387,
+    "ex21": 7.9815,
+    "ex63": -12.0563,
+    "above50": false,
+    "score": 46.2025,
+    "rank": 47,
+    "status": "其他",
+    "rank_then": 49,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XLF",
+    "group": "SECTOR",
+    "ex5": -1.4684,
+    "ex21": -4.6799,
+    "ex63": 6.2275,
+    "above50": false,
+    "score": 44.9367,
+    "rank": 48,
+    "status": "轉弱",
+    "rank_then": 48,
+    "status_then": "轉弱"
+   },
+   {
+    "etf": "SOXX",
+    "group": "TECH",
+    "ex5": 4.4626,
+    "ex21": 9.3494,
+    "ex63": -19.9479,
+    "above50": false,
+    "score": 44.9367,
+    "rank": 48,
+    "status": "冒起",
+    "rank_then": 72,
+    "status_then": "落後"
+   },
+   {
+    "etf": "DTCR",
+    "group": "TECH",
+    "ex5": 0.1122,
+    "ex21": 5.1758,
+    "ex63": -6.7612,
+    "above50": true,
+    "score": 44.9367,
+    "rank": 50,
+    "status": "冒起",
+    "rank_then": 52,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "GDX",
+    "group": "ENERGY MATERIAL",
+    "ex5": -5.0116,
+    "ex21": 7.2147,
+    "ex63": -12.5992,
+    "above50": false,
+    "score": 44.3038,
+    "rank": 51,
+    "status": "其他",
+    "rank_then": 52,
+    "status_then": "其他"
+   },
+   {
+    "etf": "JETS",
+    "group": "CONSUMER HEALTH",
+    "ex5": -6.4014,
+    "ex21": -3.0928,
+    "ex63": 3.6095,
+    "above50": true,
+    "score": 44.3038,
+    "rank": 52,
+    "status": "轉弱",
+    "rank_then": 13,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XRT",
+    "group": "CONSUMER HEALTH",
+    "ex5": -4.5298,
+    "ex21": -8.3068,
+    "ex63": 7.812,
+    "above50": false,
+    "score": 44.3038,
+    "rank": 52,
+    "status": "轉弱",
+    "rank_then": 32,
+    "status_then": "領先"
+   },
+   {
+    "etf": "GRID",
+    "group": "INDUSTRIAL",
+    "ex5": 0.1487,
+    "ex21": 3.7375,
+    "ex63": -6.2574,
+    "above50": true,
+    "score": 43.6709,
+    "rank": 54,
+    "status": "冒起",
+    "rank_then": 44,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "IYT",
+    "group": "INDUSTRIAL",
+    "ex5": -2.5504,
+    "ex21": -4.666,
+    "ex63": 4.7253,
+    "above50": false,
+    "score": 43.038,
+    "rank": 55,
+    "status": "轉弱",
+    "rank_then": 38,
+    "status_then": "領先"
+   },
+   {
+    "etf": "IYG",
+    "group": "FINANCIAL",
+    "ex5": -1.3072,
+    "ex21": -4.3215,
+    "ex63": 4.5461,
+    "above50": false,
+    "score": 43.038,
+    "rank": 56,
+    "status": "轉弱",
+    "rank_then": 51,
+    "status_then": "轉弱"
+   },
+   {
+    "etf": "TAN",
+    "group": "ENERGY MATERIAL",
+    "ex5": -2.5831,
+    "ex21": 5.694,
+    "ex63": -11.1267,
+    "above50": false,
+    "score": 41.7722,
+    "rank": 57,
+    "status": "其他",
+    "rank_then": 68,
+    "status_then": "落後"
+   },
+   {
+    "etf": "REMX",
+    "group": "ENERGY MATERIAL",
+    "ex5": 3.4184,
+    "ex21": 8.8092,
+    "ex63": -25.238,
+    "above50": false,
+    "score": 41.7722,
+    "rank": 57,
+    "status": "冒起",
+    "rank_then": 74,
+    "status_then": "落後"
+   },
+   {
+    "etf": "KIE",
+    "group": "FINANCIAL",
+    "ex5": -3.3313,
+    "ex21": -10.5018,
+    "ex63": 6.7288,
+    "above50": false,
+    "score": 41.7722,
+    "rank": 57,
+    "status": "轉弱",
+    "rank_then": 43,
+    "status_then": "轉弱"
+   },
+   {
+    "etf": "XLK",
+    "group": "SECTOR",
+    "ex5": 2.9012,
+    "ex21": 5.2991,
+    "ex63": -10.4409,
+    "above50": false,
+    "score": 41.7722,
+    "rank": 57,
+    "status": "冒起",
+    "rank_then": 62,
+    "status_then": "落後"
+   },
+   {
+    "etf": "XTN",
+    "group": "INDUSTRIAL",
+    "ex5": -2.9511,
+    "ex21": -3.8744,
+    "ex63": 3.1195,
+    "above50": false,
+    "score": 41.1392,
+    "rank": 61,
+    "status": "轉弱",
+    "rank_then": 34,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLB",
+    "group": "SECTOR",
+    "ex5": -3.4319,
+    "ex21": -3.968,
+    "ex63": 2.9149,
+    "above50": false,
+    "score": 39.8734,
+    "rank": 62,
+    "status": "轉弱",
+    "rank_then": 40,
+    "status_then": "領先"
+   },
+   {
+    "etf": "OIH",
+    "group": "ENERGY MATERIAL",
+    "ex5": 4.1372,
+    "ex21": 1.0598,
+    "ex63": -6.0647,
+    "above50": false,
+    "score": 39.8734,
+    "rank": 62,
+    "status": "冒起",
+    "rank_then": 71,
+    "status_then": "落後"
+   },
+   {
+    "etf": "XLE",
+    "group": "SECTOR",
+    "ex5": 1.7522,
+    "ex21": -4.4363,
+    "ex63": 3.3618,
+    "above50": false,
+    "score": 39.2405,
+    "rank": 64,
+    "status": "轉弱",
+    "rank_then": 58,
+    "status_then": "落後"
+   },
+   {
+    "etf": "URA",
+    "group": "ENERGY MATERIAL",
+    "ex5": -0.2984,
+    "ex21": 7.1434,
+    "ex63": -23.258,
+    "above50": false,
+    "score": 38.6076,
+    "rank": 65,
+    "status": "其他",
+    "rank_then": 69,
+    "status_then": "落後"
+   },
+   {
+    "etf": "SMH",
+    "group": "TECH",
+    "ex5": 3.5613,
+    "ex21": 6.3848,
+    "ex63": -20.6635,
+    "above50": false,
+    "score": 37.3418,
+    "rank": 66,
+    "status": "冒起",
+    "rank_then": 75,
+    "status_then": "落後"
+   },
+   {
+    "etf": "XME",
+    "group": "ENERGY MATERIAL",
+    "ex5": 3.1265,
+    "ex21": 4.759,
+    "ex63": -14.2031,
+    "above50": false,
+    "score": 35.443,
+    "rank": 67,
+    "status": "冒起",
+    "rank_then": 73,
+    "status_then": "落後"
+   },
+   {
+    "etf": "WGMI",
+    "group": "CRYPTO",
+    "ex5": 3.5886,
+    "ex21": 6.933,
+    "ex63": -50.2738,
+    "above50": false,
+    "score": 34.1772,
+    "rank": 68,
+    "status": "冒起",
+    "rank_then": 79,
+    "status_then": "落後"
+   },
+   {
+    "etf": "XHB",
+    "group": "INDUSTRIAL",
+    "ex5": -7.1519,
+    "ex21": -7.7761,
+    "ex63": 2.5753,
+    "above50": false,
+    "score": 34.1772,
+    "rank": 68,
+    "status": "轉弱",
+    "rank_then": 23,
+    "status_then": "領先"
+   },
+   {
+    "etf": "FINX",
+    "group": "TECH",
+    "ex5": -0.6483,
+    "ex21": -1.3635,
+    "ex63": -8.9628,
+    "above50": false,
+    "score": 28.481,
+    "rank": 70,
+    "status": "落後",
+    "rank_then": 66,
+    "status_then": "落後"
+   },
+   {
+    "etf": "ITB",
+    "group": "INDUSTRIAL",
+    "ex5": -8.7941,
+    "ex21": -14.1977,
+    "ex63": -0.8846,
+    "above50": false,
+    "score": 27.2152,
+    "rank": 71,
+    "status": "落後",
+    "rank_then": 39,
+    "status_then": "領先"
+   },
+   {
+    "etf": "LIT",
+    "group": "ENERGY MATERIAL",
+    "ex5": -3.5765,
+    "ex21": 0.4165,
+    "ex63": -15.8565,
+    "above50": false,
+    "score": 26.5823,
+    "rank": 72,
+    "status": "其他",
+    "rank_then": 61,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "COPX",
+    "group": "ENERGY MATERIAL",
+    "ex5": -2.3753,
+    "ex21": 1.8107,
+    "ex63": -25.6566,
+    "above50": false,
+    "score": 26.5823,
+    "rank": 73,
+    "status": "其他",
+    "rank_then": 77,
+    "status_then": "落後"
+   },
+   {
+    "etf": "XOP",
+    "group": "ENERGY MATERIAL",
+    "ex5": 1.2073,
+    "ex21": -8.8966,
+    "ex63": -5.8672,
+    "above50": false,
+    "score": 25.9494,
+    "rank": 74,
+    "status": "落後",
+    "rank_then": 75,
+    "status_then": "落後"
+   },
+   {
+    "etf": "GLD",
+    "group": "ENERGY MATERIAL",
+    "ex5": -9.3153,
+    "ex21": -4.203,
+    "ex63": -11.6372,
+    "above50": false,
+    "score": 21.519,
+    "rank": 75,
+    "status": "落後",
+    "rank_then": 34,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "BLOK",
+    "group": "CRYPTO",
+    "ex5": 1.8084,
+    "ex21": 0.0844,
+    "ex63": -27.3961,
+    "above50": false,
+    "score": 21.519,
+    "rank": 75,
+    "status": "冒起",
+    "rank_then": 78,
+    "status_then": "落後"
+   },
+   {
+    "etf": "KBE",
+    "group": "FINANCIAL",
+    "ex5": -4.0334,
+    "ex21": -14.6789,
+    "ex63": -6.9412,
+    "above50": false,
+    "score": 18.3544,
+    "rank": 77,
+    "status": "落後",
+    "rank_then": 66,
+    "status_then": "落後"
+   },
+   {
+    "etf": "KRE",
+    "group": "FINANCIAL",
+    "ex5": -4.9439,
+    "ex21": -16.8225,
+    "ex63": -8.6053,
+    "above50": false,
+    "score": 15.8228,
+    "rank": 78,
+    "status": "落後",
+    "rank_then": 70,
+    "status_then": "落後"
+   },
+   {
+    "etf": "MSOS",
+    "group": "CONSUMER HEALTH",
+    "ex5": -40.9327,
+    "ex21": -35.4794,
+    "ex63": -54.7134,
+    "above50": false,
+    "score": 1.2658,
+    "rank": 79,
+    "status": "落後",
+    "rank_then": 65,
+    "status_then": "落後"
+   }
+  ],
+  "stock_rows": [
+   {
+    "theme": "CYBERSECURITY",
+    "n": 15,
+    "n_list": 15,
+    "ex5": 4.1172,
+    "ex21": 27.3788,
+    "ex63": 30.2992,
+    "pct50": 100.0,
+    "mom": 10,
+    "best": [
+     [
+      "FTNT",
+      53.2745
+     ],
+     [
+      "ATEN",
+      46.2791
+     ]
+    ],
+    "score": 98.4848,
+    "rank": 1,
+    "status": "領先",
+    "rank_then": 1,
+    "status_then": "領先"
+   },
+   {
+    "theme": "DEFENSE",
+    "n": 12,
+    "n_list": 12,
+    "ex5": -2.5091,
+    "ex21": 9.6449,
+    "ex63": 16.0087,
+    "pct50": 83.3333,
+    "mom": 2,
+    "best": [
+     [
+      "AVAV",
+      51.5768
+     ],
+     [
+      "ATI",
+      27.1322
+     ]
+    ],
+    "score": 84.8485,
+    "rank": 2,
+    "status": "領先",
+    "rank_then": 2,
+    "status_then": "領先"
+   },
+   {
+    "theme": "BIOTECH",
+    "n": 10,
+    "n_list": 10,
+    "ex5": -5.5451,
+    "ex21": 9.0274,
+    "ex63": 6.6434,
+    "pct50": 60.0,
+    "mom": 2,
+    "best": [
+     [
+      "MRNA",
+      22.4753
+     ],
+     [
+      "BEAM",
+      18.6854
+     ]
+    ],
+    "score": 81.8182,
+    "rank": 3,
+    "status": "領先",
+    "rank_then": 4,
+    "status_then": "領先"
+   },
+   {
+    "theme": "MAG7",
+    "n": 8,
+    "n_list": 8,
+    "ex5": 1.9402,
+    "ex21": 4.7109,
+    "ex63": 3.9803,
+    "pct50": 50.0,
+    "mom": 0,
+    "best": [
+     [
+      "META",
+      23.4836
+     ],
+     [
+      "SPCX",
+      14.4053
+     ]
+    ],
+    "score": 71.2121,
+    "rank": 4,
+    "status": "領先",
+    "rank_then": 7,
+    "status_then": "領先"
+   },
+   {
+    "theme": "POWER GRID",
+    "n": 18,
+    "n_list": 18,
+    "ex5": 5.0749,
+    "ex21": 12.0147,
+    "ex63": -9.0171,
+    "pct50": 77.7778,
+    "mom": 1,
+    "best": [
+     [
+      "MOD",
+      96.6401
+     ],
+     [
+      "FLNC",
+      75.8419
+     ]
+    ],
+    "score": 69.697,
+    "rank": 5,
+    "status": "冒起",
+    "rank_then": 13,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "DATA CENTRE",
+    "n": 4,
+    "n_list": 4,
+    "ex5": -1.7686,
+    "ex21": 2.6284,
+    "ex63": 5.939,
+    "pct50": 100.0,
+    "mom": 0,
+    "best": [
+     [
+      "IRM",
+      6.8517
+     ],
+     [
+      "EQIX",
+      2.8616
+     ]
+    ],
+    "score": 66.6667,
+    "rank": 6,
+    "status": "領先",
+    "rank_then": 6,
+    "status_then": "領先"
+   },
+   {
+    "theme": "MEMORY STORAGE",
+    "n": 5,
+    "n_list": 5,
+    "ex5": 8.7845,
+    "ex21": 25.8081,
+    "ex63": -24.0219,
+    "pct50": 60.0,
+    "mom": 0,
+    "best": [
+     [
+      "QMCO",
+      63.6534
+     ],
+     [
+      "WDC",
+      32.133
+     ]
+    ],
+    "score": 65.1515,
+    "rank": 7,
+    "status": "冒起",
+    "rank_then": 15,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "OPTICS",
+    "n": 13,
+    "n_list": 13,
+    "ex5": 1.2199,
+    "ex21": 12.8189,
+    "ex63": -18.8732,
+    "pct50": 46.1538,
+    "mom": 0,
+    "best": [
+     [
+      "LITE",
+      33.0166
+     ],
+     [
+      "COHR",
+      32.9811
+     ]
+    ],
+    "score": 63.6364,
+    "rank": 8,
+    "status": "冒起",
+    "rank_then": 17,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "QUANTUM",
+    "n": 7,
+    "n_list": 7,
+    "ex5": -4.7859,
+    "ex21": 42.0657,
+    "ex63": -29.3615,
+    "pct50": 57.1429,
+    "mom": 0,
+    "best": [
+     [
+      "LAES",
+      145.7817
+     ],
+     [
+      "ARQQ",
+      54.0763
+     ]
+    ],
+    "score": 62.1212,
+    "rank": 9,
+    "status": "其他",
+    "rank_then": 10,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "PHARMA",
+    "n": 6,
+    "n_list": 6,
+    "ex5": -3.8862,
+    "ex21": -2.0331,
+    "ex63": 20.5309,
+    "pct50": 50.0,
+    "mom": 1,
+    "best": [
+     [
+      "AMRX",
+      2.0371
+     ],
+     [
+      "AMGN",
+      1.9609
+     ]
+    ],
+    "score": 60.6061,
+    "rank": 10,
+    "status": "轉弱",
+    "rank_then": 5,
+    "status_then": "領先"
+   },
+   {
+    "theme": "MEDTECH DX",
+    "n": 9,
+    "n_list": 9,
+    "ex5": -1.9137,
+    "ex21": 2.4425,
+    "ex63": 1.0974,
+    "pct50": 55.5556,
+    "mom": 0,
+    "best": [
+     [
+      "TXG",
+      29.0324
+     ],
+     [
+      "HROW",
+      21.0357
+     ]
+    ],
+    "score": 59.0909,
+    "rank": 11,
+    "status": "領先",
+    "rank_then": 8,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "GOLD SILVER",
+    "n": 5,
+    "n_list": 5,
+    "ex5": -3.3942,
+    "ex21": 7.3379,
+    "ex63": -12.1801,
+    "pct50": 20.0,
+    "mom": 0,
+    "best": [
+     [
+      "WPM",
+      16.493
+     ],
+     [
+      "PPTA",
+      9.7233
+     ]
+    ],
+    "score": 57.5758,
+    "rank": 12,
+    "status": "其他",
+    "rank_then": 16,
+    "status_then": "其他"
+   },
+   {
+    "theme": "SPACE",
+    "n": 13,
+    "n_list": 14,
+    "ex5": 1.3592,
+    "ex21": 8.3967,
+    "ex63": -17.6996,
+    "pct50": 38.4615,
+    "mom": 0,
+    "best": [
+     [
+      "UMAC",
+      27.7895
+     ],
+     [
+      "KRMN",
+      24.2257
+     ]
+    ],
+    "score": 56.0606,
+    "rank": 13,
+    "status": "冒起",
+    "rank_then": 23,
+    "status_then": "落後"
+   },
+   {
+    "theme": "SEMI",
+    "n": 19,
+    "n_list": 19,
+    "ex5": 5.8607,
+    "ex21": 8.082,
+    "ex63": -16.6276,
+    "pct50": 26.3158,
+    "mom": 0,
+    "best": [
+     [
+      "RMBS",
+      39.0458
+     ],
+     [
+      "MRVL",
+      27.7757
+     ]
+    ],
+    "score": 56.0606,
+    "rank": 14,
+    "status": "冒起",
+    "rank_then": 21,
+    "status_then": "落後"
+   },
+   {
+    "theme": "FINTECH",
+    "n": 13,
+    "n_list": 13,
+    "ex5": 0.2845,
+    "ex21": 0.8206,
+    "ex63": 1.7124,
+    "pct50": 38.4615,
+    "mom": 2,
+    "best": [
+     [
+      "AFRM",
+      20.9422
+     ],
+     [
+      "LMND",
+      15.377
+     ]
+    ],
+    "score": 56.0606,
+    "rank": 14,
+    "status": "領先",
+    "rank_then": 21,
+    "status_then": "落後"
+   },
+   {
+    "theme": "AUTONOMY",
+    "n": 9,
+    "n_list": 9,
+    "ex5": 5.7566,
+    "ex21": 14.1494,
+    "ex63": -38.0457,
+    "pct50": 11.1111,
+    "mom": 0,
+    "best": [
+     [
+      "NOVT",
+      30.8926
+     ],
+     [
+      "RCAT",
+      19.0883
+     ]
+    ],
+    "score": 54.5455,
+    "rank": 16,
+    "status": "冒起",
+    "rank_then": 30,
+    "status_then": "落後"
+   },
+   {
+    "theme": "INDUSTRIALS",
+    "n": 8,
+    "n_list": 8,
+    "ex5": 1.4321,
+    "ex21": 2.4162,
+    "ex63": -0.0356,
+    "pct50": 50.0,
+    "mom": 0,
+    "best": [
+     [
+      "GE",
+      8.1852
+     ],
+     [
+      "CAT",
+      8.062
+     ]
+    ],
+    "score": 53.0303,
+    "rank": 17,
+    "status": "冒起",
+    "rank_then": 11,
+    "status_then": "領先"
+   },
+   {
+    "theme": "CRITICAL MINERALS",
+    "n": 10,
+    "n_list": 10,
+    "ex5": 17.0995,
+    "ex21": 12.7491,
+    "ex63": -38.3852,
+    "pct50": 40.0,
+    "mom": 0,
+    "best": [
+     [
+      "ALM",
+      37.3144
+     ],
+     [
+      "TMC",
+      31.3409
+     ]
+    ],
+    "score": 50.0,
+    "rank": 18,
+    "status": "冒起",
+    "rank_then": 31,
+    "status_then": "落後"
+   },
+   {
+    "theme": "ENERGY",
+    "n": 7,
+    "n_list": 7,
+    "ex5": 1.5496,
+    "ex21": -7.368,
+    "ex63": 3.386,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "SLB",
+      -5.1443
+     ],
+     [
+      "CVX",
+      -6.7546
+     ]
+    ],
+    "score": 46.9697,
+    "rank": 19,
+    "status": "轉弱",
+    "rank_then": 14,
+    "status_then": "落後"
+   },
+   {
+    "theme": "EDA",
+    "n": 2,
+    "n_list": 2,
+    "ex5": -13.6838,
+    "ex21": -4.0203,
+    "ex63": 0.2468,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "SNPS",
+      -0.1936
+     ],
+     [
+      "CDNS",
+      -7.8469
+     ]
+    ],
+    "score": 45.4545,
+    "rank": 20,
+    "status": "轉弱",
+    "rank_then": 3,
+    "status_then": "領先"
+   },
+   {
+    "theme": "INTERNET",
+    "n": 7,
+    "n_list": 7,
+    "ex5": -3.0423,
+    "ex21": -0.6284,
+    "ex63": -3.7483,
+    "pct50": 42.8571,
+    "mom": 1,
+    "best": [
+     [
+      "RDDT",
+      28.4929
+     ],
+     [
+      "DASH",
+      7.5604
+     ]
+    ],
+    "score": 45.4545,
+    "rank": 21,
+    "status": "落後",
+    "rank_then": 9,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "COPPER BASE",
+    "n": 3,
+    "n_list": 3,
+    "ex5": 0.8165,
+    "ex21": 5.2291,
+    "ex63": -24.8149,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "HBM",
+      9.0998
+     ],
+     [
+      "FCX",
+      5.2291
+     ]
+    ],
+    "score": 43.9394,
+    "rank": 22,
+    "status": "冒起",
+    "rank_then": 26,
+    "status_then": "落後"
+   },
+   {
+    "theme": "CLOUD DATA",
+    "n": 4,
+    "n_list": 4,
+    "ex5": -0.6698,
+    "ex21": 2.4163,
+    "ex63": -12.6613,
+    "pct50": 25.0,
+    "mom": 0,
+    "best": [
+     [
+      "ORCL",
+      9.6174
+     ],
+     [
+      "SNOW",
+      8.1465
+     ]
+    ],
+    "score": 43.9394,
+    "rank": 22,
+    "status": "其他",
+    "rank_then": 17,
+    "status_then": "落後"
+   },
+   {
+    "theme": "SOLAR",
+    "n": 6,
+    "n_list": 6,
+    "ex5": 2.9846,
+    "ex21": 3.2327,
+    "ex63": -24.2659,
+    "pct50": 16.6667,
+    "mom": 0,
+    "best": [
+     [
+      "RUN",
+      13.6375
+     ],
+     [
+      "NXT",
+      5.2342
+     ]
+    ],
+    "score": 42.4242,
+    "rank": 24,
+    "status": "冒起",
+    "rank_then": 28,
+    "status_then": "落後"
+   },
+   {
+    "theme": "CRYPTO MINER",
+    "n": 4,
+    "n_list": 4,
+    "ex5": 2.6259,
+    "ex21": 11.528,
+    "ex63": -48.5437,
+    "pct50": 25.0,
+    "mom": 0,
+    "best": [
+     [
+      "HUT",
+      20.8217
+     ],
+     [
+      "CIFR",
+      20.1379
+     ]
+    ],
+    "score": 42.4242,
+    "rank": 24,
+    "status": "冒起",
+    "rank_then": 24,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "SEMI CAP EQUIP",
+    "n": 8,
+    "n_list": 8,
+    "ex5": -1.1258,
+    "ex21": 3.8937,
+    "ex63": -37.3142,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "AEHR",
+      25.3115
+     ],
+     [
+      "AXTI",
+      12.9082
+     ]
+    ],
+    "score": 37.8788,
+    "rank": 26,
+    "status": "其他",
+    "rank_then": 27,
+    "status_then": "落後"
+   },
+   {
+    "theme": "BANK",
+    "n": 7,
+    "n_list": 7,
+    "ex5": -0.6115,
+    "ex21": -5.8122,
+    "ex63": -8.3454,
+    "pct50": 14.2857,
+    "mom": 0,
+    "best": [
+     [
+      "SCHW",
+      -1.0828
+     ],
+     [
+      "GS",
+      -3.0543
+     ]
+    ],
+    "score": 37.8788,
+    "rank": 26,
+    "status": "落後",
+    "rank_then": 19,
+    "status_then": "落後"
+   },
+   {
+    "theme": "HOUSING",
+    "n": 5,
+    "n_list": 5,
+    "ex5": -9.4332,
+    "ex21": -16.5805,
+    "ex63": -2.0181,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "TOL",
+      -14.9485
+     ],
+     [
+      "PHM",
+      -15.9249
+     ]
+    ],
+    "score": 34.8485,
+    "rank": 28,
+    "status": "落後",
+    "rank_then": 12,
+    "status_then": "轉弱"
+   },
+   {
+    "theme": "SOFTWARE",
+    "n": 16,
+    "n_list": 16,
+    "ex5": -5.053,
+    "ex21": -9.6394,
+    "ex63": -11.0631,
+    "pct50": 31.25,
+    "mom": 2,
+    "best": [
+     [
+      "PLTR",
+      38.0223
+     ],
+     [
+      "APP",
+      35.7337
+     ]
+    ],
+    "score": 30.303,
+    "rank": 29,
+    "status": "落後",
+    "rank_then": 20,
+    "status_then": "落後"
+   },
+   {
+    "theme": "NEOCLOUD",
+    "n": 6,
+    "n_list": 6,
+    "ex5": 3.991,
+    "ex21": 3.0062,
+    "ex63": -52.7063,
+    "pct50": 16.6667,
+    "mom": 0,
+    "best": [
+     [
+      "CRWV",
+      34.2612
+     ],
+     [
+      "NBIS",
+      10.401
+     ]
+    ],
+    "score": 25.7576,
+    "rank": 30,
+    "status": "冒起",
+    "rank_then": 32,
+    "status_then": "落後"
+   },
+   {
+    "theme": "BATTERY LITHIUM",
+    "n": 3,
+    "n_list": 3,
+    "ex5": -3.766,
+    "ex21": -2.7343,
+    "ex63": -24.5413,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "SQM",
+      -1.7713
+     ],
+     [
+      "ALB",
+      -2.7343
+     ]
+    ],
+    "score": 25.7576,
+    "rank": 30,
+    "status": "落後",
+    "rank_then": 25,
+    "status_then": "落後"
+   },
+   {
+    "theme": "NUCLEAR",
+    "n": 10,
+    "n_list": 10,
+    "ex5": 4.8416,
+    "ex21": 0.7977,
+    "ex63": -40.5424,
+    "pct50": 30.0,
+    "mom": 1,
+    "best": [
+     [
+      "IMSR",
+      25.1274
+     ],
+     [
+      "BWXT",
+      23.3654
+     ]
+    ],
+    "score": 21.2121,
+    "rank": 32,
+    "status": "冒起",
+    "rank_then": 28,
+    "status_then": "落後"
+   },
+   {
+    "theme": "CRYPTO",
+    "n": 6,
+    "n_list": 6,
+    "ex5": 3.8999,
+    "ex21": -9.3771,
+    "ex63": -47.0301,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "PURR",
+      5.0814
+     ],
+     [
+      "BMNR",
+      -4.6506
+     ]
+    ],
+    "score": 9.0909,
+    "rank": 33,
+    "status": "落後",
+    "rank_then": 32,
+    "status_then": "落後"
+   }
+  ],
+  "missing": [
+   "IRDM"
+  ],
+  "n_etf": 79,
+  "n_theme": 33
+ },
  "log": [
-  "[10:49:29Z] MASSIVE_API_KEY: present",
-  "[10:49:29Z] Massive 2026-12-23: not available yet (before end of day)",
-  "[10:49:29Z] Massive cache update: asked 1 days -> {'ok': 0, 'closed': 0, 'empty': 1, 'refused': 0}; cached sessions now 499",
-  "[10:49:30Z] Price source: Massive (Massive cache 499 sessions, newest 2026-12-22)",
-  "[10:50:45Z] Massive tickers type CS: 5279",
-  "[10:50:57Z] Massive tickers type ADRC: 377",
-  "[10:51:09Z] Massive tickers type OS: 0",
-  "[10:51:22Z] Massive tickers type NYRS: 0",
-  "[10:51:35Z] Massive splits since 2024-12-26: 3325",
-  "[10:51:39Z] Industry from backup map (latest 2026-12-16): 4169/4459 candidates",
-  "[10:51:39Z] Massive: 5536 listed common/ADR names, 4459 candidates (last close >= $2); bars 499 sessions 2024-12-26 -> 2026-12-22",
-  "[10:51:39Z] Bars: 4459 tickers x 499 days; no data for 0",
-  "[10:51:39Z] Missing latest bar (2026-12-22): 0 tickers, e.g. []",
-  "[10:51:39Z] Coverage: 2026-12-22 liquid names priced 2388/2389",
-  "[10:51:40Z] 4A members S&P 500: 503",
-  "[10:51:40Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
-  "[10:51:40Z] 4A fallback https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies failed: ValueError('No tables found')",
-  "[10:51:40Z] 4A Nasdaq-100: all sources failed; using cached list from 2026-12-21 (101)",
-  "[10:51:40Z] 4A members Nasdaq-100: 101",
-  "[10:51:40Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
-  "[10:51:41Z] 4A Dow 30 from SSGA DIA holdings: 30",
-  "[10:51:41Z] 4A members Dow 30: 30",
-  "[10:51:41Z] 4A S&P 500: 503/503 members priced",
-  "[10:51:41Z] 4A Nasdaq-100: 101/101 members priced",
-  "[10:51:41Z] 4A Dow 30: 30/30 members priced",
-  "[10:51:41Z] Stocks priced on 2026-12-18: 4333",
-  "[10:51:41Z] Stocks priced on 2026-12-21: 4404",
-  "[10:51:41Z] Stocks priced on 2026-12-22: 4319",
-  "[10:51:41Z] SPY/QQQ/^GSPC last session: 2026-12-22",
-  "[10:51:41Z] Context macro: ok",
-  "[10:51:41Z] Context fear_greed: ok",
-  "[10:51:43Z] Context cboe: ok",
-  "[10:51:44Z] Context indices: ok",
-  "[10:51:47Z] Context stockbee: ok",
-  "[10:51:47Z] Universe export 2026-12-22 00:00:00: breadth 2303, momentum universe 2163, momentum 308",
-  "[10:51:47Z] Diag 2026-12-22 CWT: close 48.23 volume 332,853",
-  "[10:51:47Z] Diag 2026-12-22 NTGR: close 23.10 volume 362,337",
-  "[10:51:47Z] Diag 2026-12-22 INDB: close 69.34 volume 258,938",
-  "[10:51:47Z] Diag: pass $5 and $5M but volume < 300k: 398",
-  "[10:51:47Z] Groups: 35 ranked; unmapped industries []",
-  "[10:51:57Z] Themes failed: KeyError('ex21')"
+  "[22:38:04Z] MASSIVE_API_KEY: present",
+  "[22:38:04Z] Massive 2026-12-23: not available yet (before end of day)",
+  "[22:38:04Z] Massive cache update: asked 1 days -> {'ok': 0, 'closed': 0, 'empty': 1, 'refused': 0}; cached sessions now 499",
+  "[22:38:05Z] Price source: Yahoo (Massive newest session 2026-12-22, Yahoo already has 2026-12-23)",
+  "[22:39:05Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[22:39:06Z] NASDAQ Trader symbol directory rows: 13313",
+  "[22:39:06Z] Industry from backup map (latest 2026-12-16): 4253/5568 candidates",
+  "[22:39:06Z] Candidate tickers after filters: 5568",
+  "[22:39:17Z] downloaded 200/5568",
+  "[22:40:21Z] downloaded 1200/5568",
+  "[22:41:28Z] downloaded 2200/5568",
+  "[22:42:21Z] downloaded 3200/5568",
+  "[22:43:36Z] downloaded 4200/5568",
+  "[22:44:47Z] downloaded 5200/5568",
+  "[22:45:16Z] Bars: 5568 tickers x 521 days; no data for 0",
+  "[22:45:16Z] Missing latest bar (2026-12-23): 181 tickers, e.g. ['AACO', 'AACP', 'ACAA', 'ADAC', 'AESP', 'ALF', 'AMAC', 'APAC', 'APMC', 'ARTC', 'ATLQ', 'BGM', 'BHAI', 'BID', 'BIXI']",
+  "[22:45:18Z] downloaded 50/181",
+  "[22:45:30Z] Retry recovered 0; still missing 181, e.g. ['AACO', 'AACP', 'ACAA', 'ADAC', 'AESP', 'ALF', 'AMAC', 'APAC', 'APMC', 'ARTC', 'ATLQ', 'BGM', 'BHAI', 'BID', 'BIXI']",
+  "[22:45:30Z] Coverage: 2026-12-23 liquid names priced 5/5",
+  "[22:45:30Z] 4A members S&P 500: 503",
+  "[22:45:30Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
+  "[22:45:31Z] 4A fallback https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies failed: ValueError('No tables found')",
+  "[22:45:31Z] 4A Nasdaq-100: all sources failed; using cached list from 2026-12-21 (101)",
+  "[22:45:31Z] 4A members Nasdaq-100: 101",
+  "[22:45:31Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
+  "[22:45:31Z] 4A Dow 30 from SSGA DIA holdings: 30",
+  "[22:45:31Z] 4A members Dow 30: 30",
+  "[22:45:31Z] 4A S&P 500: 503/503 members priced",
+  "[22:45:31Z] 4A Nasdaq-100: 101/101 members priced",
+  "[22:45:31Z] 4A Dow 30: 30/30 members priced",
+  "[22:45:31Z] Stocks priced on 2026-12-21: 5561",
+  "[22:45:31Z] Stocks priced on 2026-12-22: 19",
+  "[22:45:31Z] Stocks priced on 2026-12-23: 5387",
+  "[22:45:32Z] SPY/QQQ/^GSPC last session: 2026-12-23",
+  "[22:45:37Z] Context macro: ok",
+  "[22:45:37Z] Context fear_greed: ok",
+  "[22:45:39Z] Context cboe: ok",
+  "[22:45:40Z] Context indices: ok",
+  "[22:45:41Z] Context stockbee: ok",
+  "[22:45:41Z] Universe export 2026-12-23 00:00:00: breadth 2181, momentum universe 2041, momentum 298",
+  "[22:45:41Z] Diag 2026-12-23 CWT: close 48.18 volume 235,832",
+  "[22:45:41Z] Diag 2026-12-23 NTGR: close 22.83 volume 218,208",
+  "[22:45:41Z] Diag 2026-12-23 INDB: close 69.59 volume 248,377",
+  "[22:45:41Z] Diag: pass $5 and $5M but volume < 300k: 464",
+  "[22:45:42Z] Groups: 35 ranked; unmapped industries []",
+  "[22:45:54Z] Themes: 79 ETFs, 33 stock themes; missing ['IRDM']"
  ]
 }
