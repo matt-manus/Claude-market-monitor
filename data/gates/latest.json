@@ -1,28 +1,28 @@
 {
- "run_utc": "2026-12-23 23:22",
- "session": "2026-12-23",
+ "run_utc": "2026-12-24 02:56",
+ "session": "2026-12-22",
  "gate1": {
   "closed": false,
   "ratio_pct": 0.0,
-  "new_high": 0,
-  "new_low": 0,
-  "universe": 3,
+  "new_high": 36,
+  "new_low": 36,
+  "universe": 2216,
   "closed_since": null
  },
  "gate2": {
   "closed": false,
-  "excess_pct": 7.4978,
-  "pctile": 79.8942,
-  "port_ret_pct": 9.1799,
-  "spy_ret_pct": 1.6822,
-  "n_stocks": 44.0
+  "excess_pct": 8.1623,
+  "pctile": 81.6138,
+  "port_ret_pct": 13.8001,
+  "spy_ret_pct": 5.6378,
+  "n_stocks": 46.0
  },
  "gate4": {
   "closed": false,
-  "spy": 734.44,
-  "spy_sma200": 736.4609,
-  "iwm": 266.77,
-  "iwm_sma200": 280.2429
+  "spy": 728.7,
+  "spy_sma200": 736.4322,
+  "iwm": 265.58,
+  "iwm_sma200": 280.2369
  },
  "rules": {
   "gate1": "(new highs - new lows) / universe < -2.0% -> closed. New high/low = close is the highest/lowest close of the last 252 sessions (closing prices). Universe = close >= $5, volume >= 300,000 that day, with 252 sessions of history.",
@@ -32,32 +32,33 @@
  },
  "coverage": {
   "session": "2026-12-23",
-  "liquid_priced": 5,
-  "liquid_total": 5,
-  "all_priced": 5387,
-  "all_total": 5568,
-  "dropped": false
+  "liquid_priced": 1274,
+  "liquid_total": 2304,
+  "all_priced": 2455,
+  "all_total": 5565,
+  "dropped": true
  },
  "universe_info": {
   "screener_ok": false,
   "symdir_ok": true,
   "industry_source": "backup",
   "industry_map_as_of": "2026-12-16",
-  "candidates": 5568
+  "candidates": 5565
  },
- "no_data_tickers": 0,
+ "no_data_tickers": 2,
  "log": [
-  "[23:29:02Z] Bars: 5568 tickers x 1134 days; no data for 0",
-  "[23:29:02Z] Coverage: 2026-12-23 liquid names priced 5/5; all names 5387/5568",
-  "[23:23:40Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[23:23:40Z] NASDAQ Trader symbol directory rows: 13313",
-  "[23:23:40Z] Industry from backup map (latest 2026-12-16): 4253/5568 candidates",
-  "[23:23:40Z] Candidate tickers after filters: 5568",
-  "[23:23:50Z] downloaded 200/5568",
-  "[23:24:44Z] downloaded 1200/5568",
-  "[23:25:38Z] downloaded 2200/5568",
-  "[23:26:32Z] downloaded 3200/5568",
-  "[23:27:37Z] downloaded 4200/5568",
-  "[23:28:37Z] downloaded 5200/5568"
+  "[03:03:33Z] Bars: 5565 tickers x 1133 days; no data for 2",
+  "[03:03:33Z] Coverage: 2026-12-23 liquid names priced 1274/2304; all names 2455/5565",
+  "[03:03:33Z] Coverage guard: liquid coverage below 98%; dropping 2026-12-23",
+  "[02:57:38Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[02:57:39Z] NASDAQ Trader symbol directory rows: 13304",
+  "[02:57:39Z] Industry from backup map (latest 2026-12-16): 4249/5565 candidates",
+  "[02:57:39Z] Candidate tickers after filters: 5565",
+  "[02:57:50Z] downloaded 200/5565",
+  "[02:58:51Z] downloaded 1200/5565",
+  "[02:59:52Z] downloaded 2200/5565",
+  "[03:00:54Z] downloaded 3200/5565",
+  "[03:02:00Z] downloaded 4200/5565",
+  "[03:03:06Z] downloaded 5200/5565"
  ]
 }
