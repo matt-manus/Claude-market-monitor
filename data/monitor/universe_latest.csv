@@ -66,6 +66,7 @@ AD,37.62,206279.0,7760215.98,34.49,9.0751,True,False,False,False,Telecommunicati
 ADAC,,,,,,False,False,False,False,Blank Checks
 ADAM,4.63,1290421.0,5974649.23,8.14,-43.1204,True,False,False,False,Real Estate Investment Trusts
 ADBE,205.06,3212333.0,658721004.98,238.93,-14.1757,True,True,True,False,Computer Software: Prepackaged Software
+ADBT,7.94,68338.37,542606.6578,12.39,-35.9161,True,False,False,False,Unclassified
 ADC,73.1,1698889.0,124188785.9,67.18,8.8121,True,True,True,False,Real Estate Investment Trusts
 ADEA,17.79,766112.0,13629132.48,25.01,-28.8685,True,True,True,False,Cable & Other Pay Television Services
 ADI,362.62,2152917.0,780690762.54,382.61,-5.2246,True,True,True,False,Semiconductors
@@ -135,6 +136,7 @@ AHCO,7.78,1039975.0,8091005.5,5.57,39.6768,True,True,True,True,Medical/Nursing S
 AHR,65.04,1749991.0,113819414.64,52.31,24.3357,True,True,True,True,Real Estate Investment Trusts
 AHRT,6.05,713155.0,4314587.75,6.06,-0.165,True,True,False,False,Real Estate
 AI,4.85,4364214.0,21166437.9,10.76,-54.9257,True,False,False,False,Computer Software: Prepackaged Software
+AIDX,2.746,12602.8,34607.2888,8.462,-67.549,True,False,False,False,Unclassified
 AIFA,2.75,1495.0,4111.25,4.2,-34.5238,True,False,False,False,Services-Misc. Amusement & Recreation
 AIFC,2.34,84651.0,198083.34,21.64,-89.1867,True,False,False,False,Unclassified
 AIFU,13.2,13750.0,181500.0,9.1,45.0549,True,False,False,False,Specialty Insurers
@@ -1866,6 +1868,7 @@ HIMX,7.8,707027.0,5514810.6,14.12,-44.7592,True,True,True,False,Semiconductors
 HIPO,33.7,140344.0,4729592.8,30.24,11.4418,True,False,False,False,Property-Casualty Insurers
 HITI,2.055,214514.0,440826.27,2.695,-23.7477,True,False,False,False,Other Specialty Stores
 HIW,28.64,981023.0,28096498.72,30.01,-4.5651,True,True,True,False,Real Estate Investment Trusts
+HKD,128.64,521.38,67070.3232,340.0,-62.1647,True,False,False,False,Unclassified
 HL,11.74,26933349.0,316197517.26,17.94,-34.5596,True,True,True,False,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
 HLF,18.15,991980.0,18004437.0,12.21,48.6486,True,True,True,True,Other Pharmaceuticals
 HLI,126.94,413000.0,52426220.0,127.49,-0.4314,True,True,True,False,Investment Managers
@@ -2550,6 +2553,7 @@ MICC,20.29,381088.0,7732275.52,19.28,5.2386,True,True,True,False,Specialty Foods
 MIDD,131.05,182089.0,23862763.45,108.03,21.3089,True,False,False,False,Industrial Machinery/Components
 MIND,3.97,86892.0,344961.24,4.53,-12.362,True,False,False,False,Industrial Machinery/Components
 MIR,20.35,2099075.0,42716176.25,15.7,29.6178,True,True,True,True,Industrial Machinery/Components
+MIRA,4.986,54702.3167,272745.7509,50.37,-90.1013,True,False,False,False,Unclassified
 MIRM,109.77,506459.0,55594004.43,89.36,22.8402,True,True,True,True,Biotechnology: Pharmaceutical Preparations
 MITK,17.29,290745.0,5026981.05,18.08,-4.3695,True,False,False,False,Computer peripheral equipment
 MITT,4.1,897278.0,3678839.8,6.09,-32.6765,True,False,False,False,Real Estate Investment Trusts

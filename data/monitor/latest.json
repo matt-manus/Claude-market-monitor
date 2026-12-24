@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-24 02:53",
+ "run_utc": "2026-12-24 10:53",
  "session": "2026-12-23",
  "rules": {
   "breadth_universe": "US common stocks + ADRs (no ETFs/funds/preferreds/warrants/units), close >= $5, volume >= 300,000 shares that day",
@@ -14,7 +14,7 @@
   "symdir_ok": false,
   "industry_source": "backup",
   "industry_map_as_of": "2026-12-16",
-  "candidates": 4473
+  "candidates": 4477
  },
  "no_data_tickers": 0,
  "sectors": {
@@ -6052,7 +6052,7 @@
     ],
     [
      "2026-09-09",
-     758.04
+     758.0401
     ],
     [
      "2026-09-10",
@@ -6688,11 +6688,11 @@
     ],
     [
      "2026-09-02",
-     292.0595
+     292.0596
     ],
     [
      "2026-09-03",
-     293.2317
+     293.2318
     ],
     [
      "2026-09-04",
@@ -7005,6 +7005,15 @@
    ]
   },
   "extra_ex": {
+   "BOAT": {
+    "ex5": 3.7116,
+    "ex21": 6.0436,
+    "ex63": 4.0003,
+    "ex5_then": -5.1716,
+    "ex21_then": 3.3027,
+    "ex63_then": -3.8349,
+    "above50": true
+   },
    "GDX": {
     "ex5": -2.9177,
     "ex21": 5.1261,
@@ -7113,6 +7122,15 @@
     "ex63_then": -10.2724,
     "above50": false
    },
+   "PAVE": {
+    "ex5": -0.4476,
+    "ex21": 1.5473,
+    "ex63": 4.2381,
+    "ex5_then": -1.7235,
+    "ex21_then": 2.8015,
+    "ex63_then": 3.9226,
+    "above50": true
+   },
    "PEJ": {
     "ex5": -2.7914,
     "ex21": 1.2092,
@@ -7167,6 +7185,15 @@
     "ex63_then": 3.4596,
     "above50": false
    },
+   "XLC": {
+    "ex5": 1.6914,
+    "ex21": 10.9195,
+    "ex63": 6.5949,
+    "ex5_then": 1.6649,
+    "ex21_then": 7.7729,
+    "ex63_then": 5.6463,
+    "above50": true
+   },
    "XLE": {
     "ex5": 2.48,
     "ex21": 1.4615,
@@ -7211,6 +7238,15 @@
     "ex21_then": 0.6493,
     "ex63_then": 14.2444,
     "above50": false
+   },
+   "XLRE": {
+    "ex5": -2.8404,
+    "ex21": 3.055,
+    "ex63": 12.1775,
+    "ex5_then": 2.9507,
+    "ex21_then": 4.812,
+    "ex63_then": 11.2544,
+    "above50": true
    },
    "XLU": {
     "ex5": -1.6831,
@@ -7271,14 +7307,66 @@
   "then": "2026-12-16",
   "etf_rows": [
    {
+    "etf": "BUG",
+    "group": "TECH",
+    "ex5": 3.991,
+    "ex21": 25.9458,
+    "ex63": 33.9447,
+    "above50": true,
+    "score": 100.0,
+    "rank": 1,
+    "status": "領先",
+    "rank_then": 1,
+    "status_then": "領先"
+   },
+   {
+    "etf": "HACK",
+    "group": "TECH",
+    "ex5": 3.0904,
+    "ex21": 23.4669,
+    "ex63": 27.8955,
+    "above50": true,
+    "score": 98.7342,
+    "rank": 2,
+    "status": "領先",
+    "rank_then": 2,
+    "status_then": "領先"
+   },
+   {
+    "etf": "CIBR",
+    "group": "TECH",
+    "ex5": 3.0951,
+    "ex21": 22.6481,
+    "ex63": 18.578,
+    "above50": true,
+    "score": 97.4684,
+    "rank": 3,
+    "status": "領先",
+    "rank_then": 3,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLC",
+    "group": "SECTOR",
+    "ex5": 1.6914,
+    "ex21": 10.9195,
+    "ex63": 6.5949,
+    "above50": true,
+    "score": 86.0759,
+    "rank": 4,
+    "status": "領先",
+    "rank_then": 9,
+    "status_then": "領先"
+   },
+   {
     "etf": "ITA",
     "group": "INDUSTRIAL",
     "ex5": 1.5574,
     "ex21": 8.1129,
     "ex63": 10.2932,
     "above50": true,
-    "score": 90.4255,
-    "rank": 1,
+    "score": 86.0759,
+    "rank": 5,
     "status": "領先",
     "rank_then": 10,
     "status_then": "領先"
@@ -7290,8 +7378,8 @@
     "ex21": 9.9916,
     "ex63": 4.2765,
     "above50": true,
-    "score": 79.7872,
-    "rank": 2,
+    "score": 80.3797,
+    "rank": 6,
     "status": "領先",
     "rank_then": 14,
     "status_then": "領先"
@@ -7303,36 +7391,10 @@
     "ex21": 5.9639,
     "ex63": 8.1441,
     "above50": true,
-    "score": 79.7872,
-    "rank": 2,
+    "score": 76.5823,
+    "rank": 7,
     "status": "領先",
     "rank_then": 6,
-    "status_then": "領先"
-   },
-   {
-    "etf": "IBB",
-    "group": "CONSUMER HEALTH",
-    "ex5": -4.1498,
-    "ex21": 4.175,
-    "ex63": 9.865,
-    "above50": true,
-    "score": 77.6596,
-    "rank": 4,
-    "status": "領先",
-    "rank_then": 4,
-    "status_then": "領先"
-   },
-   {
-    "etf": "PEJ",
-    "group": "CONSUMER HEALTH",
-    "ex5": -2.7914,
-    "ex21": 1.2092,
-    "ex63": 14.9866,
-    "above50": true,
-    "score": 74.4681,
-    "rank": 5,
-    "status": "領先",
-    "rank_then": 8,
     "status_then": "領先"
    },
    {
@@ -7342,23 +7404,36 @@
     "ex21": 9.8396,
     "ex63": 0.9167,
     "above50": true,
-    "score": 73.4043,
-    "rank": 6,
+    "score": 73.4177,
+    "rank": 8,
     "status": "領先",
     "rank_then": 15,
     "status_then": "冒起"
    },
    {
-    "etf": "XHE",
+    "etf": "IBB",
     "group": "CONSUMER HEALTH",
-    "ex5": -3.6007,
-    "ex21": 2.304,
-    "ex63": 9.6374,
+    "ex5": -4.1498,
+    "ex21": 4.175,
+    "ex63": 9.865,
     "above50": true,
-    "score": 72.3404,
-    "rank": 7,
+    "score": 73.4177,
+    "rank": 9,
     "status": "領先",
-    "rank_then": 6,
+    "rank_then": 4,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XLRE",
+    "group": "SECTOR",
+    "ex5": -2.8404,
+    "ex21": 3.055,
+    "ex63": 12.1775,
+    "above50": true,
+    "score": 72.1519,
+    "rank": 10,
+    "status": "領先",
+    "rank_then": 10,
     "status_then": "領先"
    },
    {
@@ -7368,11 +7443,76 @@
     "ex21": 9.177,
     "ex63": 0.6902,
     "above50": true,
-    "score": 71.2766,
-    "rank": 8,
+    "score": 70.8861,
+    "rank": 11,
     "status": "領先",
     "rank_then": 15,
     "status_then": "冒起"
+   },
+   {
+    "etf": "UFO",
+    "group": "SPACE",
+    "ex5": 1.3556,
+    "ex21": 9.2487,
+    "ex63": -0.0199,
+    "above50": true,
+    "score": 70.2532,
+    "rank": 12,
+    "status": "冒起",
+    "rank_then": 29,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XHE",
+    "group": "CONSUMER HEALTH",
+    "ex5": -3.6007,
+    "ex21": 2.304,
+    "ex63": 9.6374,
+    "above50": true,
+    "score": 68.3544,
+    "rank": 13,
+    "status": "領先",
+    "rank_then": 6,
+    "status_then": "領先"
+   },
+   {
+    "etf": "PEJ",
+    "group": "CONSUMER HEALTH",
+    "ex5": -2.7914,
+    "ex21": 1.2092,
+    "ex63": 14.9866,
+    "above50": true,
+    "score": 67.7215,
+    "rank": 14,
+    "status": "領先",
+    "rank_then": 8,
+    "status_then": "領先"
+   },
+   {
+    "etf": "BOAT",
+    "group": "INDUSTRIAL",
+    "ex5": 3.7116,
+    "ex21": 6.0436,
+    "ex63": 4.0003,
+    "above50": true,
+    "score": 67.7215,
+    "rank": 14,
+    "status": "領先",
+    "rank_then": 35,
+    "status_then": "其他"
+   },
+   {
+    "etf": "ONLN",
+    "group": "CONSUMER HEALTH",
+    "ex5": -1.356,
+    "ex21": 2.2463,
+    "ex63": 9.0188,
+    "above50": true,
+    "score": 67.0886,
+    "rank": 16,
+    "status": "領先",
+    "rank_then": 21,
+    "status_then": "領先"
    },
    {
     "etf": "XBI",
@@ -7381,24 +7521,37 @@
     "ex21": 4.7681,
     "ex63": 4.654,
     "above50": true,
-    "score": 70.2128,
-    "rank": 9,
+    "score": 67.0886,
+    "rank": 16,
     "status": "領先",
     "rank_then": 5,
     "status_then": "領先"
    },
    {
-    "etf": "IHI",
-    "group": "CONSUMER HEALTH",
-    "ex5": -3.459,
-    "ex21": -0.7274,
-    "ex63": 15.4414,
+    "etf": "WCLD",
+    "group": "TECH",
+    "ex5": -1.1598,
+    "ex21": 3.32,
+    "ex63": 6.6399,
     "above50": true,
-    "score": 69.1489,
-    "rank": 10,
-    "status": "轉弱",
-    "rank_then": 12,
+    "score": 67.0886,
+    "rank": 16,
+    "status": "領先",
+    "rank_then": 13,
     "status_then": "領先"
+   },
+   {
+    "etf": "ARKW",
+    "group": "ARK",
+    "ex5": 3.0465,
+    "ex21": 9.9598,
+    "ex63": -6.3656,
+    "above50": true,
+    "score": 65.8228,
+    "rank": 19,
+    "status": "冒起",
+    "rank_then": 27,
+    "status_then": "冒起"
    },
    {
     "etf": "IGV",
@@ -7407,11 +7560,50 @@
     "ex21": 6.7203,
     "ex63": 0.6237,
     "above50": true,
-    "score": 67.0213,
-    "rank": 11,
+    "score": 65.8228,
+    "rank": 19,
     "status": "領先",
     "rank_then": 22,
     "status_then": "領先"
+   },
+   {
+    "etf": "ARKX",
+    "group": "SPACE",
+    "ex5": 1.7693,
+    "ex21": 8.8043,
+    "ex63": -6.3283,
+    "above50": true,
+    "score": 63.2911,
+    "rank": 21,
+    "status": "冒起",
+    "rank_then": 46,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "IHI",
+    "group": "CONSUMER HEALTH",
+    "ex5": -3.459,
+    "ex21": -0.7274,
+    "ex63": 15.4414,
+    "above50": true,
+    "score": 62.6582,
+    "rank": 22,
+    "status": "轉弱",
+    "rank_then": 12,
+    "status_then": "領先"
+   },
+   {
+    "etf": "SOCL",
+    "group": "TECH",
+    "ex5": -0.124,
+    "ex21": 6.3263,
+    "ex63": -3.6774,
+    "above50": true,
+    "score": 62.0253,
+    "rank": 23,
+    "status": "其他",
+    "rank_then": 47,
+    "status_then": "冒起"
    },
    {
     "etf": "XLU",
@@ -7420,8 +7612,8 @@
     "ex21": -1.1226,
     "ex63": 14.9971,
     "above50": true,
-    "score": 67.0213,
-    "rank": 11,
+    "score": 60.7595,
+    "rank": 24,
     "status": "轉弱",
     "rank_then": 22,
     "status_then": "領先"
@@ -7433,50 +7625,63 @@
     "ex21": -0.5305,
     "ex63": 11.5192,
     "above50": true,
-    "score": 65.9574,
-    "rank": 13,
+    "score": 60.1266,
+    "rank": 25,
     "status": "轉弱",
     "rank_then": 17,
     "status_then": "領先"
    },
    {
-    "etf": "SOCL",
+    "etf": "AIQ",
     "group": "TECH",
-    "ex5": -0.124,
-    "ex21": 6.3263,
-    "ex63": -3.6774,
+    "ex5": 0.6849,
+    "ex21": 6.2043,
+    "ex63": -6.0324,
     "above50": true,
-    "score": 63.8298,
-    "rank": 14,
-    "status": "其他",
-    "rank_then": 47,
+    "score": 59.4937,
+    "rank": 26,
+    "status": "冒起",
+    "rank_then": 34,
     "status_then": "冒起"
    },
    {
-    "etf": "XLV",
-    "group": "SECTOR",
-    "ex5": -3.4943,
-    "ex21": -1.4208,
-    "ex63": 10.2036,
+    "etf": "CLOU",
+    "group": "TECH",
+    "ex5": -1.3989,
+    "ex21": 5.3364,
+    "ex63": -2.679,
     "above50": false,
-    "score": 60.6383,
-    "rank": 15,
-    "status": "轉弱",
-    "rank_then": 25,
-    "status_then": "轉弱"
+    "score": 58.2278,
+    "rank": 27,
+    "status": "其他",
+    "rank_then": 18,
+    "status_then": "其他"
    },
    {
-    "etf": "XSW",
-    "group": "TECH",
-    "ex5": -2.6865,
-    "ex21": 0.2454,
-    "ex63": 5.3873,
+    "etf": "IBUY",
+    "group": "CONSUMER HEALTH",
+    "ex5": -2.7037,
+    "ex21": 0.5248,
+    "ex63": 6.5946,
     "above50": false,
-    "score": 59.5745,
-    "rank": 16,
+    "score": 57.5949,
+    "rank": 28,
     "status": "領先",
-    "rank_then": 24,
+    "rank_then": 35,
     "status_then": "領先"
+   },
+   {
+    "etf": "ARKG",
+    "group": "ARK",
+    "ex5": -1.744,
+    "ex21": 9.5314,
+    "ex63": -10.6718,
+    "above50": true,
+    "score": 57.5949,
+    "rank": 28,
+    "status": "其他",
+    "rank_then": 20,
+    "status_then": "冒起"
    },
    {
     "etf": "XLI",
@@ -7485,11 +7690,76 @@
     "ex21": 2.0827,
     "ex63": 4.1304,
     "above50": true,
-    "score": 58.5106,
-    "rank": 17,
+    "score": 56.3291,
+    "rank": 30,
     "status": "領先",
     "rank_then": 28,
     "status_then": "領先"
+   },
+   {
+    "etf": "XLV",
+    "group": "SECTOR",
+    "ex5": -3.4943,
+    "ex21": -1.4208,
+    "ex63": 10.2036,
+    "above50": false,
+    "score": 56.3291,
+    "rank": 30,
+    "status": "轉弱",
+    "rank_then": 25,
+    "status_then": "轉弱"
+   },
+   {
+    "etf": "ARKF",
+    "group": "ARK",
+    "ex5": 2.1715,
+    "ex21": 6.9982,
+    "ex63": -8.7661,
+    "above50": true,
+    "score": 56.3291,
+    "rank": 30,
+    "status": "冒起",
+    "rank_then": 51,
+    "status_then": "其他"
+   },
+   {
+    "etf": "PAVE",
+    "group": "INDUSTRIAL",
+    "ex5": -0.4476,
+    "ex21": 1.5473,
+    "ex63": 4.2381,
+    "above50": true,
+    "score": 55.6962,
+    "rank": 33,
+    "status": "領先",
+    "rank_then": 25,
+    "status_then": "領先"
+   },
+   {
+    "etf": "XSW",
+    "group": "TECH",
+    "ex5": -2.6865,
+    "ex21": 0.2454,
+    "ex63": 5.3873,
+    "above50": false,
+    "score": 55.0633,
+    "rank": 34,
+    "status": "領先",
+    "rank_then": 24,
+    "status_then": "領先"
+   },
+   {
+    "etf": "DTCR",
+    "group": "TECH",
+    "ex5": -1.2211,
+    "ex21": 5.1993,
+    "ex63": -6.218,
+    "above50": true,
+    "score": 53.7975,
+    "rank": 35,
+    "status": "其他",
+    "rank_then": 43,
+    "status_then": "冒起"
    },
    {
     "etf": "KBWP",
@@ -7498,11 +7768,37 @@
     "ex21": -4.7688,
     "ex63": 15.5312,
     "above50": false,
-    "score": 57.4468,
-    "rank": 18,
+    "score": 53.1646,
+    "rank": 36,
     "status": "轉弱",
     "rank_then": 32,
     "status_then": "轉弱"
+   },
+   {
+    "etf": "ROBO",
+    "group": "TECH",
+    "ex5": 0.331,
+    "ex21": 5.7213,
+    "ex63": -6.6317,
+    "above50": true,
+    "score": 53.1646,
+    "rank": 37,
+    "status": "冒起",
+    "rank_then": 41,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "ARKQ",
+    "group": "ARK",
+    "ex5": 1.6781,
+    "ex21": 6.7208,
+    "ex63": -10.3142,
+    "above50": true,
+    "score": 53.1646,
+    "rank": 37,
+    "status": "冒起",
+    "rank_then": 57,
+    "status_then": "冒起"
    },
    {
     "etf": "TAN",
@@ -7511,23 +7807,10 @@
     "ex21": 6.0135,
     "ex63": -8.1218,
     "above50": false,
-    "score": 56.383,
-    "rank": 19,
+    "score": 52.5316,
+    "rank": 39,
     "status": "其他",
     "rank_then": 68,
-    "status_then": "落後"
-   },
-   {
-    "etf": "XLE",
-    "group": "SECTOR",
-    "ex5": 2.48,
-    "ex21": 1.4615,
-    "ex63": 2.9181,
-    "above50": false,
-    "score": 55.3191,
-    "rank": 20,
-    "status": "領先",
-    "rank_then": 65,
     "status_then": "落後"
    },
    {
@@ -7537,11 +7820,37 @@
     "ex21": -3.2504,
     "ex63": 13.2116,
     "above50": false,
-    "score": 55.3191,
-    "rank": 20,
+    "score": 52.5316,
+    "rank": 39,
     "status": "轉弱",
     "rank_then": 18,
     "status_then": "領先"
+   },
+   {
+    "etf": "ARKK",
+    "group": "ARK",
+    "ex5": 2.1794,
+    "ex21": 8.6265,
+    "ex63": -12.3586,
+    "above50": true,
+    "score": 52.5316,
+    "rank": 39,
+    "status": "冒起",
+    "rank_then": 44,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XLE",
+    "group": "SECTOR",
+    "ex5": 2.48,
+    "ex21": 1.4615,
+    "ex63": 2.9181,
+    "above50": false,
+    "score": 51.8987,
+    "rank": 42,
+    "status": "領先",
+    "rank_then": 65,
+    "status_then": "落後"
    },
    {
     "etf": "OIH",
@@ -7550,11 +7859,24 @@
     "ex21": 3.6331,
     "ex63": -5.8106,
     "above50": false,
-    "score": 53.1915,
-    "rank": 22,
+    "score": 51.8987,
+    "rank": 42,
     "status": "冒起",
     "rank_then": 72,
     "status_then": "落後"
+   },
+   {
+    "etf": "BOTZ",
+    "group": "TECH",
+    "ex5": -0.7435,
+    "ex21": 4.4807,
+    "ex63": -7.1178,
+    "above50": true,
+    "score": 48.7342,
+    "rank": 44,
+    "status": "其他",
+    "rank_then": 35,
+    "status_then": "冒起"
    },
    {
     "etf": "XLF",
@@ -7563,8 +7885,8 @@
     "ex21": -1.8588,
     "ex63": 6.1675,
     "above50": false,
-    "score": 52.1277,
-    "rank": 23,
+    "score": 48.7342,
+    "rank": 44,
     "status": "轉弱",
     "rank_then": 50,
     "status_then": "轉弱"
@@ -7576,8 +7898,8 @@
     "ex21": 7.5688,
     "ex63": -18.7248,
     "above50": false,
-    "score": 52.1277,
-    "rank": 23,
+    "score": 48.7342,
+    "rank": 46,
     "status": "其他",
     "rank_then": 64,
     "status_then": "其他"
@@ -7589,8 +7911,8 @@
     "ex21": -2.0371,
     "ex63": 5.7182,
     "above50": false,
-    "score": 50.0,
-    "rank": 25,
+    "score": 47.4684,
+    "rank": 47,
     "status": "轉弱",
     "rank_then": 54,
     "status_then": "轉弱"
@@ -7602,24 +7924,11 @@
     "ex21": 2.1658,
     "ex63": -5.8445,
     "above50": true,
-    "score": 48.9362,
-    "rank": 26,
+    "score": 46.8354,
+    "rank": 48,
     "status": "其他",
     "rank_then": 35,
     "status_then": "冒起"
-   },
-   {
-    "etf": "GDX",
-    "group": "ENERGY MATERIAL",
-    "ex5": -2.9177,
-    "ex21": 5.1261,
-    "ex63": -11.5857,
-    "above50": false,
-    "score": 48.9362,
-    "rank": 26,
-    "status": "其他",
-    "rank_then": 63,
-    "status_then": "其他"
    },
    {
     "etf": "IYG",
@@ -7628,24 +7937,24 @@
     "ex21": -1.7417,
     "ex63": 4.4126,
     "above50": false,
-    "score": 48.9362,
-    "rank": 26,
+    "score": 46.8354,
+    "rank": 49,
     "status": "轉弱",
     "rank_then": 55,
     "status_then": "轉弱"
    },
    {
-    "etf": "REMX",
-    "group": "ENERGY MATERIAL",
-    "ex5": 2.7102,
-    "ex21": 6.1304,
-    "ex63": -23.383,
+    "etf": "IPAY",
+    "group": "TECH",
+    "ex5": -0.4514,
+    "ex21": -0.4742,
+    "ex63": 3.8293,
     "above50": false,
-    "score": 44.6809,
-    "rank": 29,
-    "status": "冒起",
-    "rank_then": 66,
-    "status_then": "冒起"
+    "score": 46.2025,
+    "rank": 50,
+    "status": "轉弱",
+    "rank_then": 59,
+    "status_then": "轉弱"
    },
    {
     "etf": "XTN",
@@ -7654,8 +7963,8 @@
     "ex21": -2.2185,
     "ex63": 4.3075,
     "above50": false,
-    "score": 44.6809,
-    "rank": 29,
+    "score": 44.3038,
+    "rank": 51,
     "status": "轉弱",
     "rank_then": 52,
     "status_then": "轉弱"
@@ -7667,50 +7976,37 @@
     "ex21": -4.8182,
     "ex63": 7.7332,
     "above50": false,
-    "score": 44.6809,
-    "rank": 29,
+    "score": 44.3038,
+    "rank": 51,
     "status": "轉弱",
     "rank_then": 33,
     "status_then": "轉弱"
    },
    {
-    "etf": "XSD",
-    "group": "TECH",
-    "ex5": -1.2334,
-    "ex21": 3.7674,
-    "ex63": -13.2814,
-    "above50": true,
-    "score": 43.617,
-    "rank": 32,
-    "status": "其他",
-    "rank_then": 35,
-    "status_then": "冒起"
-   },
-   {
-    "etf": "URA",
+    "etf": "GDX",
     "group": "ENERGY MATERIAL",
-    "ex5": 0.7178,
-    "ex21": 5.6,
-    "ex63": -21.326,
+    "ex5": -2.9177,
+    "ex21": 5.1261,
+    "ex63": -11.5857,
     "above50": false,
-    "score": 42.5532,
-    "rank": 33,
-    "status": "冒起",
-    "rank_then": 69,
+    "score": 43.6709,
+    "rank": 53,
+    "status": "其他",
+    "rank_then": 63,
     "status_then": "其他"
    },
    {
-    "etf": "XME",
+    "etf": "REMX",
     "group": "ENERGY MATERIAL",
-    "ex5": 4.2376,
-    "ex21": 3.3185,
-    "ex63": -13.055,
+    "ex5": 2.7102,
+    "ex21": 6.1304,
+    "ex63": -23.383,
     "above50": false,
-    "score": 42.5532,
-    "rank": 34,
+    "score": 42.4051,
+    "rank": 54,
     "status": "冒起",
-    "rank_then": 75,
-    "status_then": "落後"
+    "rank_then": 66,
+    "status_then": "冒起"
    },
    {
     "etf": "KIE",
@@ -7719,8 +8015,8 @@
     "ex21": -6.4591,
     "ex63": 7.3729,
     "above50": false,
-    "score": 41.4894,
-    "rank": 35,
+    "score": 42.4051,
+    "rank": 55,
     "status": "轉弱",
     "rank_then": 52,
     "status_then": "轉弱"
@@ -7732,11 +8028,89 @@
     "ex21": -2.38,
     "ex63": 4.0303,
     "above50": false,
-    "score": 40.4255,
-    "rank": 36,
+    "score": 40.5063,
+    "rank": 56,
     "status": "轉弱",
     "rank_then": 48,
     "status_then": "轉弱"
+   },
+   {
+    "etf": "MAGS",
+    "group": "TECH",
+    "ex5": 2.7212,
+    "ex21": -0.4013,
+    "ex63": -3.0505,
+    "above50": false,
+    "score": 40.5063,
+    "rank": 56,
+    "status": "落後",
+    "rank_then": 58,
+    "status_then": "落後"
+   },
+   {
+    "etf": "URA",
+    "group": "ENERGY MATERIAL",
+    "ex5": 0.7178,
+    "ex21": 5.6,
+    "ex63": -21.326,
+    "above50": false,
+    "score": 39.8734,
+    "rank": 58,
+    "status": "冒起",
+    "rank_then": 69,
+    "status_then": "其他"
+   },
+   {
+    "etf": "QTUM",
+    "group": "TECH",
+    "ex5": -3.1337,
+    "ex21": 3.6005,
+    "ex63": -12.0007,
+    "above50": false,
+    "score": 39.2405,
+    "rank": 59,
+    "status": "其他",
+    "rank_then": 30,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XSD",
+    "group": "TECH",
+    "ex5": -1.2334,
+    "ex21": 3.7674,
+    "ex63": -13.2814,
+    "above50": true,
+    "score": 38.6076,
+    "rank": 60,
+    "status": "其他",
+    "rank_then": 35,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "XME",
+    "group": "ENERGY MATERIAL",
+    "ex5": 4.2376,
+    "ex21": 3.3185,
+    "ex63": -13.055,
+    "above50": false,
+    "score": 36.7089,
+    "rank": 61,
+    "status": "冒起",
+    "rank_then": 75,
+    "status_then": "落後"
+   },
+   {
+    "etf": "JETS",
+    "group": "CONSUMER HEALTH",
+    "ex5": -3.0299,
+    "ex21": -3.3811,
+    "ex63": 2.7959,
+    "above50": true,
+    "score": 34.8101,
+    "rank": 62,
+    "status": "轉弱",
+    "rank_then": 40,
+    "status_then": "領先"
    },
    {
     "etf": "XLK",
@@ -7745,23 +8119,10 @@
     "ex21": 0.871,
     "ex63": -10.243,
     "above50": false,
-    "score": 39.3617,
-    "rank": 37,
+    "score": 34.1772,
+    "rank": 63,
     "status": "冒起",
     "rank_then": 62,
-    "status_then": "冒起"
-   },
-   {
-    "etf": "LIT",
-    "group": "ENERGY MATERIAL",
-    "ex5": -4.166,
-    "ex21": -0.1124,
-    "ex63": -15.0506,
-    "above50": false,
-    "score": 30.8511,
-    "rank": 38,
-    "status": "落後",
-    "rank_then": 60,
     "status_then": "冒起"
    },
    {
@@ -7771,36 +8132,23 @@
     "ex21": -6.0715,
     "ex63": 2.7917,
     "above50": false,
-    "score": 30.8511,
-    "rank": 38,
+    "score": 31.6456,
+    "rank": 64,
     "status": "轉弱",
     "rank_then": 30,
     "status_then": "領先"
    },
    {
-    "etf": "SOXX",
+    "etf": "FINX",
     "group": "TECH",
-    "ex5": -1.2476,
-    "ex21": 0.2181,
-    "ex63": -20.0737,
+    "ex5": 0.1139,
+    "ex21": -1.0369,
+    "ex63": -9.0933,
     "above50": false,
-    "score": 29.7872,
-    "rank": 40,
-    "status": "其他",
-    "rank_then": 56,
-    "status_then": "冒起"
-   },
-   {
-    "etf": "XOP",
-    "group": "ENERGY MATERIAL",
-    "ex5": 1.8766,
-    "ex21": -2.4402,
-    "ex63": -6.6313,
-    "above50": false,
-    "score": 28.7234,
-    "rank": 41,
+    "score": 29.1139,
+    "rank": 65,
     "status": "落後",
-    "rank_then": 76,
+    "rank_then": 71,
     "status_then": "落後"
    },
    {
@@ -7810,11 +8158,76 @@
     "ex21": -11.5287,
     "ex63": -0.4466,
     "above50": false,
-    "score": 24.4681,
-    "rank": 42,
+    "score": 27.2152,
+    "rank": 66,
     "status": "落後",
     "rank_then": 49,
     "status_then": "轉弱"
+   },
+   {
+    "etf": "XOP",
+    "group": "ENERGY MATERIAL",
+    "ex5": 1.8766,
+    "ex21": -2.4402,
+    "ex63": -6.6313,
+    "above50": false,
+    "score": 27.2152,
+    "rank": 66,
+    "status": "落後",
+    "rank_then": 76,
+    "status_then": "落後"
+   },
+   {
+    "etf": "LIT",
+    "group": "ENERGY MATERIAL",
+    "ex5": -4.166,
+    "ex21": -0.1124,
+    "ex63": -15.0506,
+    "above50": false,
+    "score": 25.9494,
+    "rank": 68,
+    "status": "落後",
+    "rank_then": 60,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "LYTE",
+    "group": "TECH",
+    "ex5": -11.0909,
+    "ex21": 1.9617,
+    "ex63": -36.2023,
+    "above50": false,
+    "score": 25.9494,
+    "rank": 68,
+    "status": "其他",
+    "rank_then": 44,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "SOXX",
+    "group": "TECH",
+    "ex5": -1.2476,
+    "ex21": 0.2181,
+    "ex63": -20.0737,
+    "above50": false,
+    "score": 25.3165,
+    "rank": 70,
+    "status": "其他",
+    "rank_then": 56,
+    "status_then": "冒起"
+   },
+   {
+    "etf": "DRAM",
+    "group": "TECH",
+    "ex5": -7.0761,
+    "ex21": 1.3222,
+    "ex63": -28.7026,
+    "above50": false,
+    "score": 24.6835,
+    "rank": 71,
+    "status": "其他",
+    "rank_then": 41,
+    "status_then": "冒起"
    },
    {
     "etf": "COPX",
@@ -7823,8 +8236,8 @@
     "ex21": -0.2847,
     "ex63": -25.0996,
     "above50": false,
-    "score": 23.4043,
-    "rank": 43,
+    "score": 21.519,
+    "rank": 72,
     "status": "落後",
     "rank_then": 77,
     "status_then": "落後"
@@ -7836,8 +8249,8 @@
     "ex21": -2.5271,
     "ex63": -11.4598,
     "above50": false,
-    "score": 22.3404,
-    "rank": 44,
+    "score": 19.6203,
+    "rank": 73,
     "status": "落後",
     "rank_then": 61,
     "status_then": "其他"
@@ -7849,8 +8262,8 @@
     "ex21": -11.6586,
     "ex63": -7.4185,
     "above50": false,
-    "score": 18.0851,
-    "rank": 45,
+    "score": 18.3544,
+    "rank": 74,
     "status": "落後",
     "rank_then": 70,
     "status_then": "落後"
@@ -7862,8 +8275,8 @@
     "ex21": -13.598,
     "ex63": -9.3737,
     "above50": false,
-    "score": 14.8936,
-    "rank": 46,
+    "score": 15.1899,
+    "rank": 75,
     "status": "落後",
     "rank_then": 74,
     "status_then": "落後"
@@ -7875,34 +8288,73 @@
     "ex21": -3.601,
     "ex63": -20.6307,
     "above50": false,
-    "score": 12.766,
-    "rank": 47,
+    "score": 11.3924,
+    "rank": 76,
     "status": "落後",
     "rank_then": 67,
+    "status_then": "落後"
+   },
+   {
+    "etf": "WGMI",
+    "group": "CRYPTO",
+    "ex5": -0.1777,
+    "ex21": -2.3641,
+    "ex63": -50.3801,
+    "above50": false,
+    "score": 11.3924,
+    "rank": 76,
+    "status": "落後",
+    "rank_then": 79,
+    "status_then": "落後"
+   },
+   {
+    "etf": "BLOK",
+    "group": "CRYPTO",
+    "ex5": 1.5942,
+    "ex21": -2.8963,
+    "ex63": -26.873,
+    "above50": false,
+    "score": 10.7595,
+    "rank": 78,
+    "status": "落後",
+    "rank_then": 78,
+    "status_then": "落後"
+   },
+   {
+    "etf": "MSOS",
+    "group": "CONSUMER HEALTH",
+    "ex5": -40.1551,
+    "ex21": -33.5121,
+    "ex63": -52.8013,
+    "above50": false,
+    "score": 1.2658,
+    "rank": 79,
+    "status": "落後",
+    "rank_then": 72,
     "status_then": "落後"
    }
   ],
   "stock_rows": [
    {
     "theme": "CYBERSECURITY",
-    "n": 4,
+    "n": 15,
     "n_list": 15,
-    "ex5": 2.7305,
-    "ex21": 27.7224,
-    "ex63": 20.4461,
+    "ex5": 3.7266,
+    "ex21": 23.2873,
+    "ex63": 29.4527,
     "pct50": 100.0,
-    "mom": 2,
+    "mom": 10,
     "best": [
      [
       "FTNT",
       50.0916
      ],
      [
-      "FFIV",
-      37.4454
+      "ATEN",
+      43.055
      ]
     ],
-    "score": 100.0,
+    "score": 98.4848,
     "rank": 1,
     "status": "領先",
     "rank_then": 1,
@@ -7910,13 +8362,13 @@
    },
    {
     "theme": "DEFENSE",
-    "n": 11,
+    "n": 12,
     "n_list": 12,
-    "ex5": 1.1716,
-    "ex21": 7.1822,
-    "ex63": 17.2524,
-    "pct50": 81.8182,
-    "mom": 0,
+    "ex5": 0.9138,
+    "ex21": 10.9426,
+    "ex63": 17.6952,
+    "pct50": 83.3333,
+    "mom": 1,
     "best": [
      [
       "AVAV",
@@ -7927,32 +8379,36 @@
       22.6463
      ]
     ],
-    "score": 90.3226,
+    "score": 93.9394,
     "rank": 2,
     "status": "領先",
     "rank_then": 4,
     "status_then": "領先"
    },
    {
-    "theme": "AUTONOMY",
-    "n": 1,
-    "n_list": 9,
-    "ex5": 2.7372,
-    "ex21": 27.6365,
-    "ex63": 3.1924,
-    "pct50": 100.0,
-    "mom": 0,
+    "theme": "BIOTECH",
+    "n": 10,
+    "n_list": 10,
+    "ex5": -4.1859,
+    "ex21": 7.7602,
+    "ex63": 7.1321,
+    "pct50": 60.0,
+    "mom": 2,
     "best": [
      [
-      "NOVT",
-      27.6365
+      "MRNA",
+      16.866
+     ],
+     [
+      "BEAM",
+      12.7282
      ]
     ],
-    "score": 85.4839,
+    "score": 86.3636,
     "rank": 3,
     "status": "領先",
-    "rank_then": 32,
-    "status_then": "落後"
+    "rank_then": 3,
+    "status_then": "領先"
    },
    {
     "theme": "DATA CENTRE",
@@ -7973,95 +8429,20 @@
       6.2836
      ]
     ],
-    "score": 82.2581,
+    "score": 80.303,
     "rank": 4,
     "status": "領先",
     "rank_then": 5,
     "status_then": "領先"
    },
    {
-    "theme": "FINTECH",
-    "n": 4,
-    "n_list": 13,
-    "ex5": -0.8516,
-    "ex21": 4.2053,
-    "ex63": 6.7733,
-    "pct50": 50.0,
-    "mom": 0,
-    "best": [
-     [
-      "V",
-      5.6463
-     ],
-     [
-      "MELI",
-      4.4618
-     ]
-    ],
-    "score": 82.2581,
-    "rank": 4,
-    "status": "領先",
-    "rank_then": 17,
-    "status_then": "落後"
-   },
-   {
-    "theme": "BIOTECH",
-    "n": 2,
-    "n_list": 10,
-    "ex5": -4.3067,
-    "ex21": 1.8444,
-    "ex63": 19.5503,
-    "pct50": 50.0,
-    "mom": 1,
-    "best": [
-     [
-      "REGN",
-      8.7161
-     ],
-     [
-      "VRTX",
-      -5.0274
-     ]
-    ],
-    "score": 79.0323,
-    "rank": 6,
-    "status": "領先",
-    "rank_then": 3,
-    "status_then": "領先"
-   },
-   {
-    "theme": "MEDTECH DX",
-    "n": 4,
-    "n_list": 9,
-    "ex5": -2.0222,
-    "ex21": 2.2154,
-    "ex63": 4.9921,
-    "pct50": 50.0,
-    "mom": 0,
-    "best": [
-     [
-      "HROW",
-      25.1699
-     ],
-     [
-      "ISRG",
-      2.7361
-     ]
-    ],
-    "score": 74.1935,
-    "rank": 7,
-    "status": "領先",
-    "rank_then": 11,
-    "status_then": "領先"
-   },
-   {
     "theme": "POWER GRID",
-    "n": 10,
+    "n": 18,
     "n_list": 18,
-    "ex5": -0.0371,
-    "ex21": 7.0706,
-    "ex63": -2.3218,
-    "pct50": 80.0,
+    "ex5": 0.6918,
+    "ex21": 7.7743,
+    "ex63": -7.7363,
+    "pct50": 77.7778,
     "mom": 1,
     "best": [
      [
@@ -8069,49 +8450,24 @@
       82.6068
      ],
      [
-      "MTZ",
-      15.3471
+      "FLNC",
+      64.3021
      ]
     ],
-    "score": 70.9677,
-    "rank": 8,
-    "status": "其他",
+    "score": 71.2121,
+    "rank": 5,
+    "status": "冒起",
     "rank_then": 7,
     "status_then": "冒起"
    },
    {
-    "theme": "INTERNET",
-    "n": 3,
-    "n_list": 7,
-    "ex5": -1.0223,
-    "ex21": 2.6091,
-    "ex63": 0.29,
-    "pct50": 33.3333,
-    "mom": 0,
-    "best": [
-     [
-      "NFLX",
-      9.4321
-     ],
-     [
-      "BKNG",
-      2.6091
-     ]
-    ],
-    "score": 69.3548,
-    "rank": 9,
-    "status": "領先",
-    "rank_then": 9,
-    "status_then": "其他"
-   },
-   {
     "theme": "PHARMA",
-    "n": 5,
+    "n": 6,
     "n_list": 6,
-    "ex5": -4.3514,
-    "ex21": -0.588,
-    "ex63": 16.5584,
-    "pct50": 40.0,
+    "ex5": -3.2171,
+    "ex21": 1.1878,
+    "ex63": 17.6472,
+    "pct50": 50.0,
     "mom": 0,
     "best": [
      [
@@ -8123,11 +8479,36 @@
       3.5181
      ]
     ],
-    "score": 66.129,
-    "rank": 10,
-    "status": "轉弱",
+    "score": 69.697,
+    "rank": 6,
+    "status": "領先",
     "rank_then": 6,
     "status_then": "領先"
+   },
+   {
+    "theme": "FINTECH",
+    "n": 13,
+    "n_list": 13,
+    "ex5": -0.6408,
+    "ex21": 2.5622,
+    "ex63": -0.3511,
+    "pct50": 38.4615,
+    "mom": 0,
+    "best": [
+     [
+      "AFRM",
+      16.0997
+     ],
+     [
+      "LMND",
+      14.6216
+     ]
+    ],
+    "score": 65.1515,
+    "rank": 7,
+    "status": "其他",
+    "rank_then": 17,
+    "status_then": "落後"
    },
    {
     "theme": "INDUSTRIALS",
@@ -8148,20 +8529,95 @@
       5.1814
      ]
     ],
-    "score": 64.5161,
-    "rank": 11,
+    "score": 65.1515,
+    "rank": 7,
     "status": "冒起",
     "rank_then": 8,
     "status_then": "領先"
    },
    {
+    "theme": "INTERNET",
+    "n": 7,
+    "n_list": 7,
+    "ex5": -0.8356,
+    "ex21": 2.6091,
+    "ex63": -2.9714,
+    "pct50": 42.8571,
+    "mom": 0,
+    "best": [
+     [
+      "RDDT",
+      28.0674
+     ],
+     [
+      "NFLX",
+      9.4321
+     ]
+    ],
+    "score": 63.6364,
+    "rank": 9,
+    "status": "其他",
+    "rank_then": 9,
+    "status_then": "其他"
+   },
+   {
+    "theme": "MEDTECH DX",
+    "n": 9,
+    "n_list": 9,
+    "ex5": -4.8085,
+    "ex21": 2.7361,
+    "ex63": -3.1023,
+    "pct50": 55.5556,
+    "mom": 0,
+    "best": [
+     [
+      "HROW",
+      25.1699
+     ],
+     [
+      "TXG",
+      20.0505
+     ]
+    ],
+    "score": 63.6364,
+    "rank": 10,
+    "status": "其他",
+    "rank_then": 11,
+    "status_then": "領先"
+   },
+   {
+    "theme": "QUANTUM",
+    "n": 7,
+    "n_list": 7,
+    "ex5": -1.7067,
+    "ex21": 31.7053,
+    "ex63": -31.4385,
+    "pct50": 57.1429,
+    "mom": 0,
+    "best": [
+     [
+      "LAES",
+      137.3952
+     ],
+     [
+      "ARQQ",
+      51.4646
+     ]
+    ],
+    "score": 62.1212,
+    "rank": 11,
+    "status": "其他",
+    "rank_then": 14,
+    "status_then": "其他"
+   },
+   {
     "theme": "GOLD SILVER",
-    "n": 4,
+    "n": 5,
     "n_list": 5,
-    "ex5": -2.1618,
-    "ex21": 4.1128,
-    "ex63": -9.432,
-    "pct50": 25.0,
+    "ex5": -1.1147,
+    "ex21": 5.2849,
+    "ex63": -11.9224,
+    "pct50": 20.0,
     "mom": 0,
     "best": [
      [
@@ -8169,48 +8625,23 @@
       13.1057
      ],
      [
-      "NEM",
-      5.2849
+      "PPTA",
+      10.0473
      ]
     ],
-    "score": 58.0645,
-    "rank": 12,
+    "score": 62.1212,
+    "rank": 11,
     "status": "其他",
     "rank_then": 23,
     "status_then": "落後"
    },
    {
-    "theme": "MEMORY STORAGE",
-    "n": 4,
-    "n_list": 5,
-    "ex5": -0.2486,
-    "ex21": 17.3584,
-    "ex63": -26.8646,
-    "pct50": 75.0,
-    "mom": 0,
-    "best": [
-     [
-      "QMCO",
-      41.2513
-     ],
-     [
-      "WDC",
-      20.0427
-     ]
-    ],
-    "score": 58.0645,
-    "rank": 13,
-    "status": "其他",
-    "rank_then": 9,
-    "status_then": "冒起"
-   },
-   {
     "theme": "ENERGY",
-    "n": 6,
+    "n": 7,
     "n_list": 7,
-    "ex5": 2.8495,
-    "ex21": -0.9096,
-    "ex63": 4.4664,
+    "ex5": 2.5152,
+    "ex21": -0.9357,
+    "ex63": 2.7495,
     "pct50": 0.0,
     "mom": 0,
     "best": [
@@ -8223,116 +8654,70 @@
       -0.5605
      ]
     ],
-    "score": 58.0645,
+    "score": 60.6061,
     "rank": 13,
     "status": "轉弱",
     "rank_then": 16,
     "status_then": "落後"
    },
    {
-    "theme": "CRITICAL MINERALS",
-    "n": 2,
-    "n_list": 10,
-    "ex5": 30.4524,
-    "ex21": 17.2112,
-    "ex63": -37.573,
+    "theme": "MAG7",
+    "n": 8,
+    "n_list": 8,
+    "ex5": 2.7472,
+    "ex21": 0.4337,
+    "ex63": 1.9531,
     "pct50": 50.0,
     "mom": 0,
     "best": [
      [
-      "UUUU",
-      23.4653
+      "META",
+      20.2718
      ],
      [
-      "UAMY",
-      10.957
+      "SPCX",
+      14.1543
      ]
     ],
-    "score": 50.0,
-    "rank": 15,
-    "status": "冒起",
-    "rank_then": 29,
-    "status_then": "落後"
-   },
-   {
-    "theme": "MAG7",
-    "n": 6,
-    "n_list": 8,
-    "ex5": 3.0479,
-    "ex21": -1.8558,
-    "ex63": 1.2648,
-    "pct50": 33.3333,
-    "mom": 0,
-    "best": [
-     [
-      "AMZN",
-      4.9756
-     ],
-     [
-      "GOOGL",
-      0.6603
-     ]
-    ],
-    "score": 50.0,
-    "rank": 15,
-    "status": "轉弱",
+    "score": 60.6061,
+    "rank": 13,
+    "status": "領先",
     "rank_then": 11,
     "status_then": "領先"
    },
    {
-    "theme": "SPACE",
-    "n": 3,
-    "n_list": 14,
-    "ex5": -4.795,
-    "ex21": 0.3815,
-    "ex63": -9.3381,
-    "pct50": 33.3333,
+    "theme": "MEMORY STORAGE",
+    "n": 5,
+    "n_list": 5,
+    "ex5": -1.5831,
+    "ex21": 14.6741,
+    "ex63": -29.0526,
+    "pct50": 60.0,
     "mom": 0,
     "best": [
      [
-      "VSAT",
-      2.7389
+      "QMCO",
+      41.2513
      ],
      [
-      "GILT",
-      0.3815
+      "WDC",
+      20.0427
      ]
     ],
-    "score": 45.1613,
-    "rank": 17,
+    "score": 60.6061,
+    "rank": 13,
     "status": "其他",
-    "rank_then": 25,
-    "status_then": "落後"
-   },
-   {
-    "theme": "CLOUD DATA",
-    "n": 1,
-    "n_list": 4,
-    "ex5": -1.0408,
-    "ex21": 1.6281,
-    "ex63": -11.2977,
-    "pct50": 100.0,
-    "mom": 0,
-    "best": [
-     [
-      "ORCL",
-      1.6281
-     ]
-    ],
-    "score": 43.5484,
-    "rank": 18,
-    "status": "其他",
-    "rank_then": 20,
-    "status_then": "落後"
+    "rank_then": 9,
+    "status_then": "冒起"
    },
    {
     "theme": "OPTICS",
-    "n": 9,
+    "n": 13,
     "n_list": 13,
-    "ex5": -4.7824,
-    "ex21": 1.6316,
+    "ex5": -4.7909,
+    "ex21": 4.4932,
     "ex63": -19.494,
-    "pct50": 44.4444,
+    "pct50": 46.1538,
     "mom": 0,
     "best": [
      [
@@ -8340,65 +8725,115 @@
       19.2643
      ],
      [
-      "NOK",
-      7.7877
+      "LITE",
+      16.2842
      ]
     ],
-    "score": 43.5484,
-    "rank": 19,
+    "score": 56.0606,
+    "rank": 16,
     "status": "其他",
     "rank_then": 13,
     "status_then": "冒起"
    },
    {
-    "theme": "COPPER BASE",
-    "n": 3,
-    "n_list": 3,
-    "ex5": 1.2645,
-    "ex21": 1.6476,
-    "ex63": -24.4002,
-    "pct50": 0.0,
-    "mom": 0,
-    "best": [
-     [
-      "HBM",
-      2.9469
-     ],
-     [
-      "FCX",
-      1.6476
-     ]
-    ],
-    "score": 41.9355,
-    "rank": 20,
-    "status": "冒起",
-    "rank_then": 26,
-    "status_then": "落後"
-   },
-   {
-    "theme": "SEMI",
-    "n": 15,
-    "n_list": 19,
-    "ex5": -0.9102,
-    "ex21": -1.1517,
-    "ex63": -11.0545,
+    "theme": "CRITICAL MINERALS",
+    "n": 10,
+    "n_list": 10,
+    "ex5": 17.9118,
+    "ex21": 10.8589,
+    "ex63": -37.573,
     "pct50": 40.0,
     "mom": 0,
     "best": [
      [
-      "RMBS",
-      25.8669
+      "ALM",
+      26.4382
      ],
      [
-      "AVGO",
-      25.6812
+      "TMC",
+      26.0351
      ]
     ],
-    "score": 35.4839,
-    "rank": 21,
-    "status": "落後",
-    "rank_then": 15,
-    "status_then": "冒起"
+    "score": 53.0303,
+    "rank": 17,
+    "status": "冒起",
+    "rank_then": 29,
+    "status_then": "落後"
+   },
+   {
+    "theme": "SOLAR",
+    "n": 6,
+    "n_list": 6,
+    "ex5": 0.1599,
+    "ex21": 2.7035,
+    "ex63": -19.5807,
+    "pct50": 16.6667,
+    "mom": 0,
+    "best": [
+     [
+      "RUN",
+      12.2105
+     ],
+     [
+      "SEDG",
+      7.7689
+     ]
+    ],
+    "score": 50.0,
+    "rank": 18,
+    "status": "冒起",
+    "rank_then": 28,
+    "status_then": "落後"
+   },
+   {
+    "theme": "SPACE",
+    "n": 13,
+    "n_list": 14,
+    "ex5": 5.8725,
+    "ex21": 3.5938,
+    "ex63": -23.2863,
+    "pct50": 38.4615,
+    "mom": 0,
+    "best": [
+     [
+      "KRMN",
+      24.4045
+     ],
+     [
+      "UMAC",
+      20.2787
+     ]
+    ],
+    "score": 50.0,
+    "rank": 18,
+    "status": "冒起",
+    "rank_then": 25,
+    "status_then": "落後"
+   },
+   {
+    "theme": "CRYPTO MINER",
+    "n": 4,
+    "n_list": 4,
+    "ex5": -0.2962,
+    "ex21": 5.5557,
+    "ex63": -48.1035,
+    "pct50": 25.0,
+    "mom": 0,
+    "best": [
+     [
+      "HUT",
+      12.158
+     ],
+     [
+      "CIFR",
+      9.2767
+     ]
+    ],
+    "score": 42.4242,
+    "rank": 20,
+    "status": "其他",
+    "rank_then": 20,
+    "status_then": "其他"
    },
    {
     "theme": "BANK",
@@ -8419,110 +8854,10 @@
       -2.3996
      ]
     ],
-    "score": 35.4839,
+    "score": 40.9091,
     "rank": 21,
     "status": "落後",
     "rank_then": 20,
-    "status_then": "落後"
-   },
-   {
-    "theme": "SOFTWARE",
-    "n": 4,
-    "n_list": 16,
-    "ex5": -4.6409,
-    "ex21": -6.434,
-    "ex63": -2.5602,
-    "pct50": 25.0,
-    "mom": 1,
-    "best": [
-     [
-      "INTU",
-      -0.7285
-     ],
-     [
-      "TYL",
-      -2.4071
-     ]
-    ],
-    "score": 35.4839,
-    "rank": 23,
-    "status": "落後",
-    "rank_then": 27,
-    "status_then": "落後"
-   },
-   {
-    "theme": "HOUSING",
-    "n": 5,
-    "n_list": 5,
-    "ex5": -6.9668,
-    "ex21": -12.9237,
-    "ex63": -2.2174,
-    "pct50": 0.0,
-    "mom": 0,
-    "best": [
-     [
-      "PHM",
-      -12.3584
-     ],
-     [
-      "DHI",
-      -12.7712
-     ]
-    ],
-    "score": 33.871,
-    "rank": 24,
-    "status": "落後",
-    "rank_then": 17,
-    "status_then": "轉弱"
-   },
-   {
-    "theme": "BATTERY LITHIUM",
-    "n": 2,
-    "n_list": 3,
-    "ex5": -1.5175,
-    "ex21": -1.151,
-    "ex63": -20.9736,
-    "pct50": 0.0,
-    "mom": 0,
-    "best": [
-     [
-      "SQM",
-      -0.7411
-     ],
-     [
-      "ALB",
-      -1.5608
-     ]
-    ],
-    "score": 32.2581,
-    "rank": 25,
-    "status": "落後",
-    "rank_then": 24,
-    "status_then": "落後"
-   },
-   {
-    "theme": "NUCLEAR",
-    "n": 5,
-    "n_list": 10,
-    "ex5": 6.3888,
-    "ex21": 0.6729,
-    "ex63": -35.0097,
-    "pct50": 20.0,
-    "mom": 0,
-    "best": [
-     [
-      "BWXT",
-      19.9755
-     ],
-     [
-      "CCJ",
-      8.3575
-     ]
-    ],
-    "score": 32.2581,
-    "rank": 26,
-    "status": "冒起",
-    "rank_then": 31,
     "status_then": "落後"
    },
    {
@@ -8544,11 +8879,211 @@
       -10.3818
      ]
     ],
-    "score": 32.2581,
-    "rank": 26,
+    "score": 40.9091,
+    "rank": 22,
     "status": "落後",
     "rank_then": 2,
     "status_then": "領先"
+   },
+   {
+    "theme": "COPPER BASE",
+    "n": 3,
+    "n_list": 3,
+    "ex5": 1.2645,
+    "ex21": 1.6476,
+    "ex63": -24.4002,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "HBM",
+      2.9469
+     ],
+     [
+      "FCX",
+      1.6476
+     ]
+    ],
+    "score": 39.3939,
+    "rank": 23,
+    "status": "冒起",
+    "rank_then": 26,
+    "status_then": "落後"
+   },
+   {
+    "theme": "HOUSING",
+    "n": 5,
+    "n_list": 5,
+    "ex5": -6.9668,
+    "ex21": -12.9237,
+    "ex63": -2.2174,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "PHM",
+      -12.3584
+     ],
+     [
+      "DHI",
+      -12.7712
+     ]
+    ],
+    "score": 37.8788,
+    "rank": 24,
+    "status": "落後",
+    "rank_then": 17,
+    "status_then": "轉弱"
+   },
+   {
+    "theme": "CLOUD DATA",
+    "n": 4,
+    "n_list": 4,
+    "ex5": -1.2865,
+    "ex21": -2.6728,
+    "ex63": -11.2686,
+    "pct50": 25.0,
+    "mom": 0,
+    "best": [
+     [
+      "SNOW",
+      5.9784
+     ],
+     [
+      "ORCL",
+      1.6281
+     ]
+    ],
+    "score": 37.8788,
+    "rank": 24,
+    "status": "落後",
+    "rank_then": 20,
+    "status_then": "落後"
+   },
+   {
+    "theme": "SEMI",
+    "n": 19,
+    "n_list": 19,
+    "ex5": -1.0014,
+    "ex21": -2.1819,
+    "ex63": -16.6941,
+    "pct50": 31.5789,
+    "mom": 0,
+    "best": [
+     [
+      "RMBS",
+      25.8669
+     ],
+     [
+      "AVGO",
+      25.6812
+     ]
+    ],
+    "score": 36.3636,
+    "rank": 26,
+    "status": "落後",
+    "rank_then": 15,
+    "status_then": "冒起"
+   },
+   {
+    "theme": "BATTERY LITHIUM",
+    "n": 3,
+    "n_list": 3,
+    "ex5": -3.2022,
+    "ex21": -1.5608,
+    "ex63": -22.5344,
+    "pct50": 0.0,
+    "mom": 0,
+    "best": [
+     [
+      "SQM",
+      -0.7411
+     ],
+     [
+      "ALB",
+      -1.5608
+     ]
+    ],
+    "score": 33.3333,
+    "rank": 27,
+    "status": "落後",
+    "rank_then": 24,
+    "status_then": "落後"
+   },
+   {
+    "theme": "SOFTWARE",
+    "n": 16,
+    "n_list": 16,
+    "ex5": -3.2389,
+    "ex21": -8.5395,
+    "ex63": -10.5202,
+    "pct50": 31.25,
+    "mom": 2,
+    "best": [
+     [
+      "APP",
+      30.7661
+     ],
+     [
+      "PLTR",
+      28.4017
+     ]
+    ],
+    "score": 31.8182,
+    "rank": 28,
+    "status": "落後",
+    "rank_then": 27,
+    "status_then": "落後"
+   },
+   {
+    "theme": "AUTONOMY",
+    "n": 9,
+    "n_list": 9,
+    "ex5": 3.9971,
+    "ex21": 1.1763,
+    "ex63": -38.5842,
+    "pct50": 11.1111,
+    "mom": 0,
+    "best": [
+     [
+      "NOVT",
+      27.6365
+     ],
+     [
+      "RCAT",
+      17.5631
+     ]
+    ],
+    "score": 27.2727,
+    "rank": 29,
+    "status": "冒起",
+    "rank_then": 32,
+    "status_then": "落後"
+   },
+   {
+    "theme": "NUCLEAR",
+    "n": 10,
+    "n_list": 10,
+    "ex5": 5.3261,
+    "ex21": -1.1841,
+    "ex63": -38.5484,
+    "pct50": 30.0,
+    "mom": 1,
+    "best": [
+     [
+      "IMSR",
+      23.537
+     ],
+     [
+      "BWXT",
+      19.9755
+     ]
+    ],
+    "score": 24.2424,
+    "rank": 30,
+    "status": "落後",
+    "rank_then": 31,
+    "status_then": "落後"
    },
    {
     "theme": "SEMI CAP EQUIP",
@@ -8569,290 +9104,110 @@
       -0.9977
      ]
     ],
-    "score": 16.129,
-    "rank": 28,
+    "score": 19.697,
+    "rank": 31,
     "status": "落後",
     "rank_then": 17,
     "status_then": "冒起"
    },
    {
     "theme": "NEOCLOUD",
-    "n": 1,
+    "n": 6,
     "n_list": 6,
-    "ex5": 0.6454,
-    "ex21": -3.6902,
-    "ex63": -51.9789,
-    "pct50": 0.0,
+    "ex5": -0.1266,
+    "ex21": -7.2915,
+    "ex63": -52.6148,
+    "pct50": 16.6667,
     "mom": 0,
     "best": [
+     [
+      "CRWV",
+      13.3184
+     ],
      [
       "INOD",
       -3.6902
      ]
     ],
-    "score": 16.129,
-    "rank": 28,
+    "score": 7.5758,
+    "rank": 32,
     "status": "落後",
     "rank_then": 29,
     "status_then": "落後"
    },
    {
-    "theme": "SOLAR",
-    "n": 2,
+    "theme": "CRYPTO",
+    "n": 6,
     "n_list": 6,
-    "ex5": 3.3559,
-    "ex21": -9.4626,
-    "ex63": -30.9043,
+    "ex5": 8.1436,
+    "ex21": -11.2649,
+    "ex63": -47.7343,
     "pct50": 0.0,
     "mom": 0,
     "best": [
      [
-      "FSLR",
-      0.839
+      "PURR",
+      -0.8045
      ],
      [
-      "CSIQ",
-      -19.7641
+      "BMNR",
+      -10.0497
      ]
     ],
-    "score": 14.5161,
-    "rank": 30,
-    "status": "落後",
-    "rank_then": 28,
-    "status_then": "落後"
-   },
-   {
-    "theme": "CRYPTO",
-    "n": 1,
-    "n_list": 6,
-    "ex5": 8.6626,
-    "ex21": -29.253,
-    "ex63": -58.0457,
-    "pct50": 0.0,
-    "mom": 0,
-    "best": [
-     [
-      "MSTR",
-      -29.253
-     ]
-    ],
-    "score": 3.2258,
-    "rank": 31,
+    "score": 7.5758,
+    "rank": 32,
     "status": "落後",
     "rank_then": 33,
     "status_then": "落後"
    }
   ],
   "missing": [
-   "AAOI",
-   "ABSI",
-   "ACHR",
-   "AEVA",
-   "AFRM",
-   "AIQ",
-   "ALAB",
-   "ALM",
-   "AMRX",
-   "AMTM",
-   "APLD",
-   "APP",
-   "ARKF",
-   "ARKG",
-   "ARKK",
-   "ARKQ",
-   "ARKW",
-   "ARKX",
-   "ARM",
-   "ARQQ",
-   "ASTS",
-   "ATEN",
-   "AUR",
-   "BE",
-   "BEAM",
-   "BKSY",
-   "BLOK",
-   "BMNR",
-   "BOAT",
-   "BOTZ",
-   "BUG",
-   "BULL",
-   "CEG",
-   "CGON",
-   "CIBR",
-   "CIFR",
-   "CLOU",
-   "CLSK",
-   "COIN",
-   "CORZ",
-   "CRCL",
-   "CRDO",
-   "CRML",
-   "CRWD",
-   "CRWV",
-   "DASH",
-   "DDOG",
-   "DRAM",
-   "DT",
-   "DTCR",
-   "DYN",
-   "ENPH",
-   "ENVA",
-   "EOSE",
-   "ESTA",
-   "ESTC",
-   "FANG",
-   "FINX",
-   "FLNC",
-   "FLY",
-   "GEV",
-   "GFS",
-   "GH",
-   "GLXY",
-   "GTLB",
-   "HACK",
-   "HOOD",
-   "HUT",
-   "IBUY",
-   "IMNM",
-   "IMSR",
-   "INFQ",
-   "INSP",
-   "IONQ",
-   "IPAY",
-   "IRDM",
-   "IREN",
-   "JETS",
-   "JOBY",
-   "KEYS",
-   "KRMN",
-   "LAES",
-   "LITE",
-   "LMND",
-   "LUNR",
-   "LYTE",
-   "MAGS",
-   "MDB",
-   "META",
-   "METC",
-   "MP",
-   "MRNA",
-   "MSOS",
-   "MTSI",
-   "NB",
-   "NBIS",
-   "NET",
-   "NNE",
-   "NOW",
-   "NTNX",
-   "NVT",
-   "NXT",
-   "OKLO",
-   "OKTA",
-   "ONDS",
-   "ONLN",
-   "OUST",
-   "PANW",
-   "PATH",
-   "PAVE",
-   "PGY",
-   "PL",
-   "PLTR",
-   "PPTA",
-   "PURR",
-   "PYPL",
-   "QBTS",
-   "QS",
-   "QTUM",
-   "QUBT",
-   "RBRK",
-   "RCAT",
-   "RDDT",
-   "RDW",
-   "RGTI",
-   "RIOT",
-   "RKLB",
-   "ROBO",
-   "RPD",
-   "RUN",
-   "RXRX",
-   "S",
-   "SAIL",
-   "SEDG",
-   "SERV",
-   "SMR",
-   "SNDK",
-   "SNOW",
-   "SOFI",
-   "SOLS",
-   "SPCE",
-   "SPCX",
-   "SPOT",
-   "TEAM",
-   "TEM",
-   "TENB",
-   "TMC",
-   "TMQ",
-   "TWLO",
-   "TXG",
-   "UBER",
-   "UFO",
-   "UMAC",
-   "UPWK",
-   "USAR",
-   "VERA",
-   "VRT",
-   "VST",
-   "WCLD",
-   "WDAY",
-   "WGMI",
-   "XLC",
-   "XLRE",
-   "XYZ",
-   "ZS"
+   "IRDM"
   ],
-  "n_etf": 47,
-  "n_theme": 31
+  "n_etf": 79,
+  "n_theme": 33
  },
  "log": [
-  "[02:53:35Z] MASSIVE_API_KEY: present",
-  "[02:53:36Z] Massive cache update: asked 1 days -> {'ok': 1, 'closed': 0, 'empty': 0, 'refused': 0}; cached sessions now 500",
-  "[02:53:37Z] Price source: Massive (Massive cache 500 sessions, newest 2026-12-23)",
-  "[02:54:51Z] Massive tickers type CS: 5279",
-  "[02:55:03Z] Massive tickers type ADRC: 377",
-  "[02:55:16Z] Massive tickers type OS: 0",
-  "[02:55:28Z] Massive tickers type NYRS: 0",
-  "[02:55:41Z] Massive splits since 2024-12-26: 3335",
-  "[02:55:45Z] Industry from backup map (latest 2026-12-16): 4175/4473 candidates",
-  "[02:55:45Z] Massive: 5536 listed common/ADR names, 4473 candidates (last close >= $2); bars 500 sessions 2024-12-26 -> 2026-12-23",
-  "[02:55:45Z] Bars: 4473 tickers x 500 days; no data for 0",
-  "[02:55:45Z] Missing latest bar (2026-12-23): 0 tickers, e.g. []",
-  "[02:55:46Z] Coverage: 2026-12-23 liquid names priced 2304/2304",
-  "[02:55:46Z] 4A members S&P 500: 503",
-  "[02:55:46Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
-  "[02:55:46Z] 4A fallback https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies failed: ValueError('No tables found')",
-  "[02:55:46Z] 4A Nasdaq-100: all sources failed; using cached list from 2026-12-21 (101)",
-  "[02:55:46Z] 4A members Nasdaq-100: 101",
-  "[02:55:46Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
-  "[02:55:47Z] 4A Dow 30 from SSGA DIA holdings: 30",
-  "[02:55:47Z] 4A members Dow 30: 30",
-  "[02:55:47Z] 4A S&P 500: 503/503 members priced",
-  "[02:55:47Z] 4A Nasdaq-100: 101/101 members priced",
-  "[02:55:47Z] 4A Dow 30: 30/30 members priced",
-  "[02:55:47Z] Stocks priced on 2026-12-21: 4418",
-  "[02:55:47Z] Stocks priced on 2026-12-22: 4333",
-  "[02:55:47Z] Stocks priced on 2026-12-23: 4305",
-  "[02:55:47Z] SPY/QQQ/^GSPC last session: 2026-12-23",
-  "[02:55:48Z] Context macro: ok",
-  "[02:55:48Z] Context fear_greed: ok",
-  "[02:55:50Z] Context cboe: ok",
-  "[02:55:51Z] Context indices: ok",
-  "[02:55:52Z] Context stockbee: ok",
-  "[02:55:52Z] Universe export 2026-12-23 00:00:00: breadth 2193, momentum universe 2048, momentum 311",
-  "[02:55:52Z] Diag 2026-12-23 CWT: close 48.18 volume 239,491",
-  "[02:55:52Z] Diag 2026-12-23 NTGR: close 22.83 volume 218,210",
-  "[02:55:52Z] Diag 2026-12-23 INDB: close 69.59 volume 248,379",
-  "[02:55:52Z] Diag: pass $5 and $5M but volume < 300k: 461",
-  "[02:55:52Z] Groups: 35 ranked; unmapped industries []",
-  "[02:56:04Z] Themes: 47 ETFs, 31 stock themes; missing ['AAOI', 'ABSI', 'ACHR', 'AEVA', 'AFRM', 'AIQ', 'ALAB', 'ALM', 'AMRX', 'AMTM', 'APLD', 'APP', 'ARKF', 'ARKG', 'ARKK', 'ARKQ', 'ARKW', 'ARKX', 'ARM', 'ARQQ', 'ASTS', 'ATEN', 'AUR', 'BE', 'BEAM', 'BKSY', 'BLOK', 'BMNR', 'BOAT', 'BOTZ', 'BUG', 'BULL', 'CEG', 'CGON', 'CIBR', 'CIFR', 'CLOU', 'CLSK', 'COIN', 'CORZ', 'CRCL', 'CRDO', 'CRML', 'CRWD', 'CRWV', 'DASH', 'DDOG', 'DRAM', 'DT', 'DTCR', 'DYN', 'ENPH', 'ENVA', 'EOSE', 'ESTA', 'ESTC', 'FANG', 'FINX', 'FLNC', 'FLY', 'GEV', 'GFS', 'GH', 'GLXY', 'GTLB', 'HACK', 'HOOD', 'HUT', 'IBUY', 'IMNM', 'IMSR', 'INFQ', 'INSP', 'IONQ', 'IPAY', 'IRDM', 'IREN', 'JETS', 'JOBY', 'KEYS', 'KRMN', 'LAES', 'LITE', 'LMND', 'LUNR', 'LYTE', 'MAGS', 'MDB', 'META', 'METC', 'MP', 'MRNA', 'MSOS', 'MTSI', 'NB', 'NBIS', 'NET', 'NNE', 'NOW', 'NTNX', 'NVT', 'NXT', 'OKLO', 'OKTA', 'ONDS', 'ONLN', 'OUST', 'PANW', 'PATH', 'PAVE', 'PGY', 'PL', 'PLTR', 'PPTA', 'PURR', 'PYPL', 'QBTS', 'QS', 'QTUM', 'QUBT', 'RBRK', 'RCAT', 'RDDT', 'RDW', 'RGTI', 'RIOT', 'RKLB', 'ROBO', 'RPD', 'RUN', 'RXRX', 'S', 'SAIL', 'SEDG', 'SERV', 'SMR', 'SNDK', 'SNOW', 'SOFI', 'SOLS', 'SPCE', 'SPCX', 'SPOT', 'TEAM', 'TEM', 'TENB', 'TMC', 'TMQ', 'TWLO', 'TXG', 'UBER', 'UFO', 'UMAC', 'UPWK', 'USAR', 'VERA', 'VRT', 'VST', 'WCLD', 'WDAY', 'WGMI', 'XLC', 'XLRE', 'XYZ', 'ZS']"
+  "[10:53:14Z] MASSIVE_API_KEY: present",
+  "[10:53:15Z] Massive 2026-12-24: not available yet (before end of day)",
+  "[10:53:15Z] Massive cache update: asked 1 days -> {'ok': 0, 'closed': 0, 'empty': 1, 'refused': 0}; cached sessions now 500",
+  "[10:53:16Z] Price source: Massive (Massive cache 500 sessions, newest 2026-12-23)",
+  "[10:54:30Z] Massive tickers type CS: 5277",
+  "[10:54:42Z] Massive tickers type ADRC: 377",
+  "[10:54:55Z] Massive tickers type OS: 0",
+  "[10:55:07Z] Massive tickers type NYRS: 0",
+  "[10:55:20Z] Massive splits since 2024-12-26: 3341",
+  "[10:55:26Z] Industry from backup map (latest 2026-12-16): 4175/4477 candidates",
+  "[10:55:26Z] Massive: 5534 listed common/ADR names, 4477 candidates (last close >= $2); bars 500 sessions 2024-12-26 -> 2026-12-23",
+  "[10:55:26Z] Bars: 4477 tickers x 500 days; no data for 0",
+  "[10:55:26Z] Missing latest bar (2026-12-23): 0 tickers, e.g. []",
+  "[10:55:26Z] Coverage: 2026-12-23 liquid names priced 2304/2304",
+  "[10:55:26Z] 4A members S&P 500: 503",
+  "[10:55:26Z] 4A no matching table at https://en.wikipedia.org/wiki/Nasdaq-100; tables: [(11, ['0', '1']), (2, ['Category', 'All-Time Highs[13]', 'All-Time Highs[13].1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\\xa0%']), (31, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (3, ['Milestone (closing)[13]', 'Date of Record (closing)[13]', 'Trading Days[13]']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]",
+  "[10:55:27Z] 4A fallback https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies failed: ValueError('No tables found')",
+  "[10:55:27Z] 4A Nasdaq-100: all sources failed; using cached list from 2026-12-21 (101)",
+  "[10:55:27Z] 4A members Nasdaq-100: 101",
+  "[10:55:27Z] 4A no matching table at https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average; tables: [(10, ['0', '1']), (131, ['Year', 'Closing value', 'Net change', 'Percentage change']), (1, ['vteComponents of the Dow Jones Industrial Average', 'vteComponents of the Dow Jones Industrial Average.1']), (8, ['vteMajor stock market indices of the Americas', 'vteMajor stock market indices of the Americas.1']), (34, ['vteStock market indices', 'vteStock market indices.1']), (2, ['0', '1'])]",
+  "[10:55:27Z] 4A Dow 30 from SSGA DIA holdings: 30",
+  "[10:55:27Z] 4A members Dow 30: 30",
+  "[10:55:27Z] 4A S&P 500: 503/503 members priced",
+  "[10:55:27Z] 4A Nasdaq-100: 101/101 members priced",
+  "[10:55:27Z] 4A Dow 30: 30/30 members priced",
+  "[10:55:27Z] Stocks priced on 2026-12-21: 4422",
+  "[10:55:27Z] Stocks priced on 2026-12-22: 4337",
+  "[10:55:27Z] Stocks priced on 2026-12-23: 4309",
+  "[10:55:28Z] SPY/QQQ/^GSPC last session: 2026-12-23",
+  "[10:55:28Z] Context macro: ok",
+  "[10:55:29Z] Context fear_greed: ok",
+  "[10:55:30Z] Context cboe: ok",
+  "[10:55:30Z] Context indices: ok",
+  "[10:55:33Z] Context stockbee: ok",
+  "[10:55:33Z] Universe export 2026-12-23 00:00:00: breadth 2193, momentum universe 2048, momentum 311",
+  "[10:55:33Z] Diag 2026-12-23 CWT: close 48.18 volume 239,491",
+  "[10:55:33Z] Diag 2026-12-23 NTGR: close 22.83 volume 218,210",
+  "[10:55:33Z] Diag 2026-12-23 INDB: close 69.59 volume 248,379",
+  "[10:55:33Z] Diag: pass $5 and $5M but volume < 300k: 461",
+  "[10:55:33Z] Groups: 35 ranked; unmapped industries []",
+  "[10:55:50Z] Themes: 79 ETFs, 33 stock themes; missing ['IRDM']"
  ]
 }
