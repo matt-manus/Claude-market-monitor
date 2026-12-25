@@ -493,7 +493,6 @@ BCAL,19.93,72556.0,1446041.08,21.64,-7.902,True,False,False,False,Major Banks
 BCAX,9.24,204758.0,1891963.92,19.21,-51.9001,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 BCBP,8.26,87218.0,720420.68,8.75,-5.6,True,False,False,False,Savings Institutions
 BCC,55.6,115648.0,6430028.8,77.14,-27.9233,True,False,False,False,RETAIL: Building Materials
-BCCQ,,,,9.9647,,False,False,False,False,Blank Checks
 BCE,21.01,2815055.0,59144305.55,20.97,0.1907,True,True,True,False,Telecommunications Equipment
 BCH,37.4,194815.0,7286081.0,42.04,-11.0371,True,False,False,False,Commercial Banks
 BCIC,5.02,47898.0,240447.96,6.94,-27.6657,True,False,False,False,Finance: Consumer Services
@@ -523,7 +522,6 @@ BELFA,166.69,60453.0,10076910.57,203.1,-17.9271,True,False,False,False,Unclassif
 BELFB,200.45,41644.0,8347539.8,252.69,-20.6736,True,False,False,False,Unclassified
 BEN,31.39,1964090.0,61652785.1,33.02,-4.9364,True,True,True,False,Investment Managers
 BEP,34.61,9731136.0,336794616.96,28.35,22.0811,True,True,True,True,Unclassified
-BEPC,,,,28.47,,False,False,False,False,Electric Utilities: Central
 BESS,2.69,53104.0,142849.76,2.79,-3.5842,True,False,False,False,Electric Utilities: Central
 BETA,15.89,629045.0,9995525.05,23.85,-33.3753,True,True,True,False,Aerospace
 BETR,12.265,339753.0,4167070.545,10.45,17.3684,True,True,False,False,Finance: Consumer Services
@@ -716,7 +714,6 @@ BZUN,3.22,95712.0,308192.64,2.94,9.5238,True,False,False,False,Catalog/Specialty
 C,112.22,3907541.0,438504251.02,134.28,-16.4284,True,True,True,False,Major Banks
 CAAP,24.35,31696.0,771797.6,23.88,1.9682,True,False,False,False,Aerospace
 CAAS,4.31,2266.0,9766.46,4.8608,-11.3315,True,False,False,False,Auto Parts:O.E.M.
-CABO,,,,14.65,,False,False,False,False,Cable & Other Pay Television Services
 CAC,53.88,35318.0,1902933.84,57.82,-6.8143,True,False,False,False,Major Banks
 CACC,462.87,31932.0,14780364.84,555.68,-16.7021,True,False,False,False,Finance: Consumer Services
 CACI,705.56,113222.0,79884914.32,618.32,14.1092,True,False,False,False,EDP Services
@@ -2090,6 +2087,7 @@ IPSC,2.02,636894.0,1286525.88,1.67,20.9581,True,False,False,False,Unclassified
 IPVV,,,,9.86,,False,False,False,False,Blank Checks
 IPWR,2.03,40321.0,81851.63,4.03,-49.6278,True,False,False,False,Unclassified
 IPX,12.33,175081.0,2158748.73,19.61,-37.1239,True,False,False,False,Other Metals and Minerals
+IPXX,10.04,7868.0,78994.72,,,False,False,False,False,Unclassified
 IQ,9.276,87956.3,815882.6388,20.4,-54.5294,True,False,False,False,Unclassified
 IQMX,13.46,326520.0,4394959.2,10.61,26.8615,True,True,False,False,Computer Software: Prepackaged Software
 IQV,276.67,226087.0,62551490.29,270.37,2.3301,True,False,False,False,Biotechnology: Commercial Physical & Biological Resarch
