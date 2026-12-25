@@ -2906,6 +2906,7 @@ NYT,79.12,559742.0,44286787.04,63.83,23.9543,True,True,True,True,Newspapers/Maga
 O,59.93,1851853.0,110981550.29,55.54,7.9042,True,True,True,False,Real Estate Investment Trusts
 OABI,4.67,518899.0,2423258.33,4.61,1.3015,True,False,False,False,Biotechnology: Commercial Physical & Biological Resarch
 OACC,,,,10.78,,False,False,False,False,Blank Checks
+OAKH,13.0,27106.0,352378.0,,,False,False,False,False,Unclassified
 OBA,,,,10.34,,False,False,False,False,Blank Checks
 OBDC,10.68,1595728.0,17042375.04,10.81,-1.2026,True,True,True,False,Diversified Financial Services
 OBE,8.35,259287.0,2165046.45,10.69,-21.8896,True,False,False,False,Oil & Gas Production
@@ -3324,7 +3325,6 @@ QXL,3.96,5295807.0,20971395.72,5.0,-20.8,True,False,False,False,Computer Softwar
 QXO,10.81,6210333.0,67133699.73,12.43,-13.033,True,True,True,False,RETAIL: Building Materials
 R,275.94,141687.0,39097110.78,235.57,17.1372,True,False,False,False,Rental/Leasing Companies
 RAC,10.67,250529.0,2673144.43,10.565,0.9938,True,False,False,False,Unclassified
-RACC,,,,10.92,,False,False,False,False,Blank Checks
 RACD,10.7499,2050.0,22037.295,12.01,-10.4921,True,False,False,False,Unclassified
 RACE,416.49,139770.0,58212807.3,411.33,1.2545,True,False,False,False,Auto Manufacturing
 RACV,,,,,,False,False,False,False,Unclassified
