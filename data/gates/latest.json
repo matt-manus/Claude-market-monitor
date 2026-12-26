@@ -1,18 +1,18 @@
 {
- "run_utc": "2026-12-25 22:41",
+ "run_utc": "2026-12-26 02:37",
  "session": "2026-12-24",
  "gate1": {
   "closed": false,
-  "ratio_pct": 2.2193,
+  "ratio_pct": 2.2208,
   "new_high": 39,
   "new_low": 5,
-  "universe": 1532,
+  "universe": 1531,
   "closed_since": null
  },
  "gate2": {
   "closed": false,
   "excess_pct": 4.1225,
-  "pctile": 68.9153,
+  "pctile": 68.7831,
   "port_ret_pct": 7.1067,
   "spy_ret_pct": 2.9842,
   "n_stocks": 44.0
@@ -32,9 +32,9 @@
  },
  "coverage": {
   "session": "2026-12-24",
-  "liquid_priced": 2192,
-  "liquid_total": 2192,
-  "all_priced": 5563,
+  "liquid_priced": 2191,
+  "liquid_total": 2191,
+  "all_priced": 5562,
   "all_total": 5565,
   "dropped": false
  },
@@ -45,19 +45,19 @@
   "industry_map_as_of": "2026-12-16",
   "candidates": 5565
  },
- "no_data_tickers": 1,
+ "no_data_tickers": 2,
  "log": [
-  "[22:47:01Z] Bars: 5565 tickers x 1134 days; no data for 1",
-  "[22:47:01Z] Coverage: 2026-12-24 liquid names priced 2192/2192; all names 5563/5565",
-  "[22:42:14Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[22:42:15Z] NASDAQ Trader symbol directory rows: 13304",
-  "[22:42:15Z] Industry from backup map (latest 2026-12-16): 4249/5565 candidates",
-  "[22:42:15Z] Candidate tickers after filters: 5565",
-  "[22:42:23Z] downloaded 200/5565",
-  "[22:43:12Z] downloaded 1200/5565",
-  "[22:44:04Z] downloaded 2200/5565",
-  "[22:44:52Z] downloaded 3200/5565",
-  "[22:45:46Z] downloaded 4200/5565",
-  "[22:46:40Z] downloaded 5200/5565"
+  "[02:44:36Z] Bars: 5565 tickers x 1134 days; no data for 2",
+  "[02:44:36Z] Coverage: 2026-12-24 liquid names priced 2191/2191; all names 5562/5565",
+  "[02:38:40Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[02:38:43Z] NASDAQ Trader symbol directory rows: 13304",
+  "[02:38:43Z] Industry from backup map (latest 2026-12-16): 4249/5565 candidates",
+  "[02:38:43Z] Candidate tickers after filters: 5565",
+  "[02:38:53Z] downloaded 200/5565",
+  "[02:39:55Z] downloaded 1200/5565",
+  "[02:40:56Z] downloaded 2200/5565",
+  "[02:41:57Z] downloaded 3200/5565",
+  "[02:43:02Z] downloaded 4200/5565",
+  "[02:44:09Z] downloaded 5200/5565"
  ]
 }
