@@ -157,8 +157,31 @@ def _sheet_gid_for_year(year):
     return None
 
 
-def stockbee_coloured(year, nrows=25):
-    gid = _sheet_gid_for_year(year)
+def _latest_tab():
+    """(gid, newest date) of the tab whose first dated row is the newest (28/12/26).
+
+    The CSV link without a gid reads the sheet's first tab. If Stockbee puts the 2027
+    tab anywhere but first, that link would keep showing 2026, so pick by date.
+    """
+    t = requests.get(f"https://docs.google.com/spreadsheets/d/{STOCKBEE_SHEET}/pubhtml", headers=UA, timeout=30).text
+    t = t.replace('\\"', '"')
+    gids = list(dict.fromkeys(re.findall(r'gid:\s*"(\d+)"', t) + re.findall(r'id="sheet-button-(\d+)"', t)
+                              + re.findall(r"gid=(\d+)", t)))
+    best = (None, None)
+    for gid in gids:
+        x = requests.get(f"https://docs.google.com/spreadsheets/d/{STOCKBEE_SHEET}/htmlview/sheet?headers=false&gid={gid}",
+                         headers=UA, timeout=30).text
+        m = re.search(r">(\d{1,2}/\d{1,2}/20\d\d)<", x)
+        if not m:
+            continue
+        d = pd.to_datetime(m.group(1), format="%m/%d/%Y", errors="coerce")
+        if pd.notna(d) and (best[1] is None or d > best[1]):
+            best = (gid, d)
+    return best
+
+
+def stockbee_coloured(year, nrows=25, gid=None):
+    gid = gid or _sheet_gid_for_year(year)
     if gid is None:
         raise ValueError(f"no {year} tab found")
     x = requests.get(f"https://docs.google.com/spreadsheets/d/{STOCKBEE_SHEET}/htmlview/sheet?headers=false&gid={gid}",
@@ -189,17 +212,24 @@ def stockbee_coloured(year, nrows=25):
 
 
 def stockbee(nrows=25):
+    try:
+        tab_gid, tab_date = _latest_tab()
+    except Exception:  # noqa: BLE001
+        tab_gid, tab_date = None, None
     url = f"https://docs.google.com/spreadsheets/d/{STOCKBEE_SHEET}/gviz/tq?tqx=out:csv"
+    if tab_gid:
+        url += f"&gid={tab_gid}"
     txt = requests.get(url, headers=UA, timeout=30).text
     df = pd.read_csv(io.StringIO(txt), dtype=str)
     df = df.dropna(how="all")
     df = df[df.iloc[:, 0].fillna("").str.match(r"^\d{1,2}/\d{1,2}/\d{4}$")]
     cols = [re.sub(r"\s+", " ", str(c)).strip() for c in df.columns]
     rows = df.head(nrows).fillna("").values.tolist()
-    out = {"columns": cols, "rows": rows, "src": f"https://docs.google.com/spreadsheets/d/{STOCKBEE_SHEET}"}
+    out = {"columns": cols, "rows": rows, "src": f"https://docs.google.com/spreadsheets/d/{STOCKBEE_SHEET}",
+           "tab_gid": tab_gid, "tab_newest": str(tab_date.date()) if tab_date is not None else None}
     try:
         yr = rows[0][0].split("/")[-1] if rows else str(pd.Timestamp.utcnow().year)
-        col = stockbee_coloured(yr, nrows)
+        col = stockbee_coloured(yr, nrows, gid=tab_gid)
         out["coloured"] = col["rows"]
         out["gid"] = col["gid"]
     except Exception as e:  # noqa: BLE001

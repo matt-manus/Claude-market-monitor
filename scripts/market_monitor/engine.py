@@ -190,10 +190,15 @@ MASSIVE_LOAD_SESSIONS = 520  # about what the Yahoo path downloaded (760 calenda
 
 
 def massive_ready():
-    """Top up the bar cache, then say whether it is deep enough to use."""
+    """Top up the bar cache, then say whether it is deep enough to use.
+
+    Returns (use_massive, why, top_up_after). top_up_after is the cache's newest
+    session when Yahoo already has a newer one (28/12/26): the run then keeps
+    Massive for every cached session and takes only the newer session(s) from Yahoo.
+    """
     import massive_data as M
     if not M.key():
-        return False, "MASSIVE_API_KEY missing"
+        return False, "MASSIVE_API_KEY missing", None
     log("MASSIVE_API_KEY: present")
     try:
         M.update_cache(OUT_DIR, log=log, max_calls=8)
@@ -202,7 +207,7 @@ def massive_ready():
     have = M.cached_sessions(OUT_DIR)
     n = len(have)
     if n < MASSIVE_MIN_SESSIONS:
-        return False, f"Massive cache has {n} sessions, need {MASSIVE_MIN_SESSIONS} (run the backfill workflow)"
+        return False, f"Massive cache has {n} sessions, need {MASSIVE_MIN_SESSIONS} (run the backfill workflow)", None
     # Free plan only serves a session after "end of day". If Yahoo already has a newer
     # session than the cache, use the Yahoo path this run so the page is not a day behind.
     try:
@@ -217,8 +222,34 @@ def massive_ready():
         y_last = None
         log(f"Yahoo SPY check failed: {e!r}")
     if y_last and y_last > have[-1]:
-        return False, f"Massive newest session {have[-1]}, Yahoo already has {y_last}"
-    return True, f"Massive cache {n} sessions, newest {have[-1]}"
+        return False, f"Massive newest session {have[-1]}, Yahoo already has {y_last}", have[-1]
+    return True, f"Massive cache {n} sessions, newest {have[-1]}", None
+
+
+def yahoo_top_up(close, vol, after):
+    """Add Yahoo bars only for sessions after `after` (the Massive cache's newest).
+
+    24/12/26: the full Yahoo path got 22/12 bars for 19 of 5,568 tickers, and SPY had
+    no 22/12 row either, so 22/12 vanished and Up4/Dn4 became a two-day change.
+    Older sessions now always come from the Massive cache.
+    """
+    after = pd.Timestamp(after)
+    start = (after - pd.Timedelta(days=7)).strftime("%Y-%m-%d")
+    yc, yv, failed = download_bars(list(close.columns), start)
+    if yc.empty:
+        log("Yahoo top-up: no data; page stays on the Massive session")
+        return close, vol, failed
+    yc.index, yv.index = pd.to_datetime(yc.index), pd.to_datetime(yv.index)
+    new = [d for d in yc.index if d > after]
+    prev_n = int(close.iloc[-1].notna().sum())
+    for d in new:
+        n = int(yc.loc[d].notna().sum())
+        log(f"Yahoo top-up {d.date()}: {n} tickers priced (Massive {after.date()}: {prev_n})")
+    if not new:
+        return close, vol, failed
+    close = pd.concat([close, yc.loc[new].reindex(columns=close.columns)])
+    vol = pd.concat([vol, yv.loc[new].reindex(columns=vol.columns)])
+    return close.sort_index(), vol.sort_index(), failed
 
 
 def load_massive():
@@ -421,6 +452,45 @@ def compute_sectors(close, vol, uni, asof, keyfn=None):
     }
 
 
+def check_health(h, close, idx, coverage, info):
+    """Plain checks the page and the 06:37 scheduled task read (28/12/26).
+
+    A problem means the numbers may be wrong: a recent session is missing, a recent
+    session has far fewer stocks priced than usual, or the latest session is not
+    the newest one SPY has closed.
+    """
+    problems = []
+    hi = pd.to_datetime(h.index)
+    last = hi[-1]
+    # sessions known from any source (stock bars, SPY, Massive cache), last 10, up to `last`
+    known = set(pd.to_datetime(close.index)) | set(pd.to_datetime(idx.index))
+    try:
+        import massive_data as M
+        known |= {pd.Timestamp(d) for d in M.cached_sessions(OUT_DIR)}
+    except Exception:  # noqa: BLE001
+        pass
+    recent = sorted(d for d in known if d <= last)[-10:]
+    missing = [str(d.date()) for d in recent if d not in set(hi)]
+    if missing:
+        problems.append(f"sessions missing from breadth: {missing}")
+    spy_last = pd.to_datetime(idx.index)[-1]
+    if last < spy_last:
+        problems.append(f"latest session {last.date()} is older than SPY's {spy_last.date()}")
+    priced = close.notna().sum(axis=1)
+    base = priced.iloc[-25:-5].median() if len(priced) > 25 else priced.median()
+    thin = {str(d.date()): int(n) for d, n in priced.iloc[-5:].items() if base and n < 0.8 * base}
+    if thin:
+        problems.append(f"sessions with few stocks priced (usual ~{int(base)}): {thin}")
+    if coverage and coverage.get("liquid_total"):
+        lt, lp = coverage["liquid_total"], coverage["liquid_priced"]
+        if lt < 0.5 * float(h["universe"].iloc[-20:].median()):
+            problems.append(f"coverage base too small: {lp}/{lt} liquid names")
+        elif lp < 0.95 * lt:
+            problems.append(f"coverage low: {lp}/{lt} liquid names")
+    return {"ok": not problems, "problems": problems, "source": info.get("source"),
+            "priced_last5": {str(d.date()): int(n) for d, n in priced.iloc[-5:].items()}}
+
+
 def clean(o):
     """Make an object JSON-safe: NaN/inf -> None, numpy scalars -> Python."""
     if isinstance(o, dict):
@@ -442,10 +512,15 @@ def main():
     start = (started - timedelta(days=760)).strftime("%Y-%m-%d")
 
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    use_massive, why = massive_ready()
-    log(f"Price source: {'Massive' if use_massive else 'Yahoo'} ({why})")
+    use_massive, why, top_up_after = massive_ready()
+    src = "Massive" if use_massive else ("Massive + Yahoo (newest session only)" if top_up_after else "Yahoo")
+    log(f"Price source: {src} ({why})")
     if use_massive:
         uni, info, close, vol, failed = load_massive()
+    elif top_up_after:
+        uni, info, close, vol, failed = load_massive()
+        info["source"] = "massive+yahoo"
+        close, vol, failed = yahoo_top_up(close, vol, top_up_after)
     else:
         uni, info = build_universe()
         info["source"] = "yahoo"
@@ -498,8 +573,17 @@ def main():
         log(f"Stocks priced on {pd.Timestamp(d).date()}: {int(close.loc[d].notna().sum())}")
     idx = index_atr_distance(start)
     log(f"SPY/QQQ/^GSPC last session: {pd.Timestamp(idx.index[-1]).date()}")
-    close = close.reindex(idx.index)
-    vol = vol.reindex(idx.index)
+    # 28/12/26: keep every stock session up to SPY's last closed session. Before, the
+    # stock data was reindexed to SPY's dates, so a day missing from Yahoo's SPY
+    # (22/12 on 24/12/26) was deleted from breadth too.
+    idx.index = pd.to_datetime(idx.index)
+    close.index, vol.index = pd.to_datetime(close.index), pd.to_datetime(vol.index)
+    keep = close.index[close.index <= idx.index[-1]]
+    no_spy = [str(d.date()) for d in keep[-10:] if d not in idx.index]
+    if no_spy:
+        log(f"Sessions with stock bars but no SPY/^GSPC row (kept; ATR blank): {no_spy}")
+    close = close.loc[keep]
+    vol = vol.reindex(keep)
 
     h = compute_breadth(close, vol).join(idx, how="left")
     # Sections 1-3 and 4B context (macro, sentiment, indices, Stockbee)
@@ -543,6 +627,8 @@ def main():
     dropped = [str(pd.Timestamp(d).date()) for d in close.index[-5:] if d not in h.index]
     if dropped:
         log(f"Sessions dropped by breadth filter (too few stocks priced): {dropped}")
+    health = check_health(h, close, idx, coverage, info)
+    log(f"Health: {'OK' if health['ok'] else 'PROBLEM'} {health['problems']}")
     h.index = pd.to_datetime(h.index).date
     h.index.name = "date"
 
@@ -593,6 +679,7 @@ def main():
         "sectors": sectors,
         "groups": groups,
         "coverage": coverage,
+        "health": health,
         "themes": themes,
         "log": log_lines,
     }

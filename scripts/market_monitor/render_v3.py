@@ -13,6 +13,7 @@ v3 layout (27/11/26), top-down, based on the original monitor:
      group mapping table
 Writes market-monitor-v3.html.
 """
+import html
 import json
 import os
 import re
@@ -679,6 +680,13 @@ def main():
               f'    <div class="subtitle">Claude pipeline &middot; US session {asof}{cov_s}</div>\n  </div>\n'
               f'  <div class="ts-badges">\n    <div class="ts-badge">Built HKT <span>{now_hk:%Y-%m-%d %H:%M}</span></div>\n'
               f'    <div class="ts-badge">Session <span>{asof}</span></div>\n  </div>\n</div>\n\n')
+    hl = latest.get("health") or {}
+    if hl and not hl.get("ok", True):
+        items = "".join(f"<li>{html.escape(str(p))}</li>" for p in hl.get("problems", []))
+        header += ('<div style="margin:8px 0;padding:10px 14px;border:1px solid #f44336;border-radius:6px;'
+                   'background:rgba(244,67,54,.15);color:#ffcdd2;font-size:13px">'
+                   '<b>⚠ 今日數據檢查唔合格，以下數字可能有錯：</b><ul style="margin:6px 0 0 18px">'
+                   f'{items}</ul></div>\n\n')
     k = head.find("<!-- HEADER -->")
     head = (head[:k] + header) if k >= 0 else head
     page = head + '<div class="page-wrap">\n' + body + "\n</div>\n</body>\n</html>\n"
