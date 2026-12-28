@@ -182,7 +182,20 @@ def momentum_svg(h, pcts):
     return "".join(parts) + note
 
 
-def sector_tables(sec):
+def member_row(name, members, ncol):
+    """Hidden row listing a group's stocks (28/12/26, M L: click a group to see what's in it)."""
+    lst = (members or {}).get(name)
+    if lst is None:
+        return ""
+    chips = "".join(
+        f"<span class='mem-c{' mem-m' if m else ''}'>{esc(t)} {f(r, 0, True)}%</span>" for t, r, m in lst)
+    return (f"<tr class='mem-row' hidden><td colspan='{ncol}' style='text-align:left;white-space:normal'>"
+            f"<div style='position:sticky;left:8px;max-width:calc(100vw - 56px)'>"
+            f"<div class='mm-note' style='margin:2px 0 6px'>{len(lst)} 隻，按 63 日升幅排；綠底 = 動力股（63 日升 ≥ 20%）</div>"
+            f"{chips}</div></td></tr>")
+
+
+def sector_tables(sec, members=None):
     lab = "組別" if (sec or {}).get("unmapped") is not None else "行業"
     if not sec:
         return '<div class="mm-box">行業數據今日計唔到（資料不足）。</div>', '<div class="mm-box">—</div>'
@@ -211,15 +224,18 @@ def sector_tables(sec):
         tr = []
         for k, r in enumerate(df.itertuples(), 1):
             bar = min(100, r.lift / 4.5 * 100) if r.lift == r.lift else 0
+            name_td = (f"<td style='text-align:left' class='grp-t'>{esc(r.industry)} <span class='grp-a'>▸</span></td>"
+                       if members and r.industry in members else f"<td style='text-align:left'>{esc(r.industry)}</td>")
             tr.append(
-                f"<tr><td>{k}</td><td style='text-align:left'>{esc(r.industry)}</td>"
+                f"<tr><td>{k}</td>{name_td}"
                 f"<td style='text-align:left;min-width:110px'><div style='background:#42a5f5;height:8px;width:{bar:.0f}%;border-radius:2px'></div></td>"
                 f"<td class='{'g2' if r.lift >= 1.5 else ('r2' if r.lift < 0.5 else '')}'>{f(r.lift,2)}</td>"
                 f"<td class='{cls_med(r.median63)}'>{f(r.median63,1,True,True)}</td>"
                 f"<td class='{cls_d(r.dlift)}'>{f(r.dlift,2,True)}</td>"
                 f"<td class='{cls_pace(r.pace)}'>{f(r.pace,1,True,True)}</td>"
                 f"<td>{f(r.share)}</td><td>{int(r.mom)}</td><td>{int(r.base)}</td>"
-                f"<td class='{zcls(r.z)}'>{f(r.z,2,True)}{' ✓' if abs(r.z) > 1.96 else ''}</td></tr>")
+                f"<td class='{zcls(r.z)}'>{f(r.z,2,True)}{' ✓' if abs(r.z) > 1.96 else ''}</td></tr>"
+                + member_row(r.industry, members, 11))
         return (f"<div class='mm-wrap'><table class='mm-t'><thead><tr><th>#</th><th style='text-align:left'>{lab}</th><th style='text-align:left'>Lift</th>"
                 "<th>倍數</th><th>季度 median</th><th>Δlift 21 日</th><th>Pace</th><th>滲透率 %</th><th>動力股</th><th>Base</th><th>z</th></tr></thead>"
                 f"<tbody>{''.join(tr)}</tbody></table></div>")

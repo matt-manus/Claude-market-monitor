@@ -599,6 +599,89 @@ def sec5(latest):
             '<p class="mm-note">撳「5 日／21 日／63 日」嘅欄名，可以改用嗰一欄排（再撳一次反轉）。</p>')
 
 
+THEME_TOP, THEME_BOTTOM = 15, 10
+
+
+def sec6_themes(latest):
+    """Theme ETFs vs SPY (28/12/26, M L: 'quickly see the market and what's strong').
+
+    Same measure as Section 5 (return minus SPY, percentage points) for the ~80 ETFs
+    in watchlist.txt. Default order = 5-day; top 15 and bottom 10 shown, rest folded.
+    """
+    rows = ((latest.get("themes") or {}).get("etf_rows")) or []
+    rows = [r for r in rows if r.get("group") != "SECTOR" and r.get("ex5") == r.get("ex5")]
+    if not rows:
+        return '<div class="mm-box">主題 ETF 數據今次攞唔到。</div>'
+    df = pd.DataFrame(rows).sort_values("ex5", ascending=False).reset_index(drop=True)
+    n = len(df)
+    st_cls = {"領先": "g1", "冒起": "a1", "轉弱": "r1", "落後": "r1"}
+    tr = []
+    for k, r in enumerate(df.itertuples(), 1):
+        fold = THEME_TOP < k <= n - THEME_BOTTOM
+        tr.append(
+            f'<tr{" class=th-more hidden" if fold else ""}><td>{k}</td><td style="text-align:left;line-height:1.15"><b>{R.esc(r.etf)}</b>'
+            f'<br><span style="font-size:9px;color:var(--text-muted)">{R.esc(r.group)}</span></td>'
+            f'<td class="{tcls(r.ex5)}">{R.f(r.ex5,1,True)}</td><td class="{tcls(r.ex21)}">{R.f(r.ex21,1,True)}</td>'
+            f'<td class="{tcls(r.ex63)}">{R.f(r.ex63,1,True)}</td>'
+            f'<td style="text-align:center">{"✓" if r.above50 else "✗"}</td>'
+            f'<td class="{st_cls.get(r.status, "")}">{R.esc(r.status if r.status != "其他" else "—")}</td></tr>')
+    return ('<p class="mm-note">每隻主題 ETF 嘅回報減 SPY 同期回報（百分點）。正數 = 跑贏 SPY。預設按 5 日排；'
+            f'顯示頭 {THEME_TOP} 名同尾 {THEME_BOTTOM} 名。ETF 名單同類別嚟自你 TradingView watchlist（data/monitor/watchlist.txt）。</p>'
+            '<div class="mm-wrap"><table class="mm-t" id="theme-t"><thead><tr><th>#</th><th style="text-align:left">ETF</th>'
+            '<th class="th-s">5 日 ⇅</th><th class="th-s">21 日 ⇅</th><th class="th-s">63 日 ⇅</th>'
+            '<th>50MA</th><th>狀態</th></tr></thead><tbody>' + "".join(tr) + '</tbody></table></div>'
+            f'<button id="theme-all" style="margin:6px 0;padding:4px 10px;background:var(--bg-card);color:var(--text);'
+            f'border:1px solid #555;border-radius:4px;font-size:12px">顯示全部 {n} 隻</button>'
+            '<p class="mm-note">狀態：領先 = 21 日同 63 日都跑贏；冒起 = 5 日同 21 日跑贏；轉弱 = 63 日跑贏但 21 日跑輸；'
+            '落後 = 21 日同 63 日都跑輸；— = 其他。撳「5 日／21 日／63 日」換排序。</p>')
+
+
+THEME_JS = """
+<script>
+(function(){
+  var t=document.getElementById('theme-t'); if(!t) return;
+  var btn=document.getElementById('theme-all'), open=false, TOP=%d, BOT=%d;
+  function fold(){var rs=t.tBodies[0].rows,n=rs.length;for(var i=0;i<n;i++){rs[i].cells[0].textContent=i+1;
+    rs[i].hidden=!open&&i>=TOP&&i<n-BOT;}}
+  btn.addEventListener('click',function(){open=!open;btn.textContent=open?'收起':'顯示全部 '+t.tBodies[0].rows.length+' 隻';fold();});
+  var hs=t.tHead.rows[0].cells;
+  [2,3,4].forEach(function(c){hs[c].style.cursor='pointer';hs[c].addEventListener('click',function(){
+    var rows=Array.prototype.slice.call(t.tBodies[0].rows), d=t.getAttribute('data-d'+c)==='d'?1:-1;
+    t.setAttribute('data-d'+c,d===-1?'d':'a');
+    rows.sort(function(a,b){return d*(parseFloat(a.cells[c].textContent)-parseFloat(b.cells[c].textContent));});
+    rows.forEach(function(r){t.tBodies[0].appendChild(r);}); fold();});});
+  document.querySelectorAll('.grp-t').forEach(function(td){td.style.cursor='pointer';td.addEventListener('click',function(){
+    var nx=td.parentNode.nextElementSibling; if(nx&&nx.classList.contains('mem-row')){nx.hidden=!nx.hidden;
+    td.querySelector('.grp-a').textContent=nx.hidden?'▸':'▾';}});});
+})();
+</script>
+""" % (THEME_TOP, THEME_BOTTOM)
+
+MEM_CSS = """<style>
+.grp-t{color:#90caf9}.grp-a{font-size:10px;color:var(--text-muted)}
+.mem-c{display:inline-block;margin:2px 4px 2px 0;padding:1px 5px;border:1px solid #444;border-radius:3px;font-size:11px}
+.mem-m{background:rgba(76,175,80,.25);border-color:#4caf50}
+#theme-t td,#theme-t th{padding:5px 5px}
+@media (max-width:600px){#theme-t{font-size:11.5px}#theme-t td,#theme-t th{padding:5px 3px}}
+</style>"""
+
+
+def group_members():
+    """Group -> [(ticker, 63-day %, momentum?)] from universe_latest.csv (same set as the group stats)."""
+    from groups import group_of
+    p = os.path.join(os.path.dirname(R.LATEST), "universe_latest.csv")
+    try:
+        u = pd.read_csv(p, keep_default_na=False, na_values=[""])
+    except FileNotFoundError:
+        return None
+    u = u[u["momentum_universe"].astype(str) == "True"].copy()
+    u["grp"] = u["industry"].map(lambda x: group_of(x) or "Unclassified")
+    out = {}
+    for g, d in u.sort_values("ret_63d_pct", ascending=False).groupby("grp", sort=False):
+        out[g] = [(t, float(r), str(m) == "True") for t, r, m in zip(d.ticker, d.ret_63d_pct, d.momentum_stock)]
+    return out
+
+
 def leaders_box(latest):
     g = (latest.get("sectors") or {}).get("rows", [])
     g = [r for r in g if r["base"] >= 20 and r.get("dlift") == r.get("dlift")]
@@ -627,8 +710,8 @@ def leaders_box(latest):
 
 
 def renumber3(html):
-    for a, b in [("Section 8–14", "Section 4C–6"), ("Section 8–13", "Section 4C–6"), ("Section 11 ", "Section 6 "),
-                 ("（Section 13）", "（Section 6）"), ("Section 1–6", "Section 4C–6")]:
+    for a, b in [("Section 8–14", "Section 4C–7"), ("Section 8–13", "Section 4C–7"), ("Section 11 ", "Section 7 "),
+                 ("（Section 13）", "（Section 7）"), ("Section 1–6", "Section 4C–7")]:
         html = html.replace(a, b)
     return html
 
@@ -643,7 +726,7 @@ def main():
     if latest.get("groups"):
         latest["sectors_raw"] = latest["sectors"]
         latest["sectors"] = latest["groups"]
-    level, direction = R.sector_tables(latest.get("sectors"))
+    level, direction = R.sector_tables(latest.get("sectors"), members=group_members())
 
     ctx = _ctx()
     s4 = ('<div class="sub-title">4A — % 指數成份股高過 20／50／200 日線</div>' + sec4a()
@@ -653,18 +736,20 @@ def main():
           + R.breadth_section(h, pcts, latest)
           + '<div class="sub-title">4% 動量脈搏</div>' + R.pulse_svg(h)
           + momentum_charts(h))
-    s6 = (level + '<div class="sub-title" style="margin-top:18px">方向：21 日內變強同變弱</div>' + direction
+    s6 = ('<p class="mm-note">撳組別名（藍色）可以展開，睇組入面每隻股票。</p>'
+          + level + '<div class="sub-title" style="margin-top:18px">方向：21 日內變強同變弱</div>' + direction
           + leaders_box(latest) + R.group_map_box(latest.get("sectors")))
 
-    body = (R.CSS + V3_CSS
+    body = (R.CSS + V3_CSS + MEM_CSS
             + (V2.sec(1, "Macro indicators", sec1(ctx), "v3-s1") if ctx.get("macro") else V2.grok_section(live, "s1-macro", 1, "Macro indicators"))
             + (V2.sec(2, "Market sentiment", sec2(ctx), "v3-s2") if ctx.get("fear_greed") or ctx.get("cboe") else V2.grok_section(live, "s2-sentiment", 2, "Market sentiment"))
             + (V2.sec(3, "Major indices", sec3(ctx), "v3-s3") if ctx.get("indices") else V2.grok_section(live, "s3-indices", 3, "Major indices"))
             + V2.sec(4, "Market breadth", s4, "v3-s4")
             + V2.sec(5, "Core sector ETF 對比 SPY", sec5(latest), "v3-s5")
-            + V2.sec(6, "Momentum stock breadth（組別）", s6, "v3-s6")
+            + V2.sec(6, "主題 ETF 對比 SPY", sec6_themes(latest), "v3-s6t")
+            + V2.sec(7, "Momentum stock breadth（組別）", s6, "v3-s6")
             + R.notes_box(latest, h)
-            + HOVER_JS + MULTI_JS)
+            + HOVER_JS + MULTI_JS + THEME_JS)
     body = renumber3(body)
     head_end = live.find('<div class="page-wrap">')
     head = live[:head_end] if head_end >= 0 else live
