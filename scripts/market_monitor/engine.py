@@ -49,7 +49,8 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 EXCLUDE_NAME = re.compile(
     r"\b(warrants?|rights?|units?|preferred|pfd|notes due|debentures?|subordinated|"
     r"fixed[- ]to[- ]floating|perpetual|cumulative|convertible|fund|municipal|"
-    r"closed[- ]end|etn|exchange[- ]traded)\b", re.I)
+    r"closed[- ]end|etn|exchange[- ]traded|"
+    r"(?<!american )(?<!global )deposit[ao]ry shares?)\b", re.I)   # 28/12/26: bank preferreds (FRMEP) typed CS; ADRs/GDRs kept
 
 log_lines = []
 
