@@ -482,8 +482,8 @@ LITM,2025-05-02,13.0,1.0,reverse_split
 IQST,2025-05-02,80.0,1.0,reverse_split
 HSDT,2025-05-02,15.0,1.0,reverse_split
 CWD,2025-05-02,20.0,1.0,reverse_split
-WDPSF,2025-05-05,24.0,25.0,stock_dividend
 WDPSF,2025-05-05,24.72619047619048,25.72619047619048,stock_dividend
+WDPSF,2025-05-05,24.0,25.0,stock_dividend
 WAI,2025-05-05,25.0,1.0,reverse_split
 TASEF,2025-05-05,5.0,1.0,reverse_split
 SLGL,2025-05-05,10.0,1.0,reverse_split
@@ -1424,8 +1424,8 @@ BENF,2025-12-15,8.0,1.0,reverse_split
 WTER,2025-12-16,10.0,1.0,reverse_split
 VNUE,2025-12-16,750.0,1.0,reverse_split
 TYCOF,2025-12-16,18812083.0,1.0,reverse_split
-TTSH,2025-12-16,3000.0,1.0,reverse_split
 TTSH,2025-12-16,1.0,3000.0,forward_split
+TTSH,2025-12-16,3000.0,1.0,reverse_split
 STAI,2025-12-16,20.0,1.0,reverse_split
 RNLXY,2025-12-16,25.0,1.0,reverse_split
 RCBC,2025-12-16,1.0,10.0,stock_dividend
@@ -2552,8 +2552,8 @@ AEHL,2026-08-10,16.0,1.0,reverse_split
 SCCO,2026-08-11,1.0,1.012,stock_dividend
 MSGY,2026-08-11,8.0,1.0,reverse_split
 MNST,2026-08-11,1.0,2.0,stock_dividend
-BSTGF,2026-08-11,1.0,1.0227272727272727,stock_dividend
 BSTGF,2026-08-11,1.0,1.0255681818181819,stock_dividend
+BSTGF,2026-08-11,1.0,1.0227272727272727,stock_dividend
 TYOYY,2026-08-12,1.0,16.0,forward_split
 PHBI,2026-08-12,2000.0,1.0,reverse_split
 GURFF,2026-08-12,10.0,1.0,reverse_split
@@ -2875,8 +2875,8 @@ KNDI,2026-10-16,10.0,1.0,reverse_split
 GGLXF,2026-10-16,4.0,1.0,reverse_split
 DTTLF,2026-10-16,100.0,157.28241,stock_dividend
 AMSLF,2026-10-16,5.0,1.0,reverse_split
-AFOVF,2026-10-16,1.0,1.010119940029985,stock_dividend
 AFOVF,2026-10-16,1.0,1.0037481259370316,stock_dividend
+AFOVF,2026-10-16,1.0,1.010119940029985,stock_dividend
 WLBMF,2026-10-19,20.0,1.0,reverse_split
 OBAI,2026-10-19,20.0,1.0,reverse_split
 INNI,2026-10-19,200.0,1.0,reverse_split
@@ -3299,13 +3299,14 @@ SMX,2026-12-28,3.7373668727,1.0,reverse_split
 PULM,2026-12-28,8.0,1.0,reverse_split
 NIVF,2026-12-28,200.0,1.0,reverse_split
 ENLV,2026-12-28,5.0,1.0,reverse_split
-BRQL,2026-12-28,125.0,1.0,reverse_split
+BRQLD,2026-12-28,125.0,1.0,reverse_split
 ADBT,2026-12-28,100.0,1.0,reverse_split
 XRPI,2026-12-29,10.0,1.0,reverse_split
 SUIL,2026-12-29,10.0,1.0,reverse_split
 SNFTF,2026-12-29,1.0,3.0,forward_split
 SFTHF,2026-12-29,1.0,2.0,forward_split
 SES,2026-12-29,20.0,1.0,reverse_split
+SEGG,2026-12-29,6.0,1.0,reverse_split
 NLLRF,2026-12-29,1.0,3.0,forward_split
 MSLOF,2026-12-29,1.0,3.0,forward_split
 MIRA,2026-12-29,60.0,1.0,reverse_split
@@ -3325,6 +3326,7 @@ BOXL,2026-12-29,12.0,1.0,reverse_split
 AVAZ,2026-12-29,10.0,1.0,reverse_split
 AIDX,2026-12-29,20.0,1.0,reverse_split
 WHLR,2026-12-31,5.0,1.0,reverse_split
+SRFM,2027-01-04,6.0,1.0,reverse_split
 RWT,2027-01-04,5.0,1.0,reverse_split
 MSLOY,2027-01-05,1.0,1.5,forward_split
 HTCMY,2027-01-05,1.0,3.0,forward_split
