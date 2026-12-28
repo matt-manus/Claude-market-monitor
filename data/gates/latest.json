@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-26 10:37",
+ "run_utc": "2026-12-28 15:09",
  "session": "2026-12-24",
  "gate1": {
   "closed": false,
@@ -12,7 +12,7 @@
  "gate2": {
   "closed": false,
   "excess_pct": 4.1225,
-  "pctile": 68.9153,
+  "pctile": 68.7831,
   "port_ret_pct": 7.1067,
   "spy_ret_pct": 2.9842,
   "n_stocks": 44.0
@@ -31,11 +31,11 @@
   "gate3": "from the Trade Journal, not this script"
  },
  "coverage": {
-  "session": "2026-12-24",
-  "liquid_priced": 2192,
-  "liquid_total": 2192,
-  "all_priced": 5564,
-  "all_total": 5565,
+  "session": "2026-12-28",
+  "liquid_priced": 1593,
+  "liquid_total": 1594,
+  "all_priced": 5160,
+  "all_total": 5560,
   "dropped": false
  },
  "universe_info": {
@@ -43,21 +43,22 @@
   "symdir_ok": true,
   "industry_source": "backup",
   "industry_map_as_of": "2026-12-16",
-  "candidates": 5565
+  "candidates": 5560
  },
- "no_data_tickers": 0,
+ "no_data_tickers": 2,
  "log": [
-  "[10:43:48Z] Bars: 5565 tickers x 1134 days; no data for 0",
-  "[10:43:48Z] Coverage: 2026-12-24 liquid names priced 2192/2192; all names 5564/5565",
-  "[10:38:18Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[10:38:20Z] NASDAQ Trader symbol directory rows: 13304",
-  "[10:38:20Z] Industry from backup map (latest 2026-12-16): 4249/5565 candidates",
-  "[10:38:20Z] Candidate tickers after filters: 5565",
-  "[10:38:30Z] downloaded 200/5565",
-  "[10:39:27Z] downloaded 1200/5565",
-  "[10:40:23Z] downloaded 2200/5565",
-  "[10:41:21Z] downloaded 3200/5565",
-  "[10:42:22Z] downloaded 4200/5565",
-  "[10:43:23Z] downloaded 5200/5565"
+  "[15:16:55Z] Bars: 5560 tickers x 1134 days; no data for 2",
+  "[15:16:55Z] Coverage: 2026-12-28 liquid names priced 1593/1594; all names 5160/5560",
+  "[15:16:55Z] Dropping 2026-12-28: US session not closed yet (ET 10:16)",
+  "[15:10:29Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[15:10:30Z] NASDAQ Trader symbol directory rows: 13301",
+  "[15:10:30Z] Industry from backup map (latest 2026-12-16): 4244/5560 candidates",
+  "[15:10:30Z] Candidate tickers after filters: 5560",
+  "[15:10:41Z] downloaded 200/5560",
+  "[15:11:46Z] downloaded 1200/5560",
+  "[15:12:46Z] downloaded 2200/5560",
+  "[15:13:49Z] downloaded 3200/5560",
+  "[15:15:01Z] downloaded 4200/5560",
+  "[15:16:22Z] downloaded 5200/5560"
  ]
 }
