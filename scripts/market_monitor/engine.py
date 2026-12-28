@@ -52,6 +52,11 @@ EXCLUDE_NAME = re.compile(
     r"closed[- ]end|etn|exchange[- ]traded|"
     r"(?<!american )(?<!global )deposit[ao]ry shares?)\b", re.I)   # 28/12/26: bank preferreds (FRMEP) typed CS; ADRs/GDRs kept
 
+# Closed-end funds that Massive types as common stock (28/12/26, M L approved). Each one's
+# Massive description says "closed-end management investment company". BDCs stay in.
+# Fixed list: a new CEF listing has to be added here by hand.
+EXCLUDE_TICKERS = {"CPZ", "FSCO", "FUND", "TBLD", "OXLC", "PDCC", "BANX"}
+
 log_lines = []
 
 
@@ -173,7 +178,7 @@ def build_universe():
         uni["industry"] = ""
 
     # simple symbols only (drop odd share classes / test tickers Yahoo can't price)
-    uni = uni[uni["ysym"].str.fullmatch(r"[A-Z]{1,5}(-[A-Z])?")]
+    uni = uni[uni["ysym"].str.fullmatch(r"[A-Z]{1,5}(-[A-Z])?") & ~uni["ysym"].isin(EXCLUDE_TICKERS)]
     uni = uni.drop_duplicates("ysym").reset_index(drop=True)
     uni["industry"] = uni["industry"].fillna("").replace("", "Unclassified")
     uni["sector"] = uni["sector"].fillna("")
@@ -260,6 +265,7 @@ def load_massive():
     lst = lst[~lst["name"].fillna("").str.contains(EXCLUDE_NAME)].copy()
     lst["ysym"] = lst["ticker"].map(yahoo_symbol)
     lst = lst[lst["ysym"].str.fullmatch(r"[A-Z]{1,5}(-[A-Z])?")].drop_duplicates("ysym")
+    lst = lst[~lst["ysym"].isin(EXCLUDE_TICKERS)]
     sessions = M.cached_sessions(OUT_DIR)[-MASSIVE_LOAD_SESSIONS:]
     splits = M.splits_since(OUT_DIR, sessions[0], log)
     close, vol = M.load_cache(OUT_DIR, tickers=set(lst["ticker"]), sessions=MASSIVE_LOAD_SESSIONS, splits=splits)
