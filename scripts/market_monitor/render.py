@@ -87,15 +87,14 @@ def breadth_section(h, pcts, latest):
     rows = []
     t = h.iloc[::-1].head(TABLE_DAYS)
     for d, r in t.iterrows():
-        cu = "g2" if r.up4 >= 300 else ("g1" if r.up4 > r.dn4 else "")
-        cd = "r2" if r.dn4 >= 300 else ("r1" if r.dn4 > r.up4 else "")
-        cr = "r2" if (r.ratio10 == r.ratio10 and r.ratio10 < 1) else ""
-        c20 = "g2" if r.pct20 <= 10 else ("g1" if r.pct20 <= 30 else ("r2" if r.pct20 >= 90 else ("r1" if r.pct20 >= 70 else "")))
-        c50 = "g2" if r.pct50 <= 20 else ("g1" if r.pct50 <= 30 else ("r2" if r.pct50 >= 80 else ("r1" if r.pct50 >= 70 else "")))
+        # Colours, option 2 (28/12/26, M L): only two things are coloured, each with one
+        # meaning — green = strong side, red = weak side. Up4 vs Dn4: the bigger one.
+        # Momentum %: vs this site's own percentiles. Everything else is plain.
+        cu = "g1" if r.up4 > r.dn4 else ""
+        cd = "r1" if r.dn4 > r.up4 else ""
+        cr = c20 = c50 = ""
         def atrc(v):
-            if v != v:
-                return ""
-            return "r2" if v >= 5 else ("g2" if v <= -5 else "")
+            return ""
         m = r.mom_pct
         cm = ("r2" if m <= pcts["p5"] else "r1" if m <= pcts["p10"] else
               "g2" if m >= pcts["p95"] else "g1" if m >= pcts["p90"] else "")
@@ -111,9 +110,7 @@ def breadth_section(h, pcts, latest):
 <th>SPY ATR</th><th>QQQ ATR</th><th>動力股 %</th><th>動力股</th><th>股票總數</th><th>S&amp;P 500</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 <div class="mm-legend" style="margin-top:8px">
-<span><i class="g2"></i>Up 4% ≥ 300</span><span><i class="r2"></i>Dn 4% ≥ 300 / 10 日比率 &lt; 1</span>
-<span><i class="g2"></i>% 線上極低（20 日 ≤10・50 日 ≤20）</span><span><i class="r2"></i>% 線上極高（20 日 ≥90・50 日 ≥80）</span>
-<span><i class="r2"></i>ATR ≥ +5 過度伸展</span><span><i class="g2"></i>ATR ≤ −5 過度超賣</span>
+<span><i class="g1"></i>Up 4% 多過 Dn 4%</span><span><i class="r1"></i>Dn 4% 多過 Up 4%</span>
 <span><i class="r2"></i>動力股 ≤ 第 5 百分位（{f(pcts['p5'])}%）</span><span><i class="r1"></i>≤ 第 10（{f(pcts['p10'])}%）</span>
 <span><i class="g1"></i>≥ 第 90（{f(pcts['p90'])}%）</span><span><i class="g2"></i>≥ 第 95（{f(pcts['p95'])}%）</span>
 </div>
