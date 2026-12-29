@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-28 22:45",
+ "run_utc": "2026-12-29 04:26",
  "session": "2026-12-28",
  "gate1": {
   "closed": false,
-  "ratio_pct": 0.995,
+  "ratio_pct": 0.9843,
   "new_high": 35,
   "new_low": 15,
-  "universe": 2010,
+  "universe": 2032,
   "closed_since": null
  },
  "gate2": {
@@ -33,9 +33,9 @@
  "coverage": {
   "session": "2026-12-28",
   "liquid_priced": 1593,
-  "liquid_total": 1594,
-  "all_priced": 5400,
-  "all_total": 5560,
+  "liquid_total": 1593,
+  "all_priced": 5551,
+  "all_total": 5559,
   "dropped": false
  },
  "universe_info": {
@@ -43,21 +43,21 @@
   "symdir_ok": true,
   "industry_source": "backup",
   "industry_map_as_of": "2026-12-16",
-  "candidates": 5560
+  "candidates": 5559
  },
- "no_data_tickers": 0,
+ "no_data_tickers": 5,
  "log": [
-  "[22:51:21Z] Bars: 5560 tickers x 1134 days; no data for 0",
-  "[22:51:21Z] Coverage: 2026-12-28 liquid names priced 1593/1594; all names 5400/5560",
-  "[22:46:31Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[22:46:31Z] NASDAQ Trader symbol directory rows: 13301",
-  "[22:46:31Z] Industry from backup map (latest 2026-12-16): 4244/5560 candidates",
-  "[22:46:31Z] Candidate tickers after filters: 5560",
-  "[22:46:40Z] downloaded 200/5560",
-  "[22:47:30Z] downloaded 1200/5560",
-  "[22:48:19Z] downloaded 2200/5560",
-  "[22:49:09Z] downloaded 3200/5560",
-  "[22:50:03Z] downloaded 4200/5560",
-  "[22:50:59Z] downloaded 5200/5560"
+  "[04:31:31Z] Bars: 5559 tickers x 1133 days; no data for 5",
+  "[04:31:31Z] Coverage: 2026-12-28 liquid names priced 1593/1593; all names 5551/5559",
+  "[04:27:50Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[04:27:50Z] NASDAQ Trader symbol directory rows: 13299",
+  "[04:27:50Z] Industry from backup map (latest 2026-12-16): 4241/5559 candidates",
+  "[04:27:50Z] Candidate tickers after filters: 5559",
+  "[04:27:56Z] downloaded 200/5559",
+  "[04:28:34Z] downloaded 1200/5559",
+  "[04:29:11Z] downloaded 2200/5559",
+  "[04:29:48Z] downloaded 3200/5559",
+  "[04:30:30Z] downloaded 4200/5559",
+  "[04:31:13Z] downloaded 5200/5559"
  ]
 }
