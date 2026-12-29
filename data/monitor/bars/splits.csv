@@ -480,8 +480,8 @@ LITM,2025-05-02,13.0,1.0,reverse_split
 IQST,2025-05-02,80.0,1.0,reverse_split
 HSDT,2025-05-02,15.0,1.0,reverse_split
 CWD,2025-05-02,20.0,1.0,reverse_split
-WDPSF,2025-05-05,24.0,25.0,stock_dividend
 WDPSF,2025-05-05,24.72619047619048,25.72619047619048,stock_dividend
+WDPSF,2025-05-05,24.0,25.0,stock_dividend
 WAI,2025-05-05,25.0,1.0,reverse_split
 TASEF,2025-05-05,5.0,1.0,reverse_split
 SLGL,2025-05-05,10.0,1.0,reverse_split
@@ -1421,8 +1421,8 @@ BENF,2025-12-15,8.0,1.0,reverse_split
 WTER,2025-12-16,10.0,1.0,reverse_split
 VNUE,2025-12-16,750.0,1.0,reverse_split
 TYCOF,2025-12-16,18812083.0,1.0,reverse_split
-TTSH,2025-12-16,1.0,3000.0,forward_split
 TTSH,2025-12-16,3000.0,1.0,reverse_split
+TTSH,2025-12-16,1.0,3000.0,forward_split
 STAI,2025-12-16,20.0,1.0,reverse_split
 RNLXY,2025-12-16,25.0,1.0,reverse_split
 RCBC,2025-12-16,1.0,10.0,stock_dividend
@@ -2872,8 +2872,8 @@ KNDI,2026-10-16,10.0,1.0,reverse_split
 GGLXF,2026-10-16,4.0,1.0,reverse_split
 DTTLF,2026-10-16,100.0,157.28241,stock_dividend
 AMSLF,2026-10-16,5.0,1.0,reverse_split
-AFOVF,2026-10-16,1.0,1.0037481259370316,stock_dividend
 AFOVF,2026-10-16,1.0,1.010119940029985,stock_dividend
+AFOVF,2026-10-16,1.0,1.0037481259370316,stock_dividend
 WLBMF,2026-10-19,20.0,1.0,reverse_split
 OBAI,2026-10-19,20.0,1.0,reverse_split
 INNI,2026-10-19,200.0,1.0,reverse_split
@@ -3325,10 +3325,15 @@ BOXL,2026-12-29,12.0,1.0,reverse_split
 AVAZ,2026-12-29,10.0,1.0,reverse_split
 AIDX,2026-12-29,20.0,1.0,reverse_split
 SLBT,2026-12-30,20.0,1.0,reverse_split
+RENX,2026-12-30,6.0,1.0,reverse_split
+ONCY,2026-12-30,40.0,1.0,reverse_split
+LGHL,2026-12-30,10.0,1.0,reverse_split
 WHLR,2026-12-31,5.0,1.0,reverse_split
 OMSW,2026-12-31,40.0,1.0,reverse_split
+LANV,2026-12-31,20.0,1.0,reverse_split
 SRFM,2027-01-04,6.0,1.0,reverse_split
 RWT,2027-01-04,5.0,1.0,reverse_split
+MZTFF,2027-01-04,1.0,5.0,forward_split
 MSLOY,2027-01-05,1.0,1.5,forward_split
 HTCMY,2027-01-05,1.0,3.0,forward_split
 HRBAY,2027-01-05,1.0,2.0,forward_split

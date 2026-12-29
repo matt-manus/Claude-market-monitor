@@ -2277,6 +2277,7 @@ LAFA,,,,10.2,,False,False,False,False,Unclassified
 LAKE,7.09,75989.0,538762.01,10.27,-30.964,True,False,False,False,Industrial Specialties
 LAMR,153.56,306452.0,47058769.12,145.03,5.8815,True,True,True,False,Real Estate Investment Trusts
 LAND,6.27,632939.0,3968527.53,9.37,-33.0843,True,True,False,False,Real Estate Investment Trusts
+LANV,20.2,819.05,16544.81,21.7,-6.9124,True,False,False,False,Unclassified
 LAR,3.67,1483893.0,5445887.31,5.41,-32.1627,True,False,False,False,Metal Mining
 LARK,28.37,5716.0,162162.92,30.4286,-6.7653,True,False,False,False,Major Banks
 LASR,41.75,520764.0,21741897.0,39.55,5.5626,True,True,True,False,Semiconductors
@@ -2323,6 +2324,7 @@ LFUS,396.7,140075.0,55567752.5,429.21,-7.5744,True,False,False,False,Electrical 
 LFVN,3.59,106959.0,383982.81,6.19,-42.0032,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 LFWD,2.09,6943.0,14510.87,6.92,-69.7977,True,False,False,False,Industrial Specialties
 LGCY,9.14,32734.0,299188.76,9.07,0.7718,True,False,False,False,Other Consumer Services
+LGHL,5.851,307521.4,1799307.7114,57.8,-89.8772,True,True,False,False,Unclassified
 LGIH,33.75,371905.0,12551793.75,49.02,-31.1506,True,True,True,False,Homebuilding
 LGL,6.85,4778.0,32729.3,6.7101,2.0849,True,False,False,False,Industrial Machinery/Components
 LGN,40.1,456537.0,18307133.7,53.41,-24.9204,True,True,True,False,Engineering & Construction
@@ -2952,6 +2954,7 @@ ON,69.19,4953544.0,342735709.36,75.65,-8.5393,True,True,True,False,Semiconductor
 ONB,21.37,2583947.0,55218947.39,25.21,-15.2321,True,True,True,False,Major Banks
 ONC,446.82,125408.0,56034802.56,367.0,21.7493,True,False,False,False,Biotechnology: Pharmaceutical Preparations
 ONCH,10.45,470.0,4911.5,10.33,1.1617,False,False,False,False,Unclassified
+ONCY,7.28,173960.85,1266434.988,26.52,-72.549,True,False,False,False,Unclassified
 ONDS,4.94,56528116.0,279248893.04,7.68,-35.6771,True,False,False,False,Radio And Television Broadcasting And Communications Equipment
 ONEW,9.13,128862.0,1176510.06,9.76,-6.4549,True,False,False,False,Auto & Home Supply Stores
 ONIT,25.07,38623.0,968278.61,29.48,-14.9593,True,False,False,False,Finance: Consumer Services
@@ -3353,6 +3356,7 @@ REGN,1040.0,659790.0,686181600.0,752.25,38.2519,True,True,True,True,Biotechnolog
 RELL,16.55,251704.0,4165701.2,17.11,-3.2729,True,False,False,False,Electronic Components
 RELX,42.78,629799.0,26942801.22,33.07,29.362,True,True,True,True,Business Services
 RELY,27.06,1942241.0,52557041.46,21.89,23.6181,True,True,True,True,Business Services
+RENX,4.4148,26644.5,117630.1386,14.22,-68.9536,True,False,False,False,Unclassified
 REPL,23.24,1076474.0,25017255.76,12.56,85.0318,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
 REPX,37.31,155907.0,5816890.17,40.12,-7.004,True,False,False,False,Oil & Gas Production
 RERE,3.61,1337602.0,4828743.22,3.85,-6.2338,True,False,False,False,Other Specialty Stores
