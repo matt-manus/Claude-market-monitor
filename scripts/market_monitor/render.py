@@ -183,16 +183,25 @@ def momentum_svg(h, pcts):
 
 
 def member_row(name, members, ncol):
-    """Hidden row listing a group's stocks (28/12/26, M L: click a group to see what's in it)."""
-    lst = (members or {}).get(name)
-    if lst is None:
+    """Kept for callers; the stock list is now built in the browser from one JSON blob (29/12/26)."""
+    return ""
+
+
+def members_json(members):
+    """Group -> [[ticker, 63-day %, momentum 0/1], ...] once per page; the click script reads it."""
+    import json as _json
+    if not members:
         return ""
-    chips = "".join(
-        f"<span class='mem-c{' mem-m' if m else ''}'>{esc(t)} {f(r, 0, True)}%</span>" for t, r, m in lst)
-    return (f"<tr class='mem-row' hidden><td colspan='{ncol}' style='text-align:left;white-space:normal'>"
-            f"<div style='position:sticky;left:8px;max-width:calc(100vw - 56px)'>"
-            f"<div class='mm-note' style='margin:2px 0 6px'>{len(lst)} 隻，按 63 日升幅排；綠底 = 動力股（63 日升 ≥ 20%）</div>"
-            f"{chips}</div></td></tr>")
+    data = {g: [[t, round(r, 1), 1 if m else 0] for t, r, m in lst] for g, lst in members.items()}
+    return ('<script type="application/json" id="grp-members">'
+            + _json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>")
+
+
+def name_td(name, members):
+    """Group-name cell; clickable (blue, ▸) when the group's stock list is known."""
+    if members and name in members:
+        return f"<td style='text-align:left' class='grp-t' data-g='{esc(name)}'>{esc(name)} <span class='grp-a'>▸</span></td>"
+    return f"<td style='text-align:left'>{esc(name)}</td>"
 
 
 def sector_tables(sec, members=None):
@@ -224,10 +233,8 @@ def sector_tables(sec, members=None):
         tr = []
         for k, r in enumerate(df.itertuples(), 1):
             bar = min(100, r.lift / 4.5 * 100) if r.lift == r.lift else 0
-            name_td = (f"<td style='text-align:left' class='grp-t'>{esc(r.industry)} <span class='grp-a'>▸</span></td>"
-                       if members and r.industry in members else f"<td style='text-align:left'>{esc(r.industry)}</td>")
             tr.append(
-                f"<tr><td>{k}</td>{name_td}"
+                f"<tr><td>{k}</td>{name_td(r.industry, members)}"
                 f"<td style='text-align:left;min-width:110px'><div style='background:#42a5f5;height:8px;width:{bar:.0f}%;border-radius:2px'></div></td>"
                 f"<td class='{'g2' if r.lift >= 1.5 else ('r2' if r.lift < 0.5 else '')}'>{f(r.lift,2)}</td>"
                 f"<td class='{cls_med(r.median63)}'>{f(r.median63,1,True,True)}</td>"
@@ -269,10 +276,11 @@ z = 實際動力股數減「隨機應該有幾多」，再除以正常隨機波�
     def dtbl(df):
         tr = []
         for k, r in enumerate(df.itertuples(), 1):
-            tr.append(f"<tr><td>{k}</td><td style='text-align:left'>{esc(r.industry)}</td>"
+            tr.append(f"<tr><td>{k}</td>{name_td(r.industry, members)}"
                       f"<td class='{cls_d(r.dlift)}'>{f(r.dlift,2,True)}</td><td>{f(r.lift_then,2)}</td><td>{f(r.lift,2)}</td>"
                       f"<td class='{cls_pace(r.pace)}'>{f(r.pace,1,True,True)}</td><td>{f(r.median21,1,True,True)}</td>"
-                      f"<td>{f(r.median63,1,True,True)}</td><td>{int(r.base)}</td></tr>")
+                      f"<td>{f(r.median63,1,True,True)}</td><td>{int(r.base)}</td></tr>"
+                      + member_row(r.industry, members, 9))
         return (f"<div class='mm-wrap'><table class='mm-t'><thead><tr><th>#</th><th style='text-align:left'>{lab}</th><th>Δlift</th><th>21 日前</th><th>今日</th>"
                 "<th>Pace</th><th>21 日 median</th><th>季度 median</th><th>Base</th></tr></thead>"
                 f"<tbody>{''.join(tr)}</tbody></table></div>")
@@ -392,13 +400,14 @@ def _st(r):
     return f'<td class="{STATUS_CLS.get(r["status"], "")}" style="text-align:center">{esc(r["status"])}</td>'
 
 
-def group_map_box(sec):
+def group_map_box(sec, members=None):
     if not sec or sec.get("unmapped") is None:
         return ""
     rows = sorted(sec["rows"], key=lambda r: str(r["industry"]).lower())  # A→Z (08/12/26)
     tr = "".join(
-        f'<tr><td style="text-align:left"><b>{esc(r["industry"])}</b></td><td>{r["base"]}</td>'
+        f'<tr>{name_td(r["industry"], members)}<td>{r["base"]}</td>'
         f'<td style="text-align:left;font-size:11px">{"、".join(f"{esc(k)} ({v})" for k, v in (r.get("members") or []))}</td></tr>'
+        + member_row(r["industry"], members, 3)
         for r in rows)
     um = sec.get("unmapped") or []
     return ('<div class="sub-title">組別對照表（初稿 v0，等你改）</div>'

@@ -650,9 +650,16 @@ THEME_JS = """
     t.setAttribute('data-d'+c,d===-1?'d':'a');
     rows.sort(function(a,b){return d*(parseFloat(a.cells[c].textContent)-parseFloat(b.cells[c].textContent));});
     rows.forEach(function(r){t.tBodies[0].appendChild(r);}); fold();});});
+  var M={}; try{M=JSON.parse(document.getElementById('grp-members').textContent);}catch(e){}
   document.querySelectorAll('.grp-t').forEach(function(td){td.style.cursor='pointer';td.addEventListener('click',function(){
-    var nx=td.parentNode.nextElementSibling; if(nx&&nx.classList.contains('mem-row')){nx.hidden=!nx.hidden;
-    td.querySelector('.grp-a').textContent=nx.hidden?'▸':'▾';}});});
+    var tr=td.parentNode, nx=tr.nextElementSibling, a=td.querySelector('.grp-a');
+    if(nx&&nx.classList.contains('mem-row')){nx.parentNode.removeChild(nx);a.textContent='▸';return;}
+    var lst=M[td.getAttribute('data-g')]||[], h='<div style="position:sticky;left:8px;max-width:calc(100vw - 56px)">'
+      +'<div class="mm-note" style="margin:2px 0 6px">'+lst.length+' 隻，按 63 日升幅排；綠底 = 動力股（63 日升 ≥ 20%%）</div>';
+    lst.forEach(function(x){h+='<span class="mem-c'+(x[2]?' mem-m':'')+'">'+x[0]+' '+(x[1]>0?'+':'')+x[1].toFixed(0)+'%%</span>';});
+    var r=document.createElement('tr'); r.className='mem-row';
+    r.innerHTML='<td colspan="'+tr.cells.length+'" style="text-align:left;white-space:normal">'+h+'</div></td>';
+    tr.parentNode.insertBefore(r,tr.nextSibling); a.textContent='▾';});});
 })();
 </script>
 """ % (THEME_TOP, THEME_BOTTOM)
@@ -682,7 +689,7 @@ def group_members():
     return out
 
 
-def leaders_box(latest):
+def leaders_box(latest, members=None):
     g = (latest.get("sectors") or {}).get("rows", [])
     g = [r for r in g if r["base"] >= 20 and r.get("dlift") == r.get("dlift")]
     top = sorted(g, key=lambda r: -r["dlift"])[:7]
@@ -698,9 +705,9 @@ def leaders_box(latest):
         else:
             etf_s = '<span style="color:var(--text-muted)">冇</span>'
         names = "、".join(f"{R.esc(t)} {R.f(v,0,True)}%" for t, v in (r.get("mom_list") or [])[:5]) or "—"
-        tr.append(f'<tr><td style="text-align:left">{R.esc(r["industry"])}</td><td>{R.f(r["dlift"],2,True)}</td>'
+        tr.append(f'<tr>{R.name_td(r["industry"], members)}<td>{R.f(r["dlift"],2,True)}</td>'
                   f'<td>{R.f(r["lift_then"],2)} → {R.f(r["lift"],2)}</td><td style="text-align:left">{names}</td>'
-                  f'<td style="text-align:left">{etf_s}</td></tr>')
+                  f'<td style="text-align:left">{etf_s}</td></tr>' + R.member_row(r["industry"], members, 5))
     return ('<div class="sub-title">動能變強最多嘅組別：頭幾隻股票同代表 ETF</div>'
             '<p class="mm-note">按 21 日 Δlift 排頭 7 個組別。股票 = 組入面 63 日升幅最大嘅 5 隻動力股（括號係 63 日升幅）。'
             'ETF 後面兩個數 = 21 日／63 日跑贏 SPY 幾多百分點；「冇」= 冇一隻乾淨對應嘅 ETF。</p>'
@@ -726,7 +733,8 @@ def main():
     if latest.get("groups"):
         latest["sectors_raw"] = latest["sectors"]
         latest["sectors"] = latest["groups"]
-    level, direction = R.sector_tables(latest.get("sectors"), members=group_members())
+    members = group_members()
+    level, direction = R.sector_tables(latest.get("sectors"), members=members)
 
     ctx = _ctx()
     s4 = ('<div class="sub-title">4A — % 指數成份股高過 20／50／200 日線</div>' + sec4a()
@@ -736,9 +744,9 @@ def main():
           + R.breadth_section(h, pcts, latest)
           + '<div class="sub-title">4% 動量脈搏</div>' + R.pulse_svg(h)
           + momentum_charts(h))
-    s6 = ('<p class="mm-note">撳組別名（藍色）可以展開，睇組入面每隻股票。</p>'
+    s6 = ('<p class="mm-note">撳任何一個組別名（藍色，Section 7 入面所有表都得）可以展開，睇組入面每隻股票；再撳收返。</p>'
           + level + '<div class="sub-title" style="margin-top:18px">方向：21 日內變強同變弱</div>' + direction
-          + leaders_box(latest) + R.group_map_box(latest.get("sectors")))
+          + leaders_box(latest, members) + R.group_map_box(latest.get("sectors"), members))
 
     body = (R.CSS + V3_CSS + MEM_CSS
             + (V2.sec(1, "Macro indicators", sec1(ctx), "v3-s1") if ctx.get("macro") else V2.grok_section(live, "s1-macro", 1, "Macro indicators"))
@@ -749,7 +757,7 @@ def main():
             + V2.sec(6, "主題 ETF 對比 SPY", sec6_themes(latest), "v3-s6t")
             + V2.sec(7, "Momentum stock breadth（組別）", s6, "v3-s6")
             + R.notes_box(latest, h)
-            + HOVER_JS + MULTI_JS + THEME_JS)
+            + R.members_json(members) + HOVER_JS + MULTI_JS + THEME_JS)
     body = renumber3(body)
     head_end = live.find('<div class="page-wrap">')
     head = live[:head_end] if head_end >= 0 else live
