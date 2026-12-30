@@ -660,8 +660,8 @@ UGL,2025-06-13,1.0,4.0,forward_split
 ONCO,2025-06-13,85.0,1.0,reverse_split
 NULGF,2025-06-13,25.0,1.0,reverse_split
 NAJSF,2025-06-13,1.0,10.0,forward_split
-HUWWF,2025-06-13,39.43333,40.43333,stock_dividend
 HUWWF,2025-06-13,59.15,60.15,stock_dividend
+HUWWF,2025-06-13,39.43333,40.43333,stock_dividend
 GLL,2025-06-13,2.0,1.0,reverse_split
 DHKCF,2025-06-13,10.0,1.0,reverse_split
 CZFS,2025-06-13,1.0,1.01,stock_dividend
@@ -848,8 +848,8 @@ ACXP,2025-08-05,20.0,1.0,reverse_split
 SEAT,2025-08-06,20.0,1.0,reverse_split
 FAUMF,2025-08-06,2.0,1.0,reverse_split
 CRTMF,2025-08-06,10.0,1.0,reverse_split
-AFOVF,2025-08-06,1.0,1.0068027210884354,stock_dividend
 AFOVF,2025-08-06,1.0,1.0197278911564627,stock_dividend
+AFOVF,2025-08-06,1.0,1.0068027210884354,stock_dividend
 SPRB,2025-08-07,75.0,1.0,reverse_split
 SMX,2025-08-07,7.0,1.0,reverse_split
 IMNN,2025-08-07,1.0,1.15,stock_dividend
@@ -2235,8 +2235,8 @@ HBIA,2026-06-09,1.0,2.0,forward_split
 AIQUY,2026-06-09,1.0,1.1,stock_dividend
 AIQUF,2026-06-09,10.0,11.0,forward_split
 ZAIRF,2026-06-10,3.0,1.0,reverse_split
-CTRGF,2026-06-10,1.0,1.009725776965265,stock_dividend
 CTRGF,2026-06-10,1.0,1.0878427787934186,stock_dividend
+CTRGF,2026-06-10,1.0,1.009725776965265,stock_dividend
 BBVPF,2026-06-10,1.0,1.09911395,forward_split
 VRNO,2026-06-11,5.0,1.0,reverse_split
 SHPH,2026-06-11,10.0,1.0,reverse_split
@@ -2549,8 +2549,8 @@ AEHL,2026-08-10,16.0,1.0,reverse_split
 SCCO,2026-08-11,1.0,1.012,stock_dividend
 MSGY,2026-08-11,8.0,1.0,reverse_split
 MNST,2026-08-11,1.0,2.0,stock_dividend
-BSTGF,2026-08-11,1.0,1.0227272727272727,stock_dividend
 BSTGF,2026-08-11,1.0,1.0255681818181819,stock_dividend
+BSTGF,2026-08-11,1.0,1.0227272727272727,stock_dividend
 TYOYY,2026-08-12,1.0,16.0,forward_split
 PHBI,2026-08-12,2000.0,1.0,reverse_split
 GURFF,2026-08-12,10.0,1.0,reverse_split
@@ -3332,10 +3332,12 @@ ZTG,2026-12-31,12.0,1.0,reverse_split
 WHLR,2026-12-31,5.0,1.0,reverse_split
 OMSW,2026-12-31,40.0,1.0,reverse_split
 LANV,2026-12-31,20.0,1.0,reverse_split
+SXTC,2027-01-04,4.0,1.0,reverse_split
 SRFM,2027-01-04,6.0,1.0,reverse_split
 RWT,2027-01-04,5.0,1.0,reverse_split
 POLA,2027-01-04,15.0,1.0,reverse_split
 MZTFF,2027-01-04,1.0,5.0,forward_split
+HCAI,2027-01-04,250.0,1.0,reverse_split
 DCGO,2027-01-04,10.0,1.0,reverse_split
 MSLOY,2027-01-05,1.0,1.5,forward_split
 HRBAY,2027-01-05,1.0,2.0,forward_split
