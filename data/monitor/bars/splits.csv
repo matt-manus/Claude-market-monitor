@@ -660,8 +660,8 @@ UGL,2025-06-13,1.0,4.0,forward_split
 ONCO,2025-06-13,85.0,1.0,reverse_split
 NULGF,2025-06-13,25.0,1.0,reverse_split
 NAJSF,2025-06-13,1.0,10.0,forward_split
-HUWWF,2025-06-13,39.43333,40.43333,stock_dividend
 HUWWF,2025-06-13,59.15,60.15,stock_dividend
+HUWWF,2025-06-13,39.43333,40.43333,stock_dividend
 GLL,2025-06-13,2.0,1.0,reverse_split
 DHKCF,2025-06-13,10.0,1.0,reverse_split
 CZFS,2025-06-13,1.0,1.01,stock_dividend
@@ -848,8 +848,8 @@ ACXP,2025-08-05,20.0,1.0,reverse_split
 SEAT,2025-08-06,20.0,1.0,reverse_split
 FAUMF,2025-08-06,2.0,1.0,reverse_split
 CRTMF,2025-08-06,10.0,1.0,reverse_split
-AFOVF,2025-08-06,1.0,1.0068027210884354,stock_dividend
 AFOVF,2025-08-06,1.0,1.0197278911564627,stock_dividend
+AFOVF,2025-08-06,1.0,1.0068027210884354,stock_dividend
 SPRB,2025-08-07,75.0,1.0,reverse_split
 SMX,2025-08-07,7.0,1.0,reverse_split
 IMNN,2025-08-07,1.0,1.15,stock_dividend
@@ -869,8 +869,8 @@ SISI,2025-08-11,50.0,1.0,reverse_split
 PVLUF,2025-08-11,1.0,10.0,forward_split
 NCNA,2025-08-11,200.0,1.0,reverse_split
 EXMRF,2025-08-11,100.0,139.0,stock_dividend
-BSTGF,2025-08-11,1.0,1.013793103448276,stock_dividend
 BSTGF,2025-08-11,1.0,1.0275862068965518,stock_dividend
+BSTGF,2025-08-11,1.0,1.013793103448276,stock_dividend
 AGVNF,2025-08-11,1.0,1.0212314225053079,stock_dividend
 PTNT,2025-08-12,50.0,1.0,reverse_split
 NAOV,2025-08-12,10.0,1.0,reverse_split
@@ -1421,8 +1421,8 @@ BENF,2025-12-15,8.0,1.0,reverse_split
 WTER,2025-12-16,10.0,1.0,reverse_split
 VNUE,2025-12-16,750.0,1.0,reverse_split
 TYCOF,2025-12-16,18812083.0,1.0,reverse_split
-TTSH,2025-12-16,3000.0,1.0,reverse_split
 TTSH,2025-12-16,1.0,3000.0,forward_split
+TTSH,2025-12-16,3000.0,1.0,reverse_split
 STAI,2025-12-16,20.0,1.0,reverse_split
 RNLXY,2025-12-16,25.0,1.0,reverse_split
 RCBC,2025-12-16,1.0,10.0,stock_dividend
@@ -2235,8 +2235,8 @@ HBIA,2026-06-09,1.0,2.0,forward_split
 AIQUY,2026-06-09,1.0,1.1,stock_dividend
 AIQUF,2026-06-09,10.0,11.0,forward_split
 ZAIRF,2026-06-10,3.0,1.0,reverse_split
-CTRGF,2026-06-10,1.0,1.0878427787934186,stock_dividend
 CTRGF,2026-06-10,1.0,1.009725776965265,stock_dividend
+CTRGF,2026-06-10,1.0,1.0878427787934186,stock_dividend
 BBVPF,2026-06-10,1.0,1.09911395,forward_split
 VRNO,2026-06-11,5.0,1.0,reverse_split
 SHPH,2026-06-11,10.0,1.0,reverse_split
@@ -2527,8 +2527,8 @@ CSRVF,2026-08-04,30.0,1.0,reverse_split
 AEMD,2026-08-04,5.0,1.0,reverse_split
 YWRLF,2026-08-05,4.0,1.0,reverse_split
 SUNTF,2026-08-05,5.0,1.0,reverse_split
-AFOVF,2026-08-05,1.0,1.0216095380029806,stock_dividend
 AFOVF,2026-08-05,1.0,1.003725782414307,stock_dividend
+AFOVF,2026-08-05,1.0,1.0216095380029806,stock_dividend
 SUGP,2026-08-06,5.0,1.0,reverse_split
 SCPFF,2026-08-06,60.0,1.0,reverse_split
 GRNQ,2026-08-06,10.0,1.0,reverse_split
@@ -2872,8 +2872,8 @@ KNDI,2026-10-16,10.0,1.0,reverse_split
 GGLXF,2026-10-16,4.0,1.0,reverse_split
 DTTLF,2026-10-16,100.0,157.28241,stock_dividend
 AMSLF,2026-10-16,5.0,1.0,reverse_split
-AFOVF,2026-10-16,1.0,1.0037481259370316,stock_dividend
 AFOVF,2026-10-16,1.0,1.010119940029985,stock_dividend
+AFOVF,2026-10-16,1.0,1.0037481259370316,stock_dividend
 WLBMF,2026-10-19,20.0,1.0,reverse_split
 OBAI,2026-10-19,20.0,1.0,reverse_split
 INNI,2026-10-19,200.0,1.0,reverse_split
