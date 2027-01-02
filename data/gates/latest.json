@@ -1,5 +1,5 @@
 {
- "run_utc": "2027-01-01 22:41",
+ "run_utc": "2027-01-02 02:56",
  "session": "2026-12-31",
  "gate1": {
   "closed": true,
@@ -47,17 +47,17 @@
  },
  "no_data_tickers": 2,
  "log": [
-  "[22:46:36Z] Bars: 5559 tickers x 1134 days; no data for 2",
-  "[22:46:36Z] Coverage: 2026-12-31 liquid names priced 2158/2158; all names 5556/5559",
-  "[22:42:48Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "[22:42:49Z] NASDAQ Trader symbol directory rows: 13295",
-  "[22:42:49Z] Industry from backup map (latest 2026-12-16): 4241/5559 candidates",
-  "[22:42:49Z] Candidate tickers after filters: 5559",
-  "[22:42:55Z] downloaded 200/5559",
-  "[22:43:33Z] downloaded 1200/5559",
-  "[22:44:11Z] downloaded 2200/5559",
-  "[22:44:51Z] downloaded 3200/5559",
-  "[22:45:35Z] downloaded 4200/5559",
-  "[22:46:18Z] downloaded 5200/5559"
+  "[03:02:01Z] Bars: 5559 tickers x 1134 days; no data for 2",
+  "[03:02:01Z] Coverage: 2026-12-31 liquid names priced 2158/2158; all names 5556/5559",
+  "[02:57:08Z] NASDAQ screener FAILED: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
+  "[02:57:08Z] NASDAQ Trader symbol directory rows: 13295",
+  "[02:57:08Z] Industry from backup map (latest 2026-12-16): 4241/5559 candidates",
+  "[02:57:08Z] Candidate tickers after filters: 5559",
+  "[02:57:16Z] downloaded 200/5559",
+  "[02:58:07Z] downloaded 1200/5559",
+  "[02:58:56Z] downloaded 2200/5559",
+  "[02:59:46Z] downloaded 3200/5559",
+  "[03:00:43Z] downloaded 4200/5559",
+  "[03:01:39Z] downloaded 5200/5559"
  ]
 }
